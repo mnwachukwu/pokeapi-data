@@ -22,7 +22,7 @@
   "meta": {
     "ailment": "none",
     "category": "damage",
-    "min_hits": 1,
+    "min_hits": 10,
     "max_hits": 10,
     "min_turns": null,
     "max_turns": null,
