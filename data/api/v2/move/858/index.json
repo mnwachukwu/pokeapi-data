@@ -19,7 +19,20 @@
     "name": "generation-ix",
     "url": "/api/v2/generation/9/"
   },
-  "meta": null,
+  "meta": {
+    "ailment": "none",
+    "category": "net-good-stats",
+    "min_hits": null,
+    "max_hits": null,
+    "min_turns": null,
+    "max_turns": null,
+    "drain": 0,
+    "healing": 0,
+    "crit_rate": 0,
+    "ailment_chance": 0,
+    "flinch_chance": 0,
+    "stat_chance": 100
+  },
   "names": [
     {
       "name": "ハバネロエキス",
@@ -102,17 +115,17 @@
   "past_values": [],
   "stat_changes": [
     {
-      "change": 2,
-      "stat": {
-        "name": "attack",
-        "url": "/api/v2/stat/2/"
-      }
-    },
-    {
       "change": -2,
       "stat": {
         "name": "defense",
-        "url": "/api/v2/stat/3/"
+        "url": "https://pokeapi.co/api/v2/stat/defense/"
+      }
+    },
+    {
+      "change": 2,
+      "stat": {
+        "name": "attack",
+        "url": "https://pokeapi.co/api/v2/stat/attack/"
       }
     }
   ],

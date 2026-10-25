@@ -19,7 +19,20 @@
     "name": "generation-ix",
     "url": "/api/v2/generation/9/"
   },
-  "meta": null,
+  "meta": {
+    "ailment": "none",
+    "category": "damage-raise",
+    "min_hits": null,
+    "max_hits": null,
+    "min_turns": null,
+    "max_turns": null,
+    "drain": 0,
+    "healing": 0,
+    "crit_rate": 0,
+    "ailment_chance": 0,
+    "flinch_chance": 0,
+    "stat_chance": 100
+  },
   "names": [
     {
       "name": "アクアステップ",
@@ -105,7 +118,7 @@
       "change": 1,
       "stat": {
         "name": "speed",
-        "url": "/api/v2/stat/6/"
+        "url": "https://pokeapi.co/api/v2/stat/speed/"
       }
     }
   ],

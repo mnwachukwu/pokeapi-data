@@ -19,7 +19,20 @@
     "name": "generation-viii",
     "url": "/api/v2/generation/8/"
   },
-  "meta": null,
+  "meta": {
+    "ailment": "none",
+    "category": "damage-lower",
+    "min_hits": null,
+    "max_hits": null,
+    "min_turns": null,
+    "max_turns": null,
+    "drain": 0,
+    "healing": 0,
+    "crit_rate": 1,
+    "ailment_chance": 0,
+    "flinch_chance": 30,
+    "stat_chance": 50
+  },
   "names": [
     {
       "name": "３ぼんのや",
@@ -100,7 +113,15 @@
     }
   ],
   "past_values": [],
-  "stat_changes": [],
+  "stat_changes": [
+    {
+      "change": -1,
+      "stat": {
+        "name": "defense",
+        "url": "https://pokeapi.co/api/v2/stat/defense/"
+      }
+    }
+  ],
   "super_contest_effect": null,
   "target": {
     "name": "selected-pokemon",
