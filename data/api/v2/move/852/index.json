@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "unique",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "unique",
+      "url": "/api/v2/move-category/13/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,
@@ -118,7 +124,7 @@
       "change": -1,
       "stat": {
         "name": "speed",
-        "url": "https://pokeapi.co/api/v2/stat/speed/"
+        "url": "/api/v2/stat/6/"
       }
     }
   ],

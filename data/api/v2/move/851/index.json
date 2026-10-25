@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "damage-raise",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "damage-raise",
+      "url": "/api/v2/move-category/7/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,
@@ -118,14 +124,14 @@
       "change": -1,
       "stat": {
         "name": "attack",
-        "url": "https://pokeapi.co/api/v2/stat/attack/"
+        "url": "/api/v2/stat/2/"
       }
     },
     {
       "change": -1,
       "stat": {
         "name": "special-attack",
-        "url": "https://pokeapi.co/api/v2/stat/special-attack/"
+        "url": "/api/v2/stat/4/"
       }
     }
   ],

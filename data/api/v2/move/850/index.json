@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/8/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "net-good-stats",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "net-good-stats",
+      "url": "/api/v2/move-category/2/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,
@@ -118,14 +124,14 @@
       "change": 1,
       "stat": {
         "name": "special-attack",
-        "url": "https://pokeapi.co/api/v2/stat/special-attack/"
+        "url": "/api/v2/stat/4/"
       }
     },
     {
       "change": 1,
       "stat": {
         "name": "special-defense",
-        "url": "https://pokeapi.co/api/v2/stat/special-defense/"
+        "url": "/api/v2/stat/5/"
       }
     }
   ],

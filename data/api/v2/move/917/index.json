@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "heal-block",
-    "category": "damage-ailment",
+    "ailment": {
+      "name": "heal-block",
+      "url": "/api/v2/move-ailment/15/"
+    },
+    "category": {
+      "name": "damage-ailment",
+      "url": "/api/v2/move-category/4/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": 2,

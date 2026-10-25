@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "damage-heal",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "damage-heal",
+      "url": "/api/v2/move-category/8/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,

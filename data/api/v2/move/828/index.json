@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/8/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "damage-raise",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "damage-raise",
+      "url": "/api/v2/move-category/7/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,
@@ -118,7 +124,7 @@
       "change": 1,
       "stat": {
         "name": "defense",
-        "url": "https://pokeapi.co/api/v2/stat/defense/"
+        "url": "/api/v2/stat/3/"
       }
     }
   ],

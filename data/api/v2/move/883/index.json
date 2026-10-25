@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "none",
-    "category": "whole-field-effect",
+    "ailment": {
+      "name": "none",
+      "url": "/api/v2/move-ailment/0/"
+    },
+    "category": {
+      "name": "whole-field-effect",
+      "url": "/api/v2/move-category/10/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,

@@ -20,8 +20,14 @@
     "url": "/api/v2/generation/9/"
   },
   "meta": {
-    "ailment": "poison",
-    "category": "damage-ailment",
+    "ailment": {
+      "name": "poison",
+      "url": "/api/v2/move-ailment/5/"
+    },
+    "category": {
+      "name": "damage-ailment",
+      "url": "/api/v2/move-category/4/"
+    },
     "min_hits": null,
     "max_hits": null,
     "min_turns": null,
