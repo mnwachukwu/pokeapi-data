@@ -237,6 +237,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "１にち　ずっと　えさをはこんでる。そうなんした　ひとがデリバードのえさで　たすかった　はなしもある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "하루종일 먹이를 운반한다 조난당한 사람이 딜리버드의 먹이로 살아난 이야기도 있다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte de la nourriture toute la journée.Il porte secours aux égarés en leur donnant à manger.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Lebensmittel bei sich. Man sagt,dass Verschollene nur wegen ihm überlebten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva comida. Dicen que hay muchosdesaparecidos que sobrevivieron gracias a ésta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta cibo per tutto il giorno. Si racconta chemolti dispersi si siano salvati con il suo cibo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "It carries food\nall day long.\nThere are tales\fabout lost people\nwho were saved by\nthe food it had.",
       "language": {
         "name": "en",
@@ -245,6 +311,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "きりたった　がけのさきにあるすで　まつ　ヒナたちのため１にちじゅう　えさをはこんでいる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "깎아 세운 듯한 절벽 끝에 있는 둥지에서 기다리는 새끼들을 위해 하루종일 먹이를 운반하고 있다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il fait son nid au bord des falai- ses abruptes. Ilpasse sa journée à nourrir ses petits.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Sein Nest baut es an scharfkantigen Felsklippen. Esist den ganzen Tag auf Futtersuche für seine Jungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Anida en el borde de escarpados acantilados. Sepasa todo el día llevando comida a sus polluelos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Fa la tana sugli spigoli di scogli aguzzi. Passa ilgiorno a portare cibo ai piccoli affamati.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -259,6 +391,61 @@
       }
     },
     {
+      "flavor_text": "いつも　エサをもちはこんでいる。おそわれると　みをまもろう　としてもっている　エサをなげつける",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte de la nourriture toute la journéeet en jette sur tout attaquant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Lebensmittel bei sich. Wird esattackiert, wirft es sie nach dem Angreifer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva la comida consigo, vaya donde vaya.Si le atacan, se la tirará a su adversario.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Ovunque vada, porta con sé il cibo. Se èattaccato getta i viveri sull' avversario.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "It always carries\nits food with it,\nwherever it goes.\fIf attacked, it\nthrows its food at\nthe opponent.",
       "language": {
         "name": "en",
@@ -267,6 +454,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　エサを　つつみ　もちはこぶ　ポケモン。デリバードに　エサを　わけてもらった　おかげでエベレストを　のぼりきれた　ぼうけんかが　いた。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "CADOIZO transporte sa nourriture dans sa queue. Il y a longtemps, un célèbre explorateur réussit à atteindre le sommet de l'Everest grâce à un de ces POKéMON, qui partagea sa nourriture avec lui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "BOTOGEL sammelt seine Nahrung in seinem Schweif. Es gab einmal einen berühmten Entdecker, der es dank eines BOTOGELs geschafft hat, einen der höchsten Berge der Welt zu besteigen. Es hatte seine Nahrung mit ihm geteilt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "DELIBIRD usa la cola a modo de saco para llevar su alimento. En una ocasión, un famoso escalador consiguió alcanzar la cima del Everest gracias a que uno de estos POKéMON compartió sus alimentos con él.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "DELIBIRD trasporta il cibo avvolgendolo nella coda. Si narra di un esploratore che riuscì a raggiungere la vetta dell'Everest, grazie alla riserva di cibo di questo POKéMON.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -281,6 +523,61 @@
       }
     },
     {
+      "flavor_text": "しっぽで　エサを　つつみ　もちはこぶ　ポケモン。デリバードに　エサを　わけてもらった　おかげでエベレストを　のぼりきれた　ぼうけんかが　いた。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "CADOIZO transporte sa nourriture dans sa queue. Il y a longtemps, un célèbre explorateur réussit à atteindre le sommet de l'Everest grâce à un de ces POKéMON, qui partagea sa nourriture avec lui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "BOTOGEL sammelt seine Nahrung in seinem Schweif. Es gab einmal einen berühmten Entdecker, der es dank eines BOTOGEL geschafft hat, einen der höchsten Berge der Welt zu besteigen. Es hat seine Nahrung mit ihm geteilt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "DELIBIRD usa la cola a modo de saco para llevar su alimento. En una ocasión, un famoso escalador consiguió alcanzar la cima del Everest gracias a que uno de estos POKéMON compartió sus alimentos con él.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "DELIBIRD trasporta il cibo avvolgendolo nella coda. Si narra di un esploratore che riuscì a raggiungere la vetta dell'Everest, grazie alla riserva di cibo di questo POKéMON.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "DELIBIRD carries its food bundled up\nin its tail. There once was a famous\nexplorer who managed to reach the peak\fof Mt. Everest thanks to one of these\nPOKéMON sharing its food.",
       "language": {
         "name": "en",
@@ -289,6 +586,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　エサを　つつみ　もちはこぶ　ポケモン。デリバードに　エサを　わけてもらった　おかげでエベレストを　のぼりきれた　ぼうけんかが　いた。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte sa nourriture dans sa queue. Un célèbre explorateur réussit à atteindre le sommet de l'Everest grâce à l'un d'eux, qui partagea sa nourriture avec lui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "BOTOGEL sammelt seine Nahrung im Schweif. Ein Entdecker bestieg einst dank eines BOTOGELs, das seine Nahrung mit ihm teilte, einen der höchsten Berge der Welt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Usa la cola a modo de saco para llevar su alimento. Una vez, un escalador consiguió coronar el Everest porque uno de estos POKéMON compartió sus alimentos con él.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "DELIBIRD trasporta il cibo avvolgendolo nella coda. Si narra di un esploratore che riuscì a raggiungere la vetta dell'Everest, grazie alle riserve di questo POKéMON.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -303,6 +655,61 @@
       }
     },
     {
+      "flavor_text": "きりたった　がけの　さきにあるすで　まつ　ヒナたちのため１にちじゅう　えさを　はこんでいる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il fait son nid au bord des falaises abruptes. Il passe sa journée à nourrir ses petits.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Sein Nest baut es an scharfkantigen Felsklippen. Es ist den ganzen Tag auf Futtersuche für seine Jungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Anida en el borde de escarpados acantilados. Se pasa todo el día llevando comida a sus polluelos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Fa la tana sugli spigoli di scogli aguzzi. Passa il giorno a portare cibo ai piccoli affamati.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "It nests at the edge of sharp cliffs.\nIt spends all day carrying food to its\nawaiting chicks.",
       "language": {
         "name": "en",
@@ -311,6 +718,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "１にち　ずっと　えさをはこんでる。そうなんした　ひとが　デリバードのえさで　たすかった　はなしもある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte de la nourriture toute la journée. Ses stocks de vivres auraient sauvé de nombreuses personnes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Lebensmittel bei sich. Man sagt, dass Verschollene nur wegen ihm überlebten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva comida. Dicen que hay muchos desaparecidos que sobrevivieron gracias a ésta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta cibo per tutto il giorno. Si racconta che molti dispersi si siano salvati con il suo cibo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -325,6 +787,72 @@
       }
     },
     {
+      "flavor_text": "しっぽで　えさを　つつんで　はこぶ。やまで　そうなんした　ひとにえさを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il dépose sa nourriture dans sa queue enroulée. Il l'offre souvent aux gens égarés en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Im eingerollten Schweif transpor- tiert es Futter, das es mit denen teilt, die sich verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Lleva alimentos en su saco. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Trascina il cibo avvolgendolo nella coda e ha l'abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It carries food rolled up in its\ntail. It has the habit of sharing\nfood with people lost in mountains.",
       "language": {
         "name": "en",
@@ -333,6 +861,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　えさを　つつんで　はこぶ。やまで　そうなんした　ひとにえさを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il dépose sa nourriture dans sa queue enroulée. Il l'offre souvent aux gens égarés en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Im eingerollten Schweif transpor- tiert es Futter, das es mit denen teilt, die sich verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Lleva alimentos en su saco. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Trascina il cibo avvolgendolo nella coda e ha l'abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -347,6 +941,72 @@
       }
     },
     {
+      "flavor_text": "しっぽで　えさを　つつんで　はこぶ。やまで　そうなんした　ひとにえさを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il dépose sa nourriture dans sa queue enroulée. Il l'offre souvent aux gens égarés en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Im eingerollten Schweif transpor- tiert es Futter, das es mit denen teilt, die sich verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Lleva alimentos en su saco. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Trascina il cibo avvolgendolo nella coda e ha l'abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It carries food rolled up in its\ntail. It has the habit of sharing\nfood with people lost in mountains.",
       "language": {
         "name": "en",
@@ -355,6 +1015,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "１にち　ずっと　エサをはこんでる。そうなんした　ひとが　デリバードのエサで　たすかった　はなしもある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "온종일 먹이를 운반한다. 조난당한 사람이 딜리버드의 먹이로 살아났다는 이야기도 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte de la nourriture toute la journée. Il porte secours aux égarés en leur donnant à manger.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Lebensmittel bei sich. Man sagt, dass Verschollene nur seinetwegen überlebten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva comida. Dicen que hay muchos desaparecidos que sobrevivieron gracias a esta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta cibo per tutto il giorno. Si racconta che molti dispersi si siano salvati con il suo cibo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -369,6 +1095,72 @@
       }
     },
     {
+      "flavor_text": "きりたった　がけの　さきにあるすで　まつ　ヒナたちのため１にちじゅう　エサを　はこんでいる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "깎아 세운 듯한 절벽 끝에 있는 둥지에서 기다리는 새끼들을 위해 온종일 먹이를 운반하고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il fait son nid au bord des falaises abruptes. Il passe sa journée à nourrir ses petits.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Sein Nest baut es an scharfkantigen Felsklippen. Es ist den ganzen Tag auf Futtersuche für seine Jungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Anida en el borde de escarpados acantilados. Se pasa todo el día llevando comida a sus polluelos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Fa il nido sugli spigoli di scogli aguzzi. Passa il giorno a portare cibo ai suoi piccoli affamati.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It nests at the edge of sharp\ncliffs. It spends all day carrying\nfood to its awaiting chicks.",
       "language": {
         "name": "en",
@@ -380,10 +1172,65 @@
       }
     },
     {
+      "flavor_text": "しっぽで　エサを　つつんで　はこぶ。やまで　そうなんした　ひとにエサを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il dépose sa nourriture dans sa\nqueue enroulée. Il l’offre souvent\naux gens égarés en montagne.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Im eingerollten Schweif transportiert es Futter, das es mit denen teilt, die sich verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Lleva alimentos en su saco. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Trascina il cibo avvolgendolo nella coda e ha l'abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -402,10 +1249,65 @@
       }
     },
     {
+      "flavor_text": "しっぽで　エサを　つつんで　はこぶ。やまで　そうなんした　ひとにエサを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il dépose sa nourriture dans sa\nqueue enroulée. Il l’offre souvent\naux gens égarés en montagne.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Im eingerollten Schweif transportiert es Futter, das es mit denen teilt, die sich verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Lleva alimentos en su saco. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Trascina il cibo avvolgendolo nella coda e ha l'abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -421,6 +1323,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "１にちじゅう　エサを　はこぶ。やまで　そうなんした　ひとがいるとエサを　わけあたえ　たすけている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "온종일 먹이를 나른다. 산에서 조난당한 사람이 있으면 먹이를 나눠 도와주고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt den ganzen Tag Essen mit sich herum, das es mit Menschen teilt, die in den Bergen feststecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Lleva siempre comida consigo. Si se encuentra con montañeros que vagan perdidos, la comparte.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Porta sempre del cibo con sé e lo condivide volentieri con gli sfortunati che si sono persi in montagna.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -432,6 +1389,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "１にちじゅう　エサを　はこぶ。やまで　そうなんした　ひとがいるとエサを　わけあたえ　たすけている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "온종일 먹이를 나른다. 산에서 조난당한 사람이 있으면 먹이를 나눠 도와주고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt den ganzen Tag Essen mit sich herum, das es mit Menschen teilt, die in den Bergen feststecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Lleva siempre comida consigo. Si se encuentra con montañeros que vagan perdidos, la comparte.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Porta sempre del cibo con sé e lo condivide volentieri con gli sfortunati che si sono persi in montagna.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1565,6 +2577,611 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　えさを　つつんで　はこぶ。やまで　そうなんした　ひとにえさを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠 주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il enveloppe sa nourriture dans sa queue pour la transporter et partage volontiers ses victuailles avec les victimes d’accidents en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Das Futter, das es in seinen Schweif eingewickelt bei sich trägt, teilt es mit Menschen, die sich in den Bergen verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Transporta alimentos en la cola. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta il cibo avvolgendolo nella coda e ha l’abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It carries food rolled up in its tail. It has a habit of sharing food with people lost in the mountains.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "尻尾で　エサを　包んで　運ぶ。山で　遭難した　人にエサを　分け与える　習性。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Transporta alimentos en la cola. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　えさを　つつんで　はこぶ。やまで　そうなんした　ひとにえさを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠 주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il enveloppe sa nourriture dans sa queue pour la transporter et partage volontiers ses victuailles avec les victimes d’accidents en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Das Futter, das es in seinen Schweif eingewickelt bei sich trägt, teilt es mit Menschen, die sich in den Bergen verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Transporta alimentos en la cola. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta il cibo avvolgendolo nella coda e ha l’abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It carries food rolled up in its tail. It has a habit of sharing food with people lost in the mountains.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "尻尾で　エサを　包んで　運ぶ。山で　遭難した　人にエサを　分け与える　習性。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Transporta alimentos en la cola. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "１にち　ずっと　エサをはこんでる。そうなんした　ひとが　デリバードのエサで　たすかった　はなしもある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "온종일 먹이를 운반한다. 조난당한 사람이 딜리버드의 먹이로 살아났다는 이야기도 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il transporte de la nourriture toute la journée. Ses réserves de vivres auraient sauvé la vie de nombreuses personnes en péril.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Nahrung bei sich. Man sagt, dass viele Menschen in Not nur dank seiner Essensration überlebt hätten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Transporta comida durante todo el día. Según dicen, muchos desaparecidos han sobrevivido gracias a ella.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta cibo per tutto il giorno. Si racconta che persone disperse o in difficoltà si siano salvate grazie ai suoi viveri.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It carries food all day long. There are tales about lost people who were saved by the food it had.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "１日　ずっと　エサを運んでる。遭難した　人が　デリバードのエサで　助かった　話もある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Transporta comida durante todo el día. Según dicen, muchos desaparecidos han sobrevivido gracias a ella.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "いつも　エサを　もちはこんでいる。おそわれると　みを　まもろうとしてもっている　エサを　なげつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "언제나 먹이를 가지고 다닌다. 공격받으면 몸을 지키기 위해 가지고 있는 먹이를 집어던진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "總是在搬運著食物。遭到襲擊時，會丟出身上帶著的食物來保護自己。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il a toujours de la nourriture sur lui. Lorsqu’on l’attaque, il la jette sur son agresseur pour se protéger.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Es trägt immer Nahrung bei sich. Wird es attackiert, wirft es diese nach dem Angreifer, um sich zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva la comida consigo, vaya donde vaya. Si lo atacan, se la tirará a su adversario.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Porta sempre del cibo con sé. Quando viene attaccato, getta i viveri contro l’avversario per difendersi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It always carries its food with it, wherever it goes. If attacked, it throws its food at the opponent.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "いつも　エサを　持ち運んでいる。襲われると　身を　守ろうとして持っている　エサを　投げつける。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "总是在搬运食物，遇到袭击时，会丢出身上带着的食物来保护自己。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Siempre lleva la comida consigo, vaya donde vaya. Si lo atacan, se la tirará a su adversario.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "しっぽで　エサを　つつんで　はこぶ。やまで　そうなんした　ひとにエサを　わけあたえる　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "꼬리로 먹이를 싸서 운반한다. 산에서 조난당한 사람에게 먹이를 나눠 주는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Il enveloppe sa nourriture dans sa queue pour la transporter et partage volontiers ses victuailles avec les victimes d’accidents en montagne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Das Futter, das es in seinen Schweif eingewickelt bei sich trägt, teilt es mit Menschen, die sich in den Bergen verlaufen haben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Transporta alimentos en la cola. Le gusta compartir su comida con los montañistas perdidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Trasporta il cibo avvolgendolo nella coda e ha l’abitudine di condividerlo con chi si perde fra le montagne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "It carries food rolled up in its tail. It has a habit of sharing food with people lost in the mountains.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "尻尾で　エサを　包んで　運ぶ。山で　遭難した　人にエサを　分け与える　習性。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Usa la cola como saco para cargar su alimento. Le gusta compartir su comida con los alpinistas perdidos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

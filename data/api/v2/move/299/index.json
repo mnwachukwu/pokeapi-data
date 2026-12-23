@@ -179,7 +179,16 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2345/"
+        "url": "/api/v2/machine/2428/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "machine": {
+        "url": "/api/v2/machine/2481/"
       },
       "version_group": {
         "name": "mega-dimension",
@@ -189,6 +198,61 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "きゅうしょに　あたり　やすくたまに　やけど　じょうたいに　する",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Coup de pied à taux de critiques élevé. Peut brûler.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Hohe Volltrefferquote. Verursacht evtl. Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser un golpe crítico y causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Può causare scottature. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "A kick with a high critical-\nhit ratio. May cause a burn.",
       "language": {
         "name": "en",
@@ -197,6 +261,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "きゅうしょに　あたり　やすくたまに　やけど　じょうたいに　する",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Coup de pied à taux de critiques élevé. Peut brûler.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Hohe Volltrefferquote. Verursacht evtl. Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser un golpe crítico y causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Può causare scottature. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -211,6 +330,61 @@
       }
     },
     {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいにすることが　ありきゅうしょに　あたるかくりつも　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Coup de pied à taux de critiques élevé. Peut brûler.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht evtl. Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser un golpe crítico y causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Può causare scottature. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "A fiery kick with a\nhigh critical-hit\nratio. It may also\nburn the foe.",
       "language": {
         "name": "en",
@@ -219,6 +393,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいにすることが　ある。きゅうしょに　あたるかくりつも　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied à taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo che può anche causare una scottatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -233,6 +473,72 @@
       }
     },
     {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいにすることが　ある。きゅうしょに　あたるかくりつも　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied à taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo che può anche causare una scottatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "The user launches a\nkick with a high\ncritical-hit ratio.\nIt may also leave the\ntarget with a burn.",
       "language": {
         "name": "en",
@@ -241,6 +547,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいにすることが　ある。きゅうしょに　あたるかくりつも　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied à taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo che può anche causare una scottatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -255,10 +627,65 @@
       }
     },
     {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいに　することが　ある。きゅうしょにも　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Le lanceur envoie un coup de pied\nau taux de critiques élevé.\nPeut aussi brûler la cible.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo. Può anche causare una scottatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -274,6 +701,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいに　することが　ある。きゅうしょにも　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo. Può anche scottare il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -970,6 +1452,204 @@
       }
     },
     {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいに　することが　ある。きゅうしょにも　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "有時會讓受到攻擊的對手 陷入灼傷狀態。 且容易擊中要害。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied au taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo. Può anche scottare il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "The user launches a kick that lands a critical hit more easily. This may also leave the target with a burn.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "攻撃した　相手をやけど状態に　することが　ある。急所にも　当たりやすい。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "攻击对手后， 有时会使其陷入灼伤状态。 也容易击中要害。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "こうげきした　あいてをやけど　じょうたいに　することが　ある。きゅうしょにも　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "有時會讓受到攻擊的對手 陷入灼傷狀態。 且容易擊中要害。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied au taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa tira un calcio. Probabile brutto colpo. Può anche scottare il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
       "flavor_text": "The user launches a kick that lands a critical hit more easily. This may also leave the target with a burn.",
       "language": {
         "name": "en",
@@ -981,6 +1661,116 @@
       }
     },
     {
+      "flavor_text": "攻撃した　相手をやけど状態に　することが　ある。急所にも　当たりやすい。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "攻击对手后， 有时会使其陷入灼伤状态。 也容易击中要害。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele ser un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "攻撃した　相手をやけど状態に　することが　ある。急所にも　当たりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "有時會讓受到攻擊的對手 陷入灼傷狀態。 且容易擊中要害。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied au taux de critiques élevé. Peut aussi brûler la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Starker Tritt mit hoher Volltrefferquote. Verursacht eventuell Verbrennungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele asestar un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio e può anche scottarlo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
       "flavor_text": "The user launches a kick that has a heightened chance of landing a critical hit. This may also leave the target with a burn.",
       "language": {
         "name": "en",
@@ -989,6 +1779,160 @@
       "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "攻撃した　相手をやけど状態に　することが　ある。急所にも　当たりやすい。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "攻击对手后， 有时会使其陷入灼伤状态。 也容易击中要害。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele asestar un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "攻撃した相手をやけど状態にすることがある。急所にも当たりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "공격한 상대를 화상 상태로 만들 때가 있다. 급소에도 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "有時會讓受到攻擊的對手 陷入灼傷狀態。 且容易擊中要害。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie un coup de pied qui peut aussi brûler la cible. Taux de critiques élevé.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Getroffene Gegner erleiden eventuell Verbrennungen. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele asestar un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio e può anche scottarlo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with a kick that may also leave targets with a burn. This move has a heightened chance of landing a critical hit.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "攻撃した相手をやけど状態にすることがある。急所にも当たりやすい。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "攻击对手后， 有时会使其陷入灼伤状态。 也容易击中要害。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Patada que suele lanzar un golpe crítico y puede causar quemaduras.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -1046,6 +1990,10 @@
       "url": "/api/v2/pokemon/514/"
     },
     {
+      "name": "sawk",
+      "url": "/api/v2/pokemon/539/"
+    },
+    {
       "name": "mienshao",
       "url": "/api/v2/pokemon/620/"
     },
@@ -1082,6 +2030,14 @@
       "url": "/api/v2/pokemon/815/"
     },
     {
+      "name": "charizard-mega-x",
+      "url": "/api/v2/pokemon/10034/"
+    },
+    {
+      "name": "charizard-mega-y",
+      "url": "/api/v2/pokemon/10035/"
+    },
+    {
       "name": "blaziken-mega",
       "url": "/api/v2/pokemon/10050/"
     },
@@ -1100,6 +2056,14 @@
     {
       "name": "staraptor-mega",
       "url": "/api/v2/pokemon/10308/"
+    },
+    {
+      "name": "lucario-mega-z",
+      "url": "/api/v2/pokemon/10310/"
+    },
+    {
+      "name": "zeraora-mega",
+      "url": "/api/v2/pokemon/10319/"
     }
   ]
 }

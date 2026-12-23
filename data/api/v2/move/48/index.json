@@ -156,6 +156,72 @@
   "machines": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "からだから　かいおんぱを　はっしててきを　こんらんさせることがある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "몸에서 괴음파를 발생시켜 적을 혼란하게 만들기도 한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Ondes sonores rendant confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Schallwellen, die Gegner verwirren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Ondas sónicas que causan confusión.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Onde acustiche che confondono.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "Sound waves that\ncause confusion.",
       "language": {
         "name": "en",
@@ -164,6 +230,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "からだから　かいおんぱを　はっしててきを　こんらんさせることがある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Ondes sonores rendant confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Schallwellen, die Gegner verwirren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Ondas sónicas que causan confusión.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Onde acustiche che confondono.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -178,6 +299,61 @@
       }
     },
     {
+      "flavor_text": "からだから　かいおんぱを　はっしててきを　こんらんさせることがある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Etranges ondes sonores pouvant rendre confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Verwirrt Gegner evtl.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que pueden confundir.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Strane onde acustiche confondono il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "Emits bizarre sound waves\nthat may confuse the foe.",
       "language": {
         "name": "en",
@@ -186,6 +362,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "からだから　かいおんぱを　はっしててきを　こんらんさせることがある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Etranges ondes sonores pouvant rendre confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Verwirrt Gegner evtl.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que pueden confundir.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Strane onde acustiche confondono il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -200,6 +431,61 @@
       }
     },
     {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらんのじょうたいに　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Etranges ondes sonores pouvant rendre confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Der Gegner wird evtl. verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que pueden confundir.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Strane onde acustiche confondono il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "The user generates\nodd sound waves.\nIt may confuse the\nfoe.",
       "language": {
         "name": "en",
@@ -208,6 +494,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらんのじょうたいに　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란 상태로 만든다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d'étranges ondes sonores pouvant rendre confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Der Gegner wird eventuell verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo di chi la usa genera strane onde acustiche che possono confondere il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -222,6 +574,72 @@
       }
     },
     {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらんのじょうたいに　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란 상태로 만든다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d'étranges ondes sonores pouvant rendre confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Der Gegner wird eventuell verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo di chi la usa genera strane onde acustiche che possono confondere il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "The user generates\nodd sound waves from\nits body.\nIt may confuse the\ntarget.",
       "language": {
         "name": "en",
@@ -230,6 +648,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらんのじょうたいに　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란 상태로 만든다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d'étranges ondes sonores qui rendent confus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Der Gegner wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera, dal proprio corpo, strane onde acustiche che confondono il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -244,10 +728,65 @@
       }
     },
     {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっして　あいてを　こんらん　させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Le lanceur produit d’étranges ondes\nsonores qui rendent confus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Das Ziel wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que pueden confundir al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera dal proprio corpo strane onde acustiche che possono confondere il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -263,6 +802,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっして　あいてを　こんらん　させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Das Ziel wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera dal proprio corpo strane onde acustiche che possono confondere il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -959,10 +1553,197 @@
       }
     },
     {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらん　させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "從身上發出 特殊的音波， 讓對手陷入混亂狀態。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d’étranges ondes sonores qui rendent la cible confuse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Das Ziel wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera dal proprio corpo strane onde acustiche che possono confondere il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
       "flavor_text": "The user generates odd sound waves from its body that confuse the target.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "特殊な　音波を体から　発して相手を　混乱させる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "从身体发出 特殊的音波， 从而使对手混乱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "とくしゅな　おんぱをからだから　はっしてあいてを　こんらん　させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "從身上發出 特殊的音波， 讓對手陷入混亂狀態。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d’étranges ondes sonores qui rendent la cible confuse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Das Ziel wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera dal proprio corpo strane onde acustiche che possono confondere il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "legends-arceus",
@@ -976,8 +1757,283 @@
         "url": "/api/v2/language/9/"
       },
       "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "特殊な　音波を体から　発して相手を　混乱させる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "从身体发出 特殊的音波， 从而使对手混乱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Raras ondas sónicas que confunden al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "特殊な　音波を体から　発して相手を　混乱させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "從身上發出 特殊的音波， 讓對手陷入混亂狀態。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d’étranges ondes sonores qui rendent la cible confuse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Ausstoß bizarrer Schallwellen. Das Ziel wird verwirrt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "El cuerpo del usuario emite unas ondas sónicas raras que confunden al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon genera dal proprio corpo strane onde acustiche che confondono il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "The user generates odd sound waves from its body that confuse the target.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "特殊な　音波を体から　発して相手を　混乱させる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "从身体发出 特殊的音波， 从而使对手混乱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "El cuerpo del usuario emite unas ondas sónicas raras que confunden al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "特殊な音波を体から発して相手を混乱させる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "특수한 음파를 몸에서 발산하여 상대를 혼란시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "從身上發出特殊的音波， 讓對手陷入混亂狀態。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur produit d’étranges ondes sonores qui rendent la cible confuse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender stößt aus seinem Körper spezielle Schallwellen aus, die getroffene Gegner verwirren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "El cuerpo del usuario emite unas ondas sónicas raras que confunden al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon genera dal proprio corpo strane onde acustiche che confondono il bersaglio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user generates peculiar sound waves that will leave targets confused.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "特殊な音波を体から発して相手を混乱させる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "从身体发出特殊的音波， 从而使对手混乱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "El cuerpo del usuario emite unas ondas sónicas extrañas que confunden al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -1087,10 +2143,6 @@
       "url": "/api/v2/pokemon/163/"
     },
     {
-      "name": "noctowl",
-      "url": "/api/v2/pokemon/164/"
-    },
-    {
       "name": "ledyba",
       "url": "/api/v2/pokemon/165/"
     },
@@ -1183,6 +2235,10 @@
       "url": "/api/v2/pokemon/330/"
     },
     {
+      "name": "chimecho",
+      "url": "/api/v2/pokemon/358/"
+    },
+    {
       "name": "clamperl",
       "url": "/api/v2/pokemon/366/"
     },
@@ -1195,12 +2251,8 @@
       "url": "/api/v2/pokemon/393/"
     },
     {
-      "name": "prinplup",
-      "url": "/api/v2/pokemon/394/"
-    },
-    {
-      "name": "empoleon",
-      "url": "/api/v2/pokemon/395/"
+      "name": "chingling",
+      "url": "/api/v2/pokemon/433/"
     },
     {
       "name": "chatot",
@@ -1303,6 +2355,10 @@
       "url": "/api/v2/pokemon/10042/"
     },
     {
+      "name": "swampert-mega",
+      "url": "/api/v2/pokemon/10064/"
+    },
+    {
       "name": "pikachu-kalos-cap",
       "url": "/api/v2/pokemon/10098/"
     },
@@ -1313,6 +2369,10 @@
     {
       "name": "palafin-hero",
       "url": "/api/v2/pokemon/10256/"
+    },
+    {
+      "name": "chimecho-mega",
+      "url": "/api/v2/pokemon/10306/"
     }
   ]
 }

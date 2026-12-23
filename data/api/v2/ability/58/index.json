@@ -144,10 +144,54 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "プラスが　いると　つよくなる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "Puissance + avec PLUS.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Bildet ein Team mit PLUSLE.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Mejora con habilidad MÁS.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Si potenzia con PIÙ.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "ruby-sapphire",
@@ -166,10 +210,54 @@
       }
     },
     {
+      "flavor_text": "プラスが　いると　つよくなる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
       "flavor_text": "Puissance + avec PLUS.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Bildet ein Team mit PLUSLE.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Mejora con habilidad MÁS.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Si potenzia con PIÙ.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "emerald",
@@ -188,10 +276,54 @@
       }
     },
     {
+      "flavor_text": "プラスが　いると　つよくなる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "Puissance + avec PLUS.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Bildet ein Team mit PLUSLE.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Mejora con habilidad MÁS.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Si potenzia con PIÙ.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "firered-leafgreen",
@@ -210,10 +342,65 @@
       }
     },
     {
+      "flavor_text": "プラスが　いるととくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "플러스가 있으면 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
       "flavor_text": "Améliore l'Atq. Spé. si un autre Pokémon a Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Steigert Spezial-Angriff, wenn ein PKMN Plus hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Potencia At. Esp. si otro tiene la habilidad Más.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta l'Att. Sp. se un altro Pokémon ha Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "diamond-pearl",
@@ -232,10 +419,65 @@
       }
     },
     {
+      "flavor_text": "プラスが　いるととくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "플러스가 있으면 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "Améliore l'Atq. Spé. si un autre Pokémon a Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Steigert Spezial-Angriff, wenn ein PKMN Plus hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Potencia At. Esp. si otro tiene la habilidad Más.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta l'Att. Sp. se un altro Pokémon ha Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "platinum",
@@ -254,10 +496,65 @@
       }
     },
     {
+      "flavor_text": "プラスが　いるととくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "플러스가 있으면 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
       "flavor_text": "Améliore l'Atq. Spé. si un autre Pokémon a Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Steigert Spezial-Angriff, wenn ein PKMN Plus hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Potencia At. Esp. si otro tiene la habilidad Más.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta l'Att. Sp. se un altro Pokémon ha Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "heartgold-soulsilver",
@@ -276,10 +573,65 @@
       }
     },
     {
+      "flavor_text": "プラスかマイナスがいるととくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "플러스나 마이너스가 있으면 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Augmente l'Atq. Spé. si un autre Pokémon a Minus ou Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Erhöht Sp.-Ang., wenn Plus oder Minus vertreten sind.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Potencia el At. Esp. si otro tiene Más o Menos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta l'Attacco Speciale se ci sono Meno o Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -309,10 +661,65 @@
       }
     },
     {
+      "flavor_text": "プラスかマイナスがいるととくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "플러스나 마이너스가 있으면 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
       "flavor_text": "Augmente l'Atq. Spé. si un autre Pokémon a Minus ou Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Erhöht Sp.-Ang., wenn Plus oder Minus vertreten sind.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Potencia el At. Esp. si otro tiene Más o Menos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta l'Attacco Speciale se ci sono Meno o Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-2-white-2",
@@ -1013,10 +1420,197 @@
       }
     },
     {
-      "flavor_text": "L’Attaque Spéciale du Pokémon augmente\\nsi un Pokémon allié a le talent Moins ou Plus.",
+      "flavor_text": "プラスか　マイナスの　とくせいを　もつポケモンが　なかまに　いるとじぶんの　とくこうが　あがる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "플러스나 마이너스의 특성을 가진 포켓몬이 동료에 있으면 자신의 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "場上的夥伴之中， 如果有正電或負電特性的寶可夢， 自己的特攻會提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "L’Attaque Spéciale du Pokémon augmente si un Pokémon allié a le talent Moins ou Plus.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Erhöht den Spezial-Angriff, wenn das Pokémon einen Mitstreiter mit der Fähigkeit Plus oder Minus hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Potencia su Ataque Especial si un Pokémon aliado tiene la habilidad Más o Menos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "L’Attacco Speciale aumenta se ci sono alleati con l’abilità Meno o Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Boosts the Sp. Atk stat of the Pokémon if an ally with the Plus or Minus Ability is also in battle.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "プラスか　マイナスの　特性を　持つポケモンが　仲間に　いると自分の　特攻が　上がる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "出场的伙伴之间 如果有正电或负电特性的宝可梦， 自己的特攻会提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Potencia su Ataque Especial si un Pokémon aliado tiene la habilidad Más o Menos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "プラスか　マイナスの　特性を　持つポケモンが　仲間に　いると自分の　特攻が　上がる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "플러스나 마이너스의 특성을 가진 포켓몬이 동료에 있으면 자신의 특수공격이 올라간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "場上的夥伴之中， 如果有正電或負電特性的寶可夢， 自己的特攻會提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "L’Attaque Spéciale du Pokémon augmente si un Pokémon allié a le talent Moins ou Plus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Der Spezial-Angriff des Pokémon steigt, wenn es einen Mitstreiter mit der Fähigkeit Plus oder Minus hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta su Ataque Especial si un Pokémon aliado tiene la habilidad Más o la habilidad Menos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "L’Attacco Speciale aumenta se ci sono alleati con l’abilità Meno o Più.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "scarlet-violet",
@@ -1028,6 +1622,39 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "プラスか　マイナスの　特性を　持つポケモンが　仲間に　いると自分の　特攻が　上がる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "出场的伙伴之间 如果有正电或负电特性的宝可梦， 自己的特攻会提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Aumenta su Ataque Especial si un Pokémon aliado tiene la habilidad Más o la habilidad Menos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
       },
       "version_group": {
         "name": "scarlet-violet",

@@ -332,7 +332,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/1814/"
+        "url": "/api/v2/machine/1897/"
       },
       "version_group": {
         "name": "brilliant-diamond-shining-pearl",
@@ -341,7 +341,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/1892/"
+        "url": "/api/v2/machine/1975/"
       },
       "version_group": {
         "name": "scarlet-violet",
@@ -350,7 +350,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2104/"
+        "url": "/api/v2/machine/2187/"
       },
       "version_group": {
         "name": "the-indigo-disk",
@@ -359,7 +359,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2310/"
+        "url": "/api/v2/machine/2393/"
       },
       "version_group": {
         "name": "legends-za",
@@ -369,6 +369,72 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "たきを　さかのぼるような　いきおいでてきに　とっしんする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "폭포를 거슬러 오르는 듯한 기백으로 적에게 돌진한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Une charge aquatique.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Wasser-Attacke.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Ataque que usa carga acuática.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Una potente scarica d'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "An aquatic charge\nattack.",
       "language": {
         "name": "en",
@@ -377,6 +443,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "たきを　さかのぼるような　いきおいでてきに　とっしんする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Une charge aquatique.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Wasser-Attacke.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Ataque que usa carga acuática.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Una potente scarica d'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -391,6 +512,61 @@
       }
     },
     {
+      "flavor_text": "たきを　さかのぼるような　いきおいでてきに　とっしんする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Charge rapide permettant de franchir des cascades.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Attacke basiert auf Tempo. Erklimmt Wasserfälle.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con impulso para remontar una cascada.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico con la forza di chi risale cascate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "Charges the foe with speed\nto climb waterfalls.",
       "language": {
         "name": "en",
@@ -399,6 +575,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "たきを　さかのぼるような　いきおいでてきに　とっしんする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Charge rapide permettant de franchir des cascades.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Attacke basiert auf Tempo. Erklimmt Wasserfälle.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con impulso para remontar una cascada.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico con la forza di chi risale cascate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -413,6 +644,61 @@
       }
     },
     {
+      "flavor_text": "すごい　いきおいであいてに　つっこんでこうげきする。ながれおちる　たきをのぼることも　できる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Charge puissante permettant de franchir des cascades.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con impulso para remontar una cascada incluso fuera de combate.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Potente carica. Si può anche usare per risalire una cascata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "A powerful charge\nattack. It can also\nbe used to climb\na waterfall.",
       "language": {
         "name": "en",
@@ -421,6 +707,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "すごい　いきおいであいてに　つっこみこうげきする。ながれおちる　たきもおよいで　のぼれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진하여 공격한다. 흘러내리는 폭포도 거슬러 올라갈 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge l'ennemi à une vitesse remarquable. Permet aussi de franchir une cascade.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con gran impulso. Puede remontar una cascada fuera de combate.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico ad una velocità impressionante. Si può usare per risalire una cascata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -435,6 +787,72 @@
       }
     },
     {
+      "flavor_text": "すごい　いきおいであいてに　つっこみこうげきする。ながれおちる　たきもおよいで　のぼれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진하여 공격한다. 흘러내리는 폭포도 거슬러 올라갈 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge l'ennemi à une vitesse remarquable. Permet aussi de franchir une cascade.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con gran impulso. Puede remontar una cascada fuera de combate.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico ad una velocità impressionante. Si può usare per risalire una cascata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "The user charges the\nfoe at an awesome\nspeed.\nIt can also be used\nto climb a waterfall.",
       "language": {
         "name": "en",
@@ -443,6 +861,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "すごい　いきおいであいてに　つっこみこうげきする。ながれおちる　たきもおよいで　のぼれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진하여 공격한다. 흘러내리는 폭포도 거슬러 올라갈 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge l'ennemi à une vitesse remarquable. Permet aussi de franchir une cascade.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con gran impulso que puede hacer retroceder. Fuera de combate remonta cascadas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico a grande velocità e può farlo tentennare. Fuori dalla lotta fa risalire le cascate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -457,10 +941,65 @@
       }
     },
     {
+      "flavor_text": "すごい　いきおいで　あいてに　つっこむ。あいてを　ひるませる　ことが　ある。たきも　およいで　のぼれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다. 폭포도 거슬러 올라갈 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Le lanceur charge l’ennemi à une vitesse\nremarquable, ce qui peut l’apeurer.\nPermet aussi de franchir une cascade.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke, durch die das Ziel evtl. zurückschreckt. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso que puede hacer retroceder. También sirve para remontar cascadas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico a grande velocità e può farlo tentennare. Fuori dalla lotta fa risalire le cascate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -476,6 +1015,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "すごい　いきおいで　あいてに　つっこむ。あいてを　ひるませる　ことが　ある。たきも　およいで　のぼれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다. 폭포도 거슬러 올라갈 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke, durch die das Ziel evtl. zurückschreckt. Wasserfälle können damit erklommen werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso que puede hacer retroceder. También sirve para remontar cascadas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Carica il nemico a grande velocità e può farlo tentennare. Fuori dalla lotta fa risalire le cascate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -1172,10 +1766,197 @@
       }
     },
     {
-      "flavor_text": "The user charges at the target and may make it flinch.",
+      "flavor_text": "すごい　いきおいで　あいてに　つっこむ。あいてを　ひるませる　ことが　ある。ポケッチの　ひでんわざの　ひとつ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다. 포켓치의 비전기술 중 하나.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "以驚人的氣勢撲向對手。 有時會讓對手畏縮。 是寶可錶的秘傳招式之一。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Une des capacités secrètes de la Pokémontre. Le lanceur charge l’ennemi à une vitesse remarquable, ce qui peut l’apeurer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke, durch die das Ziel eventuell zurückschreckt. Kann als VM-Attacke über den Pokétch eingesetzt werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Uno de los movimientos ocultos del Poké Reloj. Embiste con un gran impulso que puede llegar a amedrentar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa carica il bersaglio a grande velocità e può farlo tentennare. È una delle mosse MN del PokéKron.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "The user charges at the target and may make it flinch. It’s also one of the Pokétch’s hidden moves.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "すごい　勢いで　相手に　つっこむ。相手を　ひるませる　ことが　ある。ポケッチの　秘伝技の　一つ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "以惊人的气势扑向对手。 有时会使对手畏缩。 是宝可表的秘传招式之一。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Uno de los movimientos ocultos del Poké Reloj. Embiste con un gran impulso que puede llegar a amedrentar.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "すごい　いきおいで　あいてに　つっこむ。あいてを　ひるませる　ことが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "以驚人的氣勢撲向對手。 有時會讓對手畏縮。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge l’ennemi à une vitesse remarquable, ce qui peut l’apeurer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke, durch die das Ziel eventuell zurückschreckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso que puede llegar a amedrentar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Carica il bersaglio a grande velocità e può farlo tentennare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "legends-arceus",
@@ -1189,8 +1970,283 @@
         "url": "/api/v2/language/9/"
       },
       "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "すごい　勢いで　相手に　つっこむ。相手を　ひるませることが　ある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "以惊人的气势扑向对手。 有时会使对手畏缩。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso que puede llegar a amedrentar.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "すごい　勢いで　相手に　つっこむ。相手を　ひるませることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "以驚人的氣勢撲向對手。 有時會讓對手畏縮。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge la cible avec une intensité remarquable, ce qui peut l’apeurer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Eine mächtige Attacke, durch die das Ziel eventuell zurückschreckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso y puede llegar a amedrentar al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon carica il bersaglio a grande velocità e può farlo tentennare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "The user charges at the target and may make it flinch.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "すごい　勢いで　相手に　つっこむ。相手を　ひるませることが　ある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "以惊人的气势扑向对手。 有时会使对手畏缩。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso y puede llegar a amedrentar al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "すごい勢いで相手につっこむ。相手をひるませることもある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "굉장한 기세로 상대에게 돌진한다. 상대를 풀죽게 만들 때가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "以驚人的氣勢撲向對手。 有時還會讓對手畏縮。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur charge la cible avec une intensité remarquable. Peut aussi l’apeurer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender stürzt sich mit viel Schwung auf das Ziel. Getroffene Gegner schrecken eventuell zurück.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso y puede llegar a amedrentar al objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon carica il bersaglio a grande velocità e può farlo tentennare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks by charging at targets with incredible momentum. This may also make targets flinch.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "すごい勢いで相手につっこむ。相手をひるませることもある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "以惊人的气势扑向对手。 有时也会使对手畏缩。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Embiste con un gran impulso y puede atemorizar al objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -1636,6 +2692,10 @@
       "url": "/api/v2/pokemon/604/"
     },
     {
+      "name": "keldeo-ordinary",
+      "url": "/api/v2/pokemon/647/"
+    },
+    {
       "name": "froakie",
       "url": "/api/v2/pokemon/656/"
     },
@@ -1646,6 +2706,10 @@
     {
       "name": "greninja",
       "url": "/api/v2/pokemon/658/"
+    },
+    {
+      "name": "binacle",
+      "url": "/api/v2/pokemon/688/"
     },
     {
       "name": "barbaracle",
@@ -1772,12 +2836,20 @@
       "url": "/api/v2/pokemon/964/"
     },
     {
+      "name": "flamigo",
+      "url": "/api/v2/pokemon/973/"
+    },
+    {
       "name": "veluza",
       "url": "/api/v2/pokemon/976/"
     },
     {
       "name": "dondozo",
       "url": "/api/v2/pokemon/977/"
+    },
+    {
+      "name": "tatsugiri-curly",
+      "url": "/api/v2/pokemon/978/"
     },
     {
       "name": "clodsire",
@@ -1790,6 +2862,10 @@
     {
       "name": "basculin-blue-striped",
       "url": "/api/v2/pokemon/10016/"
+    },
+    {
+      "name": "keldeo-resolute",
+      "url": "/api/v2/pokemon/10024/"
     },
     {
       "name": "blastoise-mega",
@@ -1892,6 +2968,14 @@
       "url": "/api/v2/pokemon/10256/"
     },
     {
+      "name": "tatsugiri-droopy",
+      "url": "/api/v2/pokemon/10258/"
+    },
+    {
+      "name": "tatsugiri-stretchy",
+      "url": "/api/v2/pokemon/10259/"
+    },
+    {
       "name": "starmie-mega",
       "url": "/api/v2/pokemon/10280/"
     },
@@ -1918,6 +3002,22 @@
     {
       "name": "dragalge-mega",
       "url": "/api/v2/pokemon/10299/"
+    },
+    {
+      "name": "golisopod-mega",
+      "url": "/api/v2/pokemon/10316/"
+    },
+    {
+      "name": "tatsugiri-curly-mega",
+      "url": "/api/v2/pokemon/10322/"
+    },
+    {
+      "name": "tatsugiri-droopy-mega",
+      "url": "/api/v2/pokemon/10323/"
+    },
+    {
+      "name": "tatsugiri-stretchy-mega",
+      "url": "/api/v2/pokemon/10324/"
     }
   ]
 }

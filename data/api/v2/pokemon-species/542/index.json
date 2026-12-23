@@ -168,10 +168,65 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "ちいさい　ポケモンを　みつけるとうでの　カッターと　ねんちゃくいとではっぱの　ふくを　ぬう　しゅうせい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬을 발견하면 팔의 커터와 점착실로 잎사귀 옷을 만드는 습성이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Quand il trouve de petits Pokémon, il\nleur coud des vêtements de feuilles en\nutilisant ses coupoirs et son fil adhésif.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Findet es ein junges Pokémon, kann es nicht anders, als ihm mit seinen Scheren und Klebefäden ein Kleidchen zu nähen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se encuentra con un pequeño Pokémon, suele usar sus cuchillas y líquido viscoso para hacerle ropa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ha l'abitudine di cucire vestiti di foglie per i piccoli Pokémon che incontra, usando le lame sugli arti e filo viscoso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -190,10 +245,65 @@
       }
     },
     {
+      "flavor_text": "おちばが　はっこうする　ねつでタマゴを　あたためる。クルミルにはっぱで　おくるみを　つくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "낙엽이 발효되는 열로 알을 따뜻하게 한다. 잎사귀로 두르보의 포대기를 만든다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il réchauffe les œufs avec la chaleur\nde l’humus. Il fabrique des langes pour\nles Larveyette avec des feuilles.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Nutzt die Hitze kompostierenden Laubes zum Ausbrüten von Eiern. Es fertigt aus Blättern Kleidchen für Strawickl an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Calienta sus huevos con el calor desprendido por el humus. Hace mantillas con las hojas para Sewaddle.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Sfrutta il calore dell'humus per covare le sue uova e fabbrica coperte di foglie per avvolgere Sewaddle.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -212,6 +322,61 @@
       }
     },
     {
+      "flavor_text": "おさない　ポケモンを　みつけるとくちから　だす　ねんちゃくいとではっぱの　ふくを　ぬってあげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "어린 포켓몬을 보면 입에서 내뿜는 점착실로 잎사귀의 옷을 지어 준다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Begegnet es einem jungen Pokémon, näht es ihm mit den klebrigen Fäden aus seinem Mund ein Kleid aus Blättern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Si se encuentra con un Pokémon joven, segrega por la boca hilos pegadizos con los que le teje una prenda de ropa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Quando incontra un giovane Pokémon gli fa un vestito di foglie che cuce con il filo appiccicoso prodotto dalla bocca.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
       "flavor_text": "Upon finding a small Pokémon, it weaves\nclothing for it from leaves by using the\nsticky silk secreted from its mouth.",
       "language": {
         "name": "en",
@@ -220,6 +385,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "おさない　ポケモンを　みつけるとくちから　だす　ねんちゃくいとではっぱの　ふくを　ぬってあげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "어린 포켓몬을 보면 입에서 내뿜는 점착실로 잎사귀의 옷을 지어 준다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Begegnet es einem jungen Pokémon, näht es ihm mit den klebrigen Fäden aus seinem Mund ein Kleid aus Blättern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Si se encuentra con un Pokémon joven, segrega por la boca hilos pegadizos con los que le teje una prenda de ropa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Quando incontra un giovane Pokémon gli fa un vestito di foglie che cuce con il filo appiccicoso prodotto dalla bocca.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -627,6 +847,248 @@
       "version": {
         "name": "alpha-sapphire",
         "url": "/api/v2/version/26/"
+      }
+    },
+    {
+      "flavor_text": "おんこうで　ひごよくが　つよい。はっぱの　うでは　たいぼくを！\u0004\t一刀両断いっとうりょうだん一刀両断する　きれあじだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "온화하고 보호 본능이 강하다. 잎사귀로 된 팔은 거목을 일도양단할 정도로 예리하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "性情溫厚，保護慾強。葉子狀的手臂十分鋒利，足以將大樹一刀兩斷。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il est gentil et très protecteur. Ses bras faits de feuilles sont si affûtés qu’ils peuvent trancher un grand arbre d’un seul coup.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Dieses sanftmütige Pokémon hat einen starken Beschützerinstinkt. Ein Hieb seiner scharfen Blattarme genügt, um riesige Bäume zweizuteilen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "De carácter afable y marcado instinto protector. Las hojas de sus brazos son tan afiladas que pueden rebanar un gran árbol con un solo corte.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "È gentile e ha un forte istinto di protezione. Gli arti fatti di foglie sono così affilati da poter tagliare in due il tronco di un grosso albero.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "This gentle Pokémon has strong protective instincts. The leaves on its arms are sharp enough to slice a thick tree in half with one stroke.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "温厚で　庇護欲が　強い。葉っぱの　腕は　大木を！\u0004\t一刀両断いっとうりょうだん一刀両断する　切れ味だ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "性格温厚且保护欲强。叶子般的手臂锋利得能将大树一刀两断。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "De carácter afable y marcado instinto protector. Las hojas de sus brazos son tan afiladas que pueden rebanar un gran árbol con un solo corte.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "はっぱを　ぬって　ふくを　つくる。おだやかだが　おさない　ポケモンをねらう　てきには　ようしゃしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "잎사귀를 꿰매서 옷을 만든다. 온화하지만 어린 포켓몬을 노리는 적에게는 자비가 없다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "會拿葉子來縫製成衣服。雖然性情溫和，但絕不輕饒盯上幼小的寶可夢的傢伙。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "De nature calme, il fabrique des vêtements en tressant des feuilles. Il est impitoyable envers ceux qui s’attaquent aux jeunes Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Matrifol schneidert Kleidung aus Blättern. Es ist friedfertig, doch wenn jemand es auf jüngere Pokémon abgesehen hat, kennt es kein Erbarmen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Elabora vestimentas tejiendo hojas. Posee un carácter afable, pero se muestra implacable con los enemigos que atacan a los Pokémon jóvenes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Cuce foglie per farne dei vestiti. Ha un’indole pacifica, ma non ha pietà dei nemici che prendono di mira i Pokémon più giovani.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It fashions clothing from woven leaves. Though gentle in disposition, it will show no mercy to foes who target young Pokémon.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "葉っぱを　縫って　服を　作る。穏やかだが　幼い　ポケモンを狙う　敵には　容赦しない。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "会将叶子缝制成衣服。虽然性格温驯，但对盯上了幼小的宝可梦的敌人绝不手软。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Elabora vestimentas tejiendo hojas. Posee un carácter afable, pero se muestra implacable con los enemigos que atacan a los Pokémon jóvenes.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

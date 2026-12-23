@@ -191,7 +191,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/1849/"
+        "url": "/api/v2/machine/1932/"
       },
       "version_group": {
         "name": "scarlet-violet",
@@ -200,7 +200,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2085/"
+        "url": "/api/v2/machine/2168/"
       },
       "version_group": {
         "name": "the-indigo-disk",
@@ -209,7 +209,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2261/"
+        "url": "/api/v2/machine/2344/"
       },
       "version_group": {
         "name": "legends-za",
@@ -219,6 +219,72 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "すごい　れいきで　てきを　こうげきすばやさを　さげさせる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "엄청난 냉기로 적을 공격 스피드를 낮게 떨어뜨린다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Attaque de glace. Baisse la VITESSE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Senkt INIT-Wert des Gegners.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Ataque helado que baja la VELOCIDAD.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Attacco ghiaccio: riduce VELOCITÀ.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "An icy attack that\nlowers SPEED.",
       "language": {
         "name": "en",
@@ -227,6 +293,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "すごい　れいきで　てきを　こうげきすばやさを　さげさせる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Attaque de glace. Baisse la VITESSE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Senkt INIT-Wert des Gegners.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Ataque helado que baja la VELOCIDAD.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Attacco ghiaccio: riduce VELOCITÀ.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -241,6 +362,61 @@
       }
     },
     {
+      "flavor_text": "すごい　れいきで　てきを　こうげきすばやさを　さげさせる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Attaque glaciale. Baisse la VITESSE de l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den INIT.- Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Ataque helado que baja la VELOCIDAD.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Attacco gelido che riduce la VELOCITÀ del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "A chilling attack that\nlowers the foe’s SPEED.",
       "language": {
         "name": "en",
@@ -249,6 +425,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "すごい　れいきで　てきを　こうげきすばやさを　さげさせる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Attaque glaciale. Baisse la VITESSE de l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den INIT.- Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Ataque helado que baja la VELOCIDAD.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Attacco gelido che riduce la VELOCITÀ del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -263,6 +494,61 @@
       }
     },
     {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけてこうげきする。どうじに　あいてのすばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Attaque glaciale. Baisse la VITESSE de l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den INIT.-Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Ataque helado que baja la VELOCIDAD.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Attacco gelido che riduce la VELOCITÀ del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "A chilling wind is\nused to attack.\nIt also lowers the\nSPEED stat.",
       "language": {
         "name": "en",
@@ -271,6 +557,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけてこうげきする。どうじに　あいてのすばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 동시에 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque de vent froid blesse l'ennemi. Réduit aussi sa Vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den Initiative-Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca il nemico con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -285,6 +637,72 @@
       }
     },
     {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけてこうげきする。どうじに　あいてのすばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 동시에 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque de vent froid blesse l'ennemi. Réduit aussi sa Vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den Initiative-Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca il nemico con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "The user attacks with\na gust of chilled air.\nIt also lowers the\ntarget’s Speed stat.\n",
       "language": {
         "name": "en",
@@ -293,6 +711,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけてこうげきする。どうじに　あいてのすばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 동시에 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque de vent froid blesse l'ennemi. Réduit aussi sa Vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die den Initiative-Wert des Gegners senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca i nemici con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -307,10 +791,65 @@
       }
     },
     {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけて　こうげきする。あいての　すばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Une bourrasque de vent froid blesse\nl’ennemi. Réduit aussi sa Vitesse.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die dem Gegner Schaden zufügt und seinen Initiative-Wert senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad del objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca i nemici con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -326,6 +865,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけて　こうげきする。あいての　すばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die dem Gegner Schaden zufügt und seinen Initiative-Wert senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad del objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca i nemici con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -1022,7 +1616,205 @@
       }
     },
     {
-      "flavor_text": "The user attacks with a gust of chilled air.",
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけて　こうげきする。あいての　すばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "將冰冷的寒氣 吹向對手進行攻擊。 可降低對手的速度。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque de vent froid blesse l’ennemi. Réduit aussi sa Vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die gegnerischen Pokémon Schaden zufügt und ihren Initiative-Wert senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad de los rivales.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca i nemici intorno con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "凍てつく　冷気を相手に　吹きつけて　攻撃する。相手の　素早さを　さげる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "将结冰的冷气 吹向对手进行攻击。 会降低对手的速度。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que baja la Velocidad de los rivales.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "つめたい　れいきをあいてに　ふきつけて　こうげきする。あいての　すばやさを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "將冰冷的寒氣 吹向對手進行攻擊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque glaciale blesse l’ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die dem Ziel Schaden zufügt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa attacca il bersaglio con una folata di aria gelida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with a gust of freezing air.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1033,7 +1825,117 @@
       }
     },
     {
-      "flavor_text": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon's Speed stats.",
+      "flavor_text": "凍てつく冷気を相手に吹きつけて攻撃する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "将结冰的冷气 吹向对手进行攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "凍てつく　冷気を相手に　吹きつけて　攻撃する。相手の　素早さを　さげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 상대의 스피드를 떨어뜨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "將冰冷的寒氣 吹向對手進行攻擊。 可降低對手的速度。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque de vent froid blesse la cible et réduit sa Vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Eis-Attacke, die gegnerischen Pokémon Schaden zufügt und ihren Initiative-Wert senkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que reduce la Velocidad del objetivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio con una folata di aria gelida e ne riduce anche la Velocità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1041,6 +1943,160 @@
       "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "凍てつく　冷気を相手に　吹きつけて　攻撃する。相手の　素早さを　さげる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "将结冰的冷气 吹向对手进行攻击。 会降低对手的速度。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que reduce la Velocidad del objetivo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "凍てつく冷気を相手に吹きつけて攻撃する。少しのあいだ相手の動きを遅くする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "차가운 냉기를 상대에게 내뿜어 공격한다. 잠시 동안 상대의 움직임이 느려진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "將冰冷的寒氣 吹向對手進行攻擊。 在一小段時間內會讓對手的動作變慢。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Une bourrasque glaciale blesse la cible, ce qui baisse sa vitesse de déplacement pendant un court instant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender greift das Ziel mit eisigem Wind an. Getroffene Gegner bewegen sich für kurze Zeit langsamer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Ataque con aire helado que vuelve más lento al objetivo durante un breve período de tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio con una folata di aria gelida, rallentandone i movimenti per un po’ di tempo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with a gust of chilled air. This also makes targets move more slowly for a short time.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "凍てつく冷気を相手に吹きつけて攻撃する。少しのあいだ相手の動きを遅くする。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "将结冰的冷气吹向对手进行攻击。 会在一小段时间内 使对手的动作变得迟缓。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Un ataque con aire helado que vuelve más lento al objetivo durante un breve periodo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -1918,6 +2974,10 @@
       "url": "/api/v2/pokemon/561/"
     },
     {
+      "name": "cofagrigus",
+      "url": "/api/v2/pokemon/563/"
+    },
+    {
       "name": "tirtouga",
       "url": "/api/v2/pokemon/564/"
     },
@@ -2114,6 +3174,14 @@
       "url": "/api/v2/pokemon/818/"
     },
     {
+      "name": "nickit",
+      "url": "/api/v2/pokemon/827/"
+    },
+    {
+      "name": "thievul",
+      "url": "/api/v2/pokemon/828/"
+    },
+    {
       "name": "cramorant",
       "url": "/api/v2/pokemon/845/"
     },
@@ -2122,12 +3190,20 @@
       "url": "/api/v2/pokemon/862/"
     },
     {
+      "name": "perrserker",
+      "url": "/api/v2/pokemon/863/"
+    },
+    {
       "name": "cursola",
       "url": "/api/v2/pokemon/864/"
     },
     {
       "name": "mr-rime",
       "url": "/api/v2/pokemon/866/"
+    },
+    {
+      "name": "runerigus",
+      "url": "/api/v2/pokemon/867/"
     },
     {
       "name": "snom",
@@ -2442,6 +3518,10 @@
       "url": "/api/v2/pokemon/10153/"
     },
     {
+      "name": "meowth-galar",
+      "url": "/api/v2/pokemon/10161/"
+    },
+    {
       "name": "slowpoke-galar",
       "url": "/api/v2/pokemon/10164/"
     },
@@ -2578,12 +3658,36 @@
       "url": "/api/v2/pokemon/10306/"
     },
     {
+      "name": "darkrai-mega",
+      "url": "/api/v2/pokemon/10312/"
+    },
+    {
       "name": "golurk-mega",
       "url": "/api/v2/pokemon/10313/"
     },
     {
       "name": "crabominable-mega",
       "url": "/api/v2/pokemon/10315/"
+    },
+    {
+      "name": "golisopod-mega",
+      "url": "/api/v2/pokemon/10316/"
+    },
+    {
+      "name": "tatsugiri-curly-mega",
+      "url": "/api/v2/pokemon/10322/"
+    },
+    {
+      "name": "tatsugiri-droopy-mega",
+      "url": "/api/v2/pokemon/10323/"
+    },
+    {
+      "name": "tatsugiri-stretchy-mega",
+      "url": "/api/v2/pokemon/10324/"
+    },
+    {
+      "name": "baxcalibur-mega",
+      "url": "/api/v2/pokemon/10325/"
     }
   ]
 }

@@ -215,6 +215,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "すこしの　しげきに　はんのうしてばくはつする。バクダンボールというあだなで　こわがられて　いる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Il emmagasine des quantités énormes de courant électrique sous pression pouvant exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON speichert große Mengen Strom. Es explodiert oftmals ohne äußeren Einfluß.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Almacena energía eléctrica a gran presión. Suele explosionar ante la más mínima provocación",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Accumula energia elettrica ad alta pressione. Può esplodere alla minima provocazione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "It stores electric\nenergy under very\nhigh pressure.\fIt often explodes\nwith little or no\nprovocation.",
       "language": {
         "name": "en",
@@ -223,6 +278,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "ぼうだいな　エレクトン　エネルギーをためこんでおり　ちょっとしたしげきで　だいばくはつを　おこす",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Il emmagasine des quantités énormes de courant électrique sous pression pouvant exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON speichert große Mengen Strom. Es explodiert oftmals ohne äußeren Einfluß.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Almacena energía eléctrica a gran presión. Suele explosionar ante la más mínima provocación",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Accumula energia elettrica ad alta pressione. Può esplodere alla minima provocazione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -237,6 +347,61 @@
       }
     },
     {
+      "flavor_text": "すこしでも　しょうげきを　あたえるとたいないの　エレクトンエネルギーがあふれて　ばくはつ　してしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Il stocke de l'énergie électrique dans son corps, ce qui le rend instable et explosif.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON speichert Energie in seinem Körper. Die geringste Erschütterung läßt es explodieren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Almacena energía eléctrica en su cuerpo. El más leve shock puede provocar una gran explosión",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "L'elettricità accumulata nel suo corpo minaccia esplosioni apocalittiche in ogni momento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "Stores electrical\nenergy inside its\nbody. Even the\fslightest shock\ncould trigger a\nhuge explosion.",
       "language": {
         "name": "en",
@@ -245,6 +410,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "たいりょうのでんきエネルギーをもてあまし　ひまになるとばくはつして　あそぶので　きけん",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "대량의 전기 에너지를 지니고 있어서 한가해지면 폭발을 하며 놀기 때문에 위험하다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il est dangereux. S'il est trop chargé en électri-cité et qu'il s'ennuit, il explose.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es ist gefährlich. Besitzt es zu viel Elektrizität undFreizeit, amüsiert es sich, indem es explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es peligroso. Si almacena mucha electricidad yestá ocioso, se entretiene explosionando.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "È pericoloso. Se ha troppa elettricità e nonha di meglio da fare, si diverte ad esplodere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -259,6 +490,72 @@
       }
     },
     {
+      "flavor_text": "あふれるほどのでんきエネルギーをたいないにためこんでいるのですこしのしげきで　ばくはつする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "넘칠 정도의 전기에너지를 체내에 모으고있기 때문에 약간의 자극만으로도 폭발한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il stocke tel- lement d'énergie dans son corpsqu'une simple secousse peut le faire exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es speichert eine riesige Menge Elektrizität inseinem Körper. Es explodiert beim kleinsten Ruck.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Almacena una enorme cantidad de electricidad ensu cuerpo. Una pequeña sacudida le hará explotar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Immagazzinando elettricità in sovrabbondanza,esplode alla minima provocazione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "It stores an over­\nflowing amount of\nelectric energy\finside its body.\nEven a small shock\nmakes it explode.",
       "language": {
         "name": "en",
@@ -267,6 +564,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーをためこむほどこうそくで　うごけるようになるがそのぶん　ばくはつ　しやすい",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Plus il charge d'énergie, plus il est rapide.Il devient alors plus à même d'exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Je länger es sich auflädt, desto schneller ist es.Dadurch steigt das Risiko, frühzeitig zu explodieren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Cuanta más energía almacena, mayor velocidad alcanza.Aunque, el riesgo de que explote es también mayor.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "L'energia che immagazzina lo fa andare sempre piùveloce, ma lo fa anche esplodere più facilmente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -281,6 +633,61 @@
       }
     },
     {
+      "flavor_text": "くうきちゅうの　でんきエネルギーを　たべる。カミナリの　おちる　ひは　でんきを　たべすぎたマルマインが　あちらこちらで　だいばくはつする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "ELECTRODE mange l'électricité qui se trouve dans l'atmosphère. Les jours d'orage, on peut voir ce POKéMON exploser sans arrêt parce qu'il a avalé trop d'électricité.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "LEKTROBAL ernährt sich von Elektrizität aus der Atmosphäre. An Tagen, an denen es blitzt, explodiert dieses POKéMON dauernd, da es zu viel Elektrizität zu sich nimmt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Los ELECTRODE se alimentan de la electricidad de la atmósfera. En días de tormenta con rayos, es fácil verlos explotando por todos lados tras haber consumido demasiada electricidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "ELECTRODE si nutre dell'elettricità presente nell'atmosfera. Quando i fulmini solcano il cielo, è possibile scorgere molti di questi POKéMON esplodere per aver ingerito un'eccessiva dose di elettricità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "ELECTRODE eats electricity in the\natmosphere. On days when lightning\nstrikes, you can see this POKéMON\fexploding all over the place from\neating too much electricity.",
       "language": {
         "name": "en",
@@ -289,6 +696,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "でんきに　ひきよせられる　せいしつを　もつ。おもに　はつでんしょに　あつまってきて　つくったばかりの　でんきを　たべてしまう　こまりものだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "L'une des caractéristiques d'ELECTRODE est son attirance pour l'électricité. Ces POKéMON posent problème lorsqu'ils se rassemblent dans les usines d'électricité pour se nourrir de courant fraîchement généré.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Typisch für LEKTROBAL ist seine große Faszination für Elektrizität. Es ist ein problematisches POKéMON, das sich meistens in Kraftwerken niederlässt, wo es sich von frisch erzeugtem Strom ernähren kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Una de las características de ELECTRODE es la atracción que siente hacia la electricidad. Son POKéMON problemáticos que suelen agruparse cerca de centrales eléctricas para nutrirse de la energía recién generada.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Una delle caratteristiche di ELECTRODE è la sua affinità con l'elettricità. Si tratta di un POKéMON problematico che spesso si raduna attorno alle centrali elettriche per trarre nutri- mento dall'elettricità appena generata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -303,6 +765,61 @@
       }
     },
     {
+      "flavor_text": "はつでんしょに　たいりょうはっせいする。でんきを　たべてしまうため　ちかくの　まちではだいていでんが　おこり　おおさわぎに　なる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Ils apparaissent en grand nombre près des centrales électriques. Comme ils se nourrissent d'électricité, ils causent d'énormes pannes dans les villes voisines.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "In der Umgebung von Kraftwerken kann man sie sehr häufig antreffen. Da sie sich von Elektrizität ernähren, können sie Stromausfälle in Städten verursachen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se agrupa con muchos otros junto a las plantas de energía eléctrica. Como se alimenta de electricidad, causa grandes y caóticos apagones en ciudades próximas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Nutrendosi di elettricità, gli ELECTRODE si aggirano numerosi attorno alle centrali elettriche, talvolta causando blackout e ingenti disagi nelle città circostanti.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "They appear in great numbers at electric\npower plants. Because they feed on\nelectricity, they cause massive and\nchaotic blackouts in nearby cities.",
       "language": {
         "name": "en",
@@ -311,6 +828,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "すこしの　しげきに　はんのうしてばくはつする。バクダンボールというあだなで　こわがられて　いる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il explose au moindre choc. Son seul surnom de «Bomb Ball» suffit à effrayer ses adversaires.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es explodiert schon bei kleinsten Reizen. Sein Spitzname „Die Bombenkugel“ spiegelt die Furcht der Menschen wider.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Explotan a la mínima. Por eso se les tiene mucho miedo. Estos POKéMON reciben el mote de “Bomba Ball”.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Può esplodere anche alla minima provocazione. Lo chiamano “Bomba Ball”.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -325,6 +897,61 @@
       }
     },
     {
+      "flavor_text": "ぼうだいな　エレクトン　エネルギーをためこんでおり　ちょっとしたしげきで　だいばくはつを　おこす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il emmagasine des quantités énormes de courant électrique sous pression pouvant exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON speichert große Mengen Strom. Es explodiert oftmals ohne äußeren Einfluss.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Almacena energía eléctrica a gran presión. Suele explotar a la mínima provocación.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Accumula energia elettrica ad alta pressione. Può esplodere alla minima provocazione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It stores electric energy under very high\npressure. It often explodes with little or\nno provocation.",
       "language": {
         "name": "en",
@@ -333,6 +960,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il se laisse porter par les vents lorsque son corps est gonflé d'électricité à en éclater.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -347,6 +1040,72 @@
       }
     },
     {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il se laisse porter par les vents lorsque son corps est gonflé d'électricité à en éclater.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It is known to drift on winds if it\nis bloated to bursting with stored\nelectricity.",
       "language": {
         "name": "en",
@@ -355,6 +1114,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il se laisse porter par les vents lorsque son corps est gonflé d'électricité à en éclater.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -369,6 +1194,72 @@
       }
     },
     {
+      "flavor_text": "たいりょうの　でんきエネルギーをもてあまし　ひまに　なるとばくはつして　あそぶので　きけん。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "대량의 전기 에너지를 주체하지 못하고 한가해지면 폭발하며 놀기 때문에 위험하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il est dangereux. S'il est trop chargé en électricité et qu'il s'ennuie, il explose.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es ist gefährlich. Besitzt es zu viel Elektrizität und Freizeit, amü- siert es sich, indem es explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es peligroso. Si almacena mucha electricidad y está ocioso, se entretiene explosionando.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Considerato pericoloso. Se ha troppa elettricità e non ha di meglio da fare, si diverte ad esplodere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It is dangerous. If it has too much\nelectricity and has nothing to do,\nit amuses itself by exploding.",
       "language": {
         "name": "en",
@@ -377,6 +1268,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "あふれるほどの　でんきエネルギーをたいないに　ためこんでいるのですこしの　しげきで　ばくはつする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "넘칠 정도의 전기 에너지를 체내에 모으고 있기 때문에 약간의 자극만으로도 폭발한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il stocke tellement d'énergie dans son corps qu'une simple secousse peut le faire exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es speichert eine riesige Menge Elektrizität in seinem Körper. Es explodiert beim kleinsten Ruck.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Almacena una enorme cantidad de electricidad en su cuerpo. Una pequeña sacudida le hará explotar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Dato che accumula nel proprio corpo un'incredibile quantità di elettricità, esplode alla minima provocazione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -391,10 +1348,65 @@
       }
     },
     {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il se laisse porter par les vents\nlorsque son corps est gonflé\nd’électricité à en éclater.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -413,10 +1425,65 @@
       }
     },
     {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il se laisse porter par les vents\nlorsque son corps est gonflé\nd’électricité à en éclater.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -432,6 +1499,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -443,6 +1565,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어오른 붐볼이 바람에 날려오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es lässt sich vom Wind treiben, wenn es so voller Elektrizität ist, dass es fast explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Se lo lleva el viento si se hincha con la electricidad que almacena.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Quando ha accumulato elettricità fino quasi a scoppiare, si fa trasportare dal vento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1095,7 +2272,326 @@
       }
     },
     {
-      "flavor_text": "The tissue on the surface of its body is curiously similar in\ncomposition to an Apricorn. When irritated, this Pokémon lets\nloose an electric current equal to 20 lightning bolts.",
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어 오른 붐볼이 바람에 날려 오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Parfois, quand son corps est tellement chargé d’électricité qu’il est sur le point d’éclater, il se laisse porter par le vent.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es so viel Elektrizität getankt hat, dass es kurz vorm Bersten steht, lässt es sich mitunter vom Wind treiben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "El viento a veces arrastra Electrode hinchados por almacenar demasiada electricidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "A volte il vento trasporta degli Electrode che hanno accumulato troppa elettricità gonfiandosi fino quasi a scoppiare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It is known to drift on winds if it is bloated to bursting with stored electricity.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "電気エネルギーを　ためすぎてぱんぱんに　膨らんだ　マルマインが風に　流されてくることが　ある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "El viento a veces arrastra Electrode hinchados por almacenar demasiada electricidad.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためすぎてぱんぱんに　ふくらんだ　マルマインがかぜに　ながされてくることが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 너무 모아서 팽팽히 부풀어 오른 붐볼이 바람에 날려 오는 경우가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Parfois, quand son corps est tellement chargé d’électricité qu’il est sur le point d’éclater, il se laisse porter par le vent.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es so viel Elektrizität getankt hat, dass es kurz vorm Bersten steht, lässt es sich mitunter vom Wind treiben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "El viento a veces arrastra Electrode hinchados por almacenar demasiada electricidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "A volte il vento trasporta degli Electrode che hanno accumulato troppa elettricità gonfiandosi fino quasi a scoppiare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It is known to drift on winds if it is bloated to bursting with stored electricity.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "電気エネルギーを　ためすぎてぱんぱんに　膨らんだ　マルマインが風に　流されてくることが　ある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "El viento a veces arrastra Electrode hinchados por almacenar demasiada electricidad.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体表の組織　ぼんぐりの成分と　極めて近く　不思議。　苛立ちしときに　放つ電流は　落雷　２０回分に　匹敵す。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "신기하게도 표면의 조직이 규토리의 성분과 매우 흡사하다. 화가 났을 때 방출하는 전류는 벼락이 20번 떨어진 것에 필적한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "體表的組織與球果的成分極為接近，實在不可思議。當牠情緒焦躁時所放出的電流，能量足以匹敵２０次的落雷。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Son enveloppe corporelle est étrangement semblable à celle des Noigrumes. S’il est irrité, il relâche un courant électrique dont l’intensité atteint vingt fois celle de la foudre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Sonderbarerweise ähnelt seine Körperoberfläche der einer Aprikoko. Die elektrische Kraft, die es bei Frustration entlädt, gleicht der von zwanzig Blitzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Curiosamente, su complexión superficial es muy semejante a la de un bonguri. Cuando se enoja, la electricidad que emite es veinte veces más potente que la de un rayo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Arduo spiegare come la sua struttura superficiale sia estremamente affine a quella delle ghicocche. L’elettricità che eietta se adirato è pari a quella di 20 folgori.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "The tissue on the surface of its body is curiously similar in composition to an Apricorn. When irritated, this Pokémon lets loose an electric current equal to 20 lightning bolts.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1103,6 +2599,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "体表の組織　ぼんぐりの成分と　極めて近く　不思議。　苛立ちしときに　放つ電流は　落雷　２０回分に　匹敵す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "体表的组织与球果的成分极为接近，不可思议。当它情绪焦躁时所放出的电流，能量足以匹敌２０次的落雷。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Curiosamente, su complexión superficial es muy semejante a la de un bonguri. Cuando se enoja, la electricidad que emite es veinte veces más potente que la de un rayo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "でんきエネルギーを　ためこむほどこうそくで　うごけるようになるがそのぶん　ばくはつ　しやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "전기 에너지를 모을수록 고속으로 이동할 수 있게 되나 그만큼 폭발하기도 쉬워진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "雖然儲存的電能越多，移動的速度也會變得越快，但同時也會變得更容易爆炸。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Plus il accumule de l’énergie de type Électrik, plus il est rapide. Mais il a aussi davantage de chances d’exploser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Je mehr elektrische Energie es speichert, desto schneller ist es. Allerdings steigt dabei auch das Risiko, dass es explodiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Cuanta más energía almacena, mayor velocidad alcanza, aunque aumenta también el riesgo de que explote.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "L’energia Elettro che immagazzina lo fa andare sempre più veloce, ma lo fa anche esplodere più facilmente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "The more energy it charges up, the faster it gets. But this also makes it more likely to explode.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "電気エネルギーを　溜めこむほど高速で　動けるようになるがそのぶん　爆発　しやすい。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "虽然存储的电能越多就越是能够高速移动，但同时也会更容易爆炸。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Cuanta más energía almacena, mayor velocidad alcanza, aunque aumenta también el riesgo de que explote.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "すこしの　しげきに　はんのうしてばくはつする。　バクダンボールというあだなで　こわがられている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "작은 자극에도 반응해서 폭발한다. 폭탄볼이라 불리며 두려움의 대상이 되고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "稍微受點刺激就會爆炸，因此得到了炸彈球的外號，被人們深深恐懼。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il explose au moindre choc. Son surnom, « Bombe Ball », suffit à effrayer ses adversaires.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Es explodiert schon bei kleinsten Reizen und ist unter dem Spitznamen „Bombenkugel“ gefürchtet.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Como explotan a la mínima, se les tiene mucho miedo. Reciben el mote de Bomba Ball.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Può esplodere al minimo urto. Temuto da tutti, è conosciuto con il nomignolo di \"Bomba Ball\".",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It explodes in response to even minor stimuli. It is feared, with the nickname of the Bomb Ball.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "少しの　刺激に　反応して爆発する。　バクダンボールというあだ名で　怖がられている。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Como explotan a la mínima, se les tiene mucho miedo. Reciben el mote de Bomba Ball.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

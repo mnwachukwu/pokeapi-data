@@ -93,10 +93,10 @@
         },
         "black-white": {
           "animated": {
-            "back_shiny": null,
+            "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/shiny/10253.gif",
             "back_female": null,
             "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10253.gif",
-            "back_default": null,
+            "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/10253.gif",
             "front_female": null,
             "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10253.gif",
             "back_shiny_female": null,
@@ -399,7 +399,14 @@
       }
     },
     {
-      "name": "Forme de Paldéa",
+      "name": "帕底亞的樣子",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "name": "Forme de Paldea",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
@@ -418,11 +425,18 @@
         "name": "ja",
         "url": "/api/v2/language/11/"
       }
+    },
+    {
+      "name": "帕底亚的样子",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
     }
   ],
   "names": [
     {
-      "name": "Axoloto de Paldéa",
+      "name": "Axoloto de Paldea",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"

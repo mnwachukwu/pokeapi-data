@@ -212,6 +212,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "ペットとして　にんきが　たかい。また　けで　おおわれた　しっぽはながいきする　シンボルだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Il se cache au fond de l'eau pour guetter sa proie. Ses oreilles sont des gouvernails.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON lauert im Wasser auf Beute. Die Ohren dienen beim Schwimmen zur Orientierung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Se oculta en el agua para cazar a sus presas. Al nadar rápidamente mueve sus orejas para nivelarse",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Nascosto in acqua si avvicina alla preda ignara. Nuota veloce e muove le orecchie per bilanciarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "Often hides in\nwater to stalk\nunwary prey. For\fswimming fast, it\nmoves its ears to\nmaintain balance.",
       "language": {
         "name": "en",
@@ -220,6 +275,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "しばしば　すいちゅうに　かくれえものを　ねらう。はやく　およぐときみみを　うごかして　バランスをとる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Il se cache au fond de l'eau pour guetter sa proie. Ses oreilles sont des gouvernails.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON lauert im Wasser auf Beute. Die Ohren dienen beim Schwimmen zur Orientierung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Se oculta en el agua para cazar a sus presas. Al nadar rápidamente mueve sus orejas para nivelarse",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Nascosto in acqua si avvicina alla preda ignara. Nuota veloce e muove le orecchie per bilanciarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -234,6 +344,61 @@
       }
     },
     {
+      "flavor_text": "ポカンと　あたまを　たたかれるときこうらに　ひっこんで　よける。でもちょっとだけ　シッポがでているよ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Attaqué, il cache sa tête dans sa carapace, mais son corps trop gros ne peut y tenir en entier.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Bei Gefahr zieht dieses POKéMON seinen Kopf ein. Die Schwanzspitze ragt jedoch aus dem Panzer heraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Si es golpeado, esconderá su cabeza. Aun así, su cola puede seguir golpeando",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Quando si sente minacciato ritira la testa nella corazza, mentre la coda sporge sempre un po'.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "When tapped, this\nPOKéMON will pull\nin its head, but\fits tail will\nstill stick out a\nlittle bit.",
       "language": {
         "name": "en",
@@ -242,6 +407,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "ながいきのシンボルと　されている。こうらにコケがついているのはとくにながいきのカメールだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "장수의 상징으로 여겨지고 있다 껍질에 이끼가 붙어있는 것은 특별히 장수를 한 거북이다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il est considéré comme un symbole de longévité. Lesalgues accrochées à sa carapace indiquent son âge.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es gilt als Symbol von Langlebigkeit. Ist sein Panzermit Algen übersät, ist SCHILLOK sehr alt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es reconocido como símbolo de longevidad. LosWARTORTLE ancianos tienen algas sobre el caparazón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "È considerato un simbolo di longe- vità. Se ci sonoalghe sul suo guscio, allora è molto anziano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -256,6 +487,72 @@
       }
     },
     {
+      "flavor_text": "ふさふさのみみと　しっぽをたくみにあやつって　すいちゅうでのバランスをたもつ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "탐스러운 귀와 꼬리를 능숙하게 다뤄서 수중에서의 밸런스를 유지한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il contrôle ef- ficacement sa queue et sesoreilles pour nager encore plus vite.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es balanciert ge- schickt mit seinen buschigen Ohrenund dem Schwanz, während es im Wasser schwimmt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Utiliza sus peludas orejas y patas paramantener el equilibrio al nadar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Controlla abil- mente le orecchie e la coda copertedi pelo, mantenen- do l'equilibrio mentre nuota.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "It cleverly con­\ntrols its furry\nears and tail to\fmaintain its\nbalance while\nswimming.",
       "language": {
         "name": "en",
@@ -264,6 +561,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "ながくて　ふさふさのしっぽはながいきのシンボル。とくにおとしよりににんきがある",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sa longue queue est un symbole de longévité. Il estainsi très appré- cié par les per- sonnes âgées.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sein langer und buschiger Schwanz zeugt von Lang-lebigkeit. Darum ist es bei alten Menschen beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y peluda que simbolizala longevidad y le hace popular entre los mayores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "La coda lunga e folta è un simbolo di longevità, chelo rende popolare tra le persone anziane.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -278,6 +630,61 @@
       }
     },
     {
+      "flavor_text": "ふさふさの　けで　おおわれた　おおきな　しっぽはながいき　するほど　ふかい　いろあいに　かわる。こうらの　キズは　つわものの　あかし。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "CARABAFFE a une large queue recouverte d'une épaisse fourrure. Elle devient de plus en plus foncée avec l'âge. Les éraflures sur la carapace de ce POKéMON témoignent de son expérience au combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SCHILLOK hat einen langen, buschigen Schweif, dessen Farbe intensiver wird, wenn es altert. Die Kratzer auf seinem Panzer zeugen von seiner Kampfkraft.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y cubierta de un pelo abundante y grueso que se torna más oscuro a medida que crece. Los arañazos que tiene en el caparazón dan fe de lo buen guerrero que es.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "La grande coda di WARTORTLE è coperta da una folta pelliccia, che diventa sempre più scura con l'avanzare dell'età. I graffi sulla corazza indicano la potenza di questo POKéMON come lottatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "Its tail is large and covered with a rich,\nthick fur. The tail becomes increasingly\ndeeper in color as WARTORTLE ages.\fThe scratches on its shell are evidence\nof this POKéMON’s toughness as a\nbattler.",
       "language": {
         "name": "en",
@@ -286,6 +693,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "ふさふさの　けで　おおわれた　おおきな　しっぽはながいき　するほど　ふかい　いろあいに　かわる。こうらの　キズは　つわものの　あかし。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "CARABAFFE a une large queue recouverte d'une épaisse fourrure. Elle devient de plus en plus foncée avec l'âge. Les éraflures sur la carapace de ce POKéMON témoignent de son expérience au combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SCHILLOK hat einen langen, buschigen Schweif, dessen Farbe intensiver wird, wenn es altert. Die Kratzer auf seinem Panzer zeugen von seiner Kampfkraft.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y cubierta de un pelo abundante y grueso que se torna más oscuro a medida que crece. Los arañazos que tiene en el caparazón dan fe de lo buen guerrero que es.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "La grande coda di WARTORTLE è coperta da una folta pelliccia, che diventa sempre più scura con l'avanzare dell'età. I graffi sulla corazza indicano la potenza di questo POKéMON come lottatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -300,6 +762,61 @@
       }
     },
     {
+      "flavor_text": "ふさふさの　けで　おおわれた　おおきな　しっぽはながいき　するほど　ふかい　いろあいに　かわる。こうらの　キズは　つわものの　あかし。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "CARABAFFE a une large queue recouverte d'une épaisse fourrure qui devient foncée avec l'âge. Les éraflures sur sa carapace témoignent de son expérience au combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "SCHILLOK hat einen langen, buschigen Schweif, dessen Farbe intensiver wird, wenn es altert. Die Kratzer auf seinem Panzer zeugen von seiner Kampfkraft.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y cubierta de un pelo abundante y grueso que se torna oscuro con la edad. Los arañazos del caparazón muestran lo buen guerrero que es.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "La grande coda di WARTORTLE è coperta da una folta pelliccia, che si scurisce con l'avanzare dell'età. I graffi sulla corazza testimoniano la sua potenza di lottatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "Its large tail is covered with rich, thick\nfur that deepens in color with age.\nThe scratches on its shell are evidence\nof this POKéMON’s toughness in battle.",
       "language": {
         "name": "en",
@@ -308,6 +825,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "ペットとして　にんきが　たかい。また　けで　おおわれた　しっぽはながいきする　シンボルだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON est très apprécié comme animal de compagnie. La fourrure sur sa queue est le symbole de sa longévité.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON ist als Haustier sehr beliebt. Sein mit Fell überzogener Schwanz ist ein Beweis seiner Langlebigkeit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es el POKéMON que se suele tener como mascota. La cola tan larga y peluda que posee simboliza lo longevo que es.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Molti ne tengono uno in casa, come compagnia. La coda ricoperta di pelliccia è simbolo di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -322,6 +894,61 @@
       }
     },
     {
+      "flavor_text": "しばしば　すいちゅうに　かくれえものを　ねらう。はやく　およぐときみみを　うごかして　バランスをとる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il se cache au fond de l'eau pour guetter sa proie. Ses oreilles sont des gouvernails.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON lauert im Wasser auf Beute. Die Ohren dienen beim Schwimmen zur Orientierung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Se oculta en el agua para cazar a sus presas. Al nadar rápidamente mueve las orejas para nivelarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Si avvicina alla preda ignara nascondendosi nell'acqua. Nuota veloce bilanciandosi con le orecchie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It often hides in water to stalk unwary\nprey. For fast swimming, it moves its\nears to maintain balance.",
       "language": {
         "name": "en",
@@ -330,6 +957,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "On prétend qu'il vit 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -344,6 +1037,72 @@
       }
     },
     {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "On prétend qu'il vit 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It is said to live 10,000 years.\nIts furry tail is popular as a\nsymbol of longevity.",
       "language": {
         "name": "en",
@@ -352,6 +1111,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "On prétend qu'il vit 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -366,6 +1191,72 @@
       }
     },
     {
+      "flavor_text": "ながいきの　シンボルと　されている。こうらに　コケが　ついているのはとくに　ながいきの　カメールだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "장수의 상징으로 여겨진다. 등껍질에 이끼가 붙어 있는 것은 특히 장수한 어니부기다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il est considéré comme un symbole de longévité. Les algues accrochées à sa carapace indiquent son âge.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es gilt als Symbol von Langlebig- keit. Ist sein Panzer mit Moos übersät, ist SCHILLOK sehr alt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es reconocido como símbolo de longevidad. Los WARTORTLE ancianos tienen algas sobre el caparazón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Viene considerato un simbolo di longevità. Se ci sono alghe sul suo guscio, allora è molto anziano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It is a well-established symbol of\nlongevity. If its shell has algae on it,\nthat WARTORTLE is very old.",
       "language": {
         "name": "en",
@@ -374,6 +1265,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "ふさふさの　みみと　しっぽをたくみに　あやつって　すいちゅうでのバランスを　たもつ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "탐스러운 귀와 꼬리를 능숙하게 다뤄서 수중에서의 밸런스를 유지한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il contrôle efficacement sa queue et ses oreilles pour nager encore plus vite.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es balanciert geschickt mit seinen buschigen Ohren und dem Schweif, während es im Wasser schwimmt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Utiliza sus peludas orejas y patas para mantener el equilibrio al nadar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Controlla abilmente le orecchie e la coda coperte di pelo, mantenendo l'equilibrio mentre nuota.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -388,10 +1345,65 @@
       }
     },
     {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10 000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -410,10 +1422,65 @@
       }
     },
     {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "On prétend qu’il vit 10 000 ans.\nSa queue duveteuse est un\nsymbole de longévité populaire.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10 000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -429,6 +1496,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10 000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -440,6 +1562,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "만년의 수명을 가지고 있다고들 말한다. 치렁치렁한 꼬리는 장수의 상징으로써 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein Symbol für langes Leben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive 10 000 años. Su peluda cola es un símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. Ha la coda ricoperta da una folta pelliccia, indice di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1331,6 +2508,611 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "만 년의 수명을 가지고 있다고 전해진다. 치렁치렁한 꼬리는 장수의 상징으로서 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "On dit que ce Pokémon peut atteindre l’âge de 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein beliebtes Symbol für Langlebigkeit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive diez mil años. Su peluda cola es popular como símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. La sua coda dalla folta pelliccia è simbolo di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It is said to live 10,000 years. Its furry tail is popular as a symbol of longevity.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "１万年の　寿命を　持つと言われている。ふさふさの　尻尾は長生きの　シンボルとして　人気。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive diez mil años. Su peluda cola es popular como símbolo de longevidad.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "いちまんねんの　じゅみょうを　もつといわれている。ふさふさの　しっぽはながいきの　シンボルとして　にんき。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "만 년의 수명을 가지고 있다고 전해진다. 치렁치렁한 꼬리는 장수의 상징으로서 인기가 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "On dit que ce Pokémon peut atteindre l’âge de 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Man sagt, es werde 10 000 Jahre alt. Sein buschiger Schweif ist ein beliebtes Symbol für Langlebigkeit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive diez mil años. Su peluda cola es popular como símbolo de longevidad.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Pare che viva 10.000 anni. La sua coda dalla folta pelliccia è simbolo di longevità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It is said to live 10,000 years. Its furry tail is popular as a symbol of longevity.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "１万年の　寿命を　持つと言われている。ふさふさの　尻尾は長生きの　シンボルとして　人気。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que vive diez mil años. Su peluda cola es popular como símbolo de longevidad.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "ながくて　ふさふさの　しっぽはながいきの　シンボル。とくに　おとしよりに　にんきがある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "길고 탐스러운 꼬리는 장수의 상징이다. 노인층에게 특히 인기가 많다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "蓬蓬鬆鬆的長尾巴被視為是長壽的象徵。特別深受老年人喜愛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Sa longue queue touffue est un symbole de longévité. Les personnes âgées apprécient donc particulièrement ce Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Sein langer und buschiger Schweif zeugt von Langlebigkeit. Es ist besonders bei älteren Menschen beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y peluda que simboliza la longevidad y lo hace popular entre los mayores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "La coda lunga e folta è simbolo di longevità. È un Pokémon particolarmente popolare tra le persone anziane.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Wartortle’s long, furry tail is a symbol of longevity, so this Pokémon is quite popular among older people.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "長くて　ふさふさの　尻尾は長生きの　シンボル。とくに　お年寄りに　人気がある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "长而蓬松的尾巴是长寿的象征，深受长者的喜爱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una cola larga y peluda que simboliza la longevidad y lo hace popular entre los mayores.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "しばしば　すいちゅうに　かくれえものを　ねらう。　こうそくで　およぐときみみで　バランスをとる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "종종 물속에 숨어서 먹잇감을 노린다. 고속으로 헤엄칠 때는 귀로 균형을 잡는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "經常躲在水中伺機襲擊獵物。高速游泳時會用耳朵來保持平衡。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il se cache souvent dans l’eau pour guetter ses proies. Ses oreilles lui permettent de rester stable quand il nage à grande vitesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon lauert oft im Wasser auf Beute. Beim schnellen Schwimmen hält es mit seinen Ohren das Gleichgewicht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Suele ocultarse en el agua para cazar a sus presas. Al nadar rápidamente, mueve las orejas para estabilizarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Spesso si nasconde in acqua per cacciare le prede. Quando nuota ad alta velocità si bilancia con le orecchie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It often hides in water to stalk unwary prey. While swimming quickly, it moves its ears to maintain balance.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "しばしば　水中に　隠れ獲物を　狙う。　高速で　泳ぐとき耳で　バランスをとる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "经常潜伏在水中伺机袭击猎物。高速游泳时会用耳朵来保持平衡。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Suele ocultarse en el agua para cazar a sus presas. Al nadar rápidamente, mueve las orejas para estabilizarse.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "ポカンと　あたまを　たたかれるときこうらに　ひっこんで　よける。　でもちょっとだけ　しっぽが　でているよ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "딱 하고 머리를 맞을 때 등껍질로 숨어서 피한다. 하지만 꼬리가 살짝 삐져나와 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "如果有人打牠的頭，牠會縮進殼裡來躲避，但會留下一小截尾巴在外面。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Quand on lui tapote la tête, il se cache dans sa carapace, mais son corps ne peut pas y tenir en entier.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es einen Schlag auf den Kopf bekommt, zieht es sich in seinen Panzer zurück. Seine Schwanzspitze ragt jedoch ein wenig heraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Si le dan un golpecito en la cabeza, retrae el cuerpo en el caparazón para protegerse, aunque la punta de la cola siempre le asoma un poco.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Quando sta per ricevere un colpo sulla testa si ritira nella corazza per evitarlo. La coda, però, resta sempre un po’ fuori.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "When tapped on its head, this Pokémon will pull it in, but its tail will still stick out a little bit.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "ポカンと　頭を　叩かれるとき甲羅に　引っこんで　避ける。　でもちょっとだけ　尻尾が　出ているよ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "如果拍打它的头部，它会把头缩进壳里，但尾巴还是会露出来一点点。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Si le dan un golpecito en la cabeza, retrae el cuerpo en el caparazón para protegerse, aunque la punta de la cola siempre se le asoma un poco.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

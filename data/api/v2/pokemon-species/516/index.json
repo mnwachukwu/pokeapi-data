@@ -182,10 +182,65 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "あたまの　ふさに　みずを　ためる。ちょすいりょうが　へると　しっぽでみずを　すいあげて　ほきゅうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "머리의 송아리에 물을 모은다. 모아둔 물의 양이 줄어들면 꼬리로 물을 빨아올려 보급한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il stocke de l’eau dans les mèches de sa\ntête. Quand il est à sec, il se ravitaille\nen aspirant de l’eau par la queue.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Speichert Wasser im Büschel auf seinem Kopf. Sinkt der Wasserstand, tankt es über seinen Schweif neue Flüssigkeit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Acumula agua en su pelo. Cuando le falta agua a su organismo, la cola absorbe líquido para recuperar el equilibrio.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Accumula acqua nel ciuffo. Quando il livello di acqua diminuisce, fa rifornimento aspirandola dalla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -204,10 +259,65 @@
       }
     },
     {
+      "flavor_text": "しっぽから　こうあつの　みずをはっしゃすると　コンクリートのかべも　はかいする　いりょく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "꼬리에서 발사하는 고압의 물은 콘크리트 벽도 파괴할 수 있는 위력을 지녔다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Le jet d’eau à haute pression qu’il\npropulse par la queue est assez puissant\npour traverser un mur de béton.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es schießt mit so hohem Druck Wasser aus seinem Schweif, dass selbst Betonwände den Kürzeren ziehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Cuando lanza agua a alta presión con su cola, puede incluso resquebrajar una pared de cemento.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Spruzza dalla coda un getto d’acqua ad alta pressione, con una potenza tale da distruggere anche pareti di cemento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -226,6 +336,61 @@
       }
     },
     {
+      "flavor_text": "みずが　きれいな　ばしょを　このむ。あたまに　ためこんだ　みずがへるとしっぽから　すいあげて　ほきゅう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "물이 깨끗한 장소를 좋아한다. 머리에 모아둔 물이 줄어들면 꼬리에서 빨아올려 보급한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Hält sich bevorzugt in reinen Gewässern auf. Geht ihm das Wasser in seinem Kopf aus, tankt es mit seinem Schweif nach.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Le encantan los lugares con agua limpia. Cuando desciende el nivel de agua de su pelo, se abastece a través de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Predilige i luoghi dove l'acqua è pura. Se l'acqua che ha sul capo diminuisce, ne aggiunge altra aspirandola con la coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
       "flavor_text": "It prefers places with clean water.\nWhen its tuft runs low, it replenishes\nit by siphoning up water with its tail.",
       "language": {
         "name": "en",
@@ -234,6 +399,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "みずが　きれいな　ばしょを　このむ。あたまに　ためこんだ　みずがへるとしっぽから　すいあげて　ほきゅう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "물이 깨끗한 장소를 좋아한다. 머리에 모아둔 물이 줄어들면 꼬리에서 빨아올려 보급한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Hält sich bevorzugt in reinen Gewässern auf. Geht ihm das Wasser in seinem Kopf aus, tankt es mit seinem Schweif nach.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Le encantan los lugares con agua limpia. Cuando desciende el nivel de agua de su pelo, se abastece a través de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Predilige i luoghi dove l'acqua è pura. Se l'acqua che ha sul capo diminuisce, ne aggiunge altra aspirandola con la coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -641,6 +861,127 @@
       "version": {
         "name": "alpha-sapphire",
         "url": "/api/v2/version/26/"
+      }
+    },
+    {
+      "flavor_text": "みずが　きれいな　ばしょを　このむ。あたまに　ためこんだ　みずがへるとしっぽから　すいあげて　ほきゅう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "물이 깨끗한 장소를 좋아한다. 머리에 모아 둔 물이 줄어들면 꼬리로 빨아올려 보충한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "喜歡水質乾淨的地方。頭上儲存的水如果減少，就會從尾巴吸取水來補給。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Il aime les endroits où l’eau est pure. Si l’eau contenue dans ses mèches vient à manquer, il en aspire avec sa queue pour la renouveler.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Es hält sich bevorzugt in reinen Gewässern auf. Geht das Wasser in seinem Kopf zur Neige, tankt es nach, indem es welches mit seinem Schweif aufsaugt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Le encantan los lugares con agua limpia. Cuando desciende el nivel de agua de su pelo, se abastece a través de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Predilige i luoghi dove l’acqua è pura. Se l’acqua che ha sul capo diminuisce, ne aggiunge altra aspirandola con la coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "It prefers places with clean water. When the stores of water on its head run low, it replenishes its supply by siphoning up more with its tail.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "水が　きれいな　場所を　好む。頭に　溜めこんだ　水が減ると尻尾から　吸い上げて　補給。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Le encantan los lugares con agua limpia. Cuando desciende el nivel de agua de su pelo, se abastece a través de su cola.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

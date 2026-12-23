@@ -1152,6 +1152,10 @@
     {
       "name": "dragon-cheer",
       "url": "/api/v2/move/913/"
+    },
+    {
+      "name": "nihil-light",
+      "url": "/api/v2/move/920/"
     }
   ],
   "sprites": {
@@ -1180,6 +1184,10 @@
       }
     },
     "generation-ix": {
+      "champions": {
+        "name_icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-ix/champions/16.png",
+        "symbol_icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-ix/champions/small/16.png"
+      },
       "scarlet-violet": {
         "name_icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-ix/scarlet-violet/16.png",
         "symbol_icon": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-ix/scarlet-violet/small/16.png"

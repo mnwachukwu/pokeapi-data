@@ -233,6 +233,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "おなかの　もようが　こわいかおにみえる。よわいてきは　そのもようをみただけで　にげだしてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Les motifs féroces peints sur son corps changent selon son environnement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Die Zeichnung auf der Haut dieses wilden POKéMON unterscheidet sich von Region zu Region.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que las feroces señales de alerta de su panza difieren de un área a otra",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Si dice che i feroci disegni di avvertimento sulla sua pancia varino da zona a zona.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "It is rumored that\nthe ferocious\nwarning markings\fon its belly\ndiffer from area\nto area.",
       "language": {
         "name": "en",
@@ -241,6 +296,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　おそろしい　もようはちいきに　よって　なんしゅるいかパターンがあるという　ウワサだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Les motifs féroces peints sur son corps changent selon son environnement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Die Zeichnung auf der Haut dieses wilden POKéMON unterscheidet sich von Region zu Region.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que las feroces señales de alerta de su panza difieren de un área a otra",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Si dice che i feroci disegni di avvertimento sulla sua pancia varino da zona a zona.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -255,6 +365,61 @@
       }
     },
     {
+      "flavor_text": "おそろしげな　おなかの　もようはけんきゅうのけっか　６しゅるいほどパターンがかくにんされている",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Des études menées sur les motifs effrayants de son corps ont révélé six variations différentes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Die Haut dieses POKéMON zeigt ein furchterregendes Muster. Sechs Varianten wurden bislang entdeckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Los espantosos dibujos de su piel han sido estudiados. Seis variaciones han sido confirmadas",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "I feroci disegni sulla sua pancia sono oggetto di attenti studi. Ne sono stati scoperti 6 tipi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "The frightening\npatterns on its\nbelly have been\fstudied. Six\nvariations have\nbeen confirmed.",
       "language": {
         "name": "en",
@@ -263,6 +428,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "おなかのおそろしい　かおのようなもようをみせつけ　すくんだえものをしめつけ　どくをあたえる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "배에 무서운 얼굴 같은 모양을 보여 뛰쳐나온 먹이를 조이고 중독시킨다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Hypnotisant sa victime avec les motifs dessinéssur son ventre, il peut ensuite l'empoisonner.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Mit seiner Muste- rung lähmt es den Gegner, um ihn an-schließend zu umwickeln und zu vergiften.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Paralizando a su presa con los dibujos de supiel, apresa y envenena a la asustada víctima.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Terrorizza la preda con il viso disegnato sullapancia, poi blocca e avvelena la vit- tima atterrita.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -277,6 +508,72 @@
       }
     },
     {
+      "flavor_text": "とても　しゅうねんぶかい　せいかく。いちど　ターゲットにきめたえものはどこまでも　おいつづける",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "매우 집념이 강한 성격 한번 타겟으로 정한 먹이는 어디든지 쫓아간다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "De nature revan- charde, il n'aban- donne jamais saproie lorsqu'il décide de la pren- dre en chasse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es ist sehr rach- süchtig, denn es verfolgt seineBeute, egal wie weit, wenn es sie erst erspäht hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "De naturaleza muy vengativa, no cejará en lapersecución. Irá tras su presa, no importa dónde.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Molto vendicativo, se individua una preda non si dàpace finché non la raggiunge, non importa quando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "With a very venge­\nful nature, it\nwon't give up the\fchase, no matter\nhow far, once it\ntargets its prey.",
       "language": {
         "name": "en",
@@ -285,6 +582,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "むねをひろげ　いかく　するときくちから　もれる　くうきのおとはぶきみで　あいてをおびえさせる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Pour apeurer ses ennemis, il gonfle sa poitrine etémet d'étranges sons avec sa bouche.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Um Feinde einzu- schüchtern, bläht es seine Brust aufund stößt unheim- liche Laute durch sein Maul aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Para intimidar a sus enemigos, hincha el pecho yecha aire por la boca emitiendo sonidos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Per terrorizzare la preda dilata il petto ed emetteun terribile verso liberando aria dalla bocca.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -299,6 +651,61 @@
       }
     },
     {
+      "flavor_text": "しめつける　ちからは　とても　きょうりょく。ドラムかんも　ぺしゃんこに　してしまうぞ。まきつかれたら　にげだす　ことは　ふかのうだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON doté d'une force extraordinaire peut étrangler ses proies avec son corps. Il peut même écraser des tonneaux métalliques. Une fois sous l'étreinte d'ARBOK, il est impossible de lui échapper.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON ist unheimlich stark. Es kann seine Beute mit seinem Körper um- wickeln und sogar Ölfässer zerdrücken. Wenn ARBOK einen Gegner umwickelt, ist es unmöglich, seinem Würgegriff zu ent- kommen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Este POKéMON es tremendamente fuerte, puede oprimir cualquier cosa con su cuerpo y hasta es capaz de estrujar un barril de acero. Una vez que ARBOK se enrosca a su víctima, no hay forma de escapar de su asfixiante abrazo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Questo POKéMON è così forte da riuscire a stritolare qualsiasi cosa col corpo, persino un bidone in acciaio. Se ARBOK si avvinghia ad un nemico è impossibile sfuggire a questa morsa fatale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "This POKéMON is terrifically strong in\norder to constrict things with its body.\nIt can even flatten steel oil drums.\fOnce ARBOK wraps its body around its\nfoe, escaping its crunching embrace is\nimpossible.",
       "language": {
         "name": "en",
@@ -307,6 +714,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "しめつける　ちからは　とても　きょうりょく。ドラムかんも　ぺしゃんこに　してしまうぞ。まきつかれたら　にげだす　ことは　ふかのうだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON doté d'une force extraordinaire peut étrangler ses proies avec son corps. Il peut même écraser des tonneaux métalliques. Une fois sous l'étreinte d'ARBOK, il est impossible de lui échapper.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON ist unheimlich stark. Es kann seine Beute mit seinem Körper um- wickeln und sogar Ölfässer zerdrücken. Wenn ARBOK einen Gegner umwickelt, ist es unmöglich, seinem Würgegriff zu ent- kommen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Este POKéMON es tremendamente fuerte, puede oprimir cualquier cosa con su cuerpo y hasta es capaz de estrujar un barril de acero. Una vez que ARBOK se enrosca a su víctima, no hay forma de escapar de su asfixiante abrazo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Questo POKéMON è così forte da riuscire a stritolare qualsiasi cosa col corpo, persino un bidone in acciaio. Se ARBOK si avvinghia ad un nemico è impossibile sfuggire a questa morsa fatale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -321,6 +783,61 @@
       }
     },
     {
+      "flavor_text": "しめつける　ちからは　とても　きょうりょく。ドラムかんも　ぺしゃんこに　してしまうぞ。まきつかれたら　にげだす　ことは　ふかのうだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Doté d'une force extraordinaire, il peut étrangler ses proies avec son corps et même écraser des tonneaux métalliques. Nul ne peut se libérer de son étreinte.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON ist unheimlich stark. Es kann sogar Ölfässer zerdrücken. Wenn ARBOK einen Gegner umwickelt, ist es ihm unmöglich zu entkommen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es tremendamente fuerte y puede oprimir cualquier cosa con su cuerpo, aplastando incluso barriles de acero. Una vez atrapa a su víctima, no hay forma de escapar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "ARBOK riesce a stritolare qualsiasi cosa col corpo, persino un bidone in acciaio. Se si avvinghia ad un nemico è impossibile sfuggire alla sua morsa fatale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "This POKéMON has a terrifically strong\nconstricting power. It can even flatten\nsteel oil drums. Once it wraps its body\naround its foe, escaping is impossible.",
       "language": {
         "name": "en",
@@ -329,6 +846,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようが　こわいかおにみえる。よわいてきは　そのもようをみただけで　にげだしてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Les motifs sur son corps ressemblent à un visage menaçant. Les adversaires les plus craintifs fuient à la seule vue de ce POKéMON.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch ähnelt einer Fratze. Schwache Gegner nehmen bereits beim Anblick Reißaus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "El dibujo que tiene en la panza aterroriza. Los rivales más débiles salen huyendo al verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il disegno sulla pancia rappresenta una faccia spaventosa, capace di far fuggire i nemici più pavidi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -343,6 +915,61 @@
       }
     },
     {
+      "flavor_text": "おなかの　おそろしい　もようはちいきに　よって　なんしゅるいかパターンが　あるという　ウワサだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Les motifs féroces peints sur son corps varient selon la région où il se trouve.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Die Zeichnung auf der Haut dieses wilden POKéMON unterscheidet sich von Region zu Region.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que las feroces señales de alerta de la panza difieren de un área a otra.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Si dice che i feroci disegni sulla pancia varino da zona a zona.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It is rumored that the ferocious warning\nmarkings on its belly differ from area to\narea.",
       "language": {
         "name": "en",
@@ -351,6 +978,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il utilise la marque sur son ventre pour intimider l'ennemi. Il étouffe l'ennemi pétrifié par la peur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "ARBOK intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terri- ficante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -365,6 +1058,72 @@
       }
     },
     {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il utilise la marque sur son ventre pour intimider l'ennemi. Il étouffe l'ennemi pétrifié par la peur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "ARBOK intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terri- ficante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "The pattern on its belly is for\nintimidation. It constricts foes\nwhile they are frozen in fear.",
       "language": {
         "name": "en",
@@ -373,6 +1132,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il utilise la marque sur son ventre pour intimider l'ennemi. Il étouffe l'ennemi pétrifié par la peur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "ARBOK intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terri- ficante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -387,6 +1212,72 @@
       }
     },
     {
+      "flavor_text": "おなかの　おそろしい　かおのようなもようを　みせつけ　すくんだえものを　しめつけ　どくをあたえる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "배에 무서운 얼굴 같은 모양을 보여 놀란 먹이를 조이고 중독시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Hypnotisant sa victime avec les motifs dessinés sur son ventre, il peut ensuite l'empoisonner.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Mit seiner Musterung lähmt es den Gegner, um ihn anschließend zu umwickeln und zu vergiften.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Paralizando a su presa con los dibujos de su piel, apresa y envenena a la asustada víctima.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Terrorizza la preda con il viso disegnato sulla pancia, poi blocca e avvelena la vittima atterrita.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "Transfixing prey with the face-like\npattern on its belly, it binds\nand poisons the frightened victim.",
       "language": {
         "name": "en",
@@ -395,6 +1286,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "とても　しゅうねんぶかい　せいかく。いちど　ターゲットに　きめたえものは　どこまでも　おいつづける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "매우 집념이 강한 성격이다. 한번 타깃으로 정한 먹이는 어디든지 쫓아간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "De nature revancharde, il n'abandonne jamais sa proie lorsqu'il décide de la prendre en chasse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es ist sehr rachsüchtig, denn es verfolgt seine Beute egal wie weit, wenn es sie erst erspäht hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "De naturaleza muy vengativa, no cejará en la persecución. Irá tras su presa, no importa adónde.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Molto vendicativo, se individua una preda non si dà pace finché non la raggiunge, non importa quando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -409,10 +1366,65 @@
       }
     },
     {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il utilise la marque sur son ventre\npour intimider l’ennemi. Il étouffe\nl’ennemi pétrifié par la peur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Arbok intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terrificante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -431,10 +1443,65 @@
       }
     },
     {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il utilise la marque sur son ventre\npour intimider l’ennemi. Il étouffe\nl’ennemi pétrifié par la peur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Arbok intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terrificante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -450,6 +1517,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Arbok intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terrificante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -461,6 +1583,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch schüchtert Gegner ein. Sind sie vor Angst erstarrt, umklammert es sie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Arbok intimida a sus presas con el dibujo de su panza y luego las asfixia con su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Prima paralizza i nemici con il terrificante disegno che ha sul ventre, poi gli si avvinghia intorno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1352,6 +2529,611 @@
       "version": {
         "name": "lets-go-eevee",
         "url": "/api/v2/version/32/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "會用腹部的花紋威嚇敵人。趁著敵人被花紋嚇得無法動彈時，用身體將其勒緊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Le motif sur son corps lui permet d’intimider ses ennemis. Une fois qu’ils sont pétrifiés de peur, il s’enroule autour d’eux pour les étouffer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Es schüchtert Gegner mit dem Muster auf seinem Bauch ein. Sind sie starr vor Angst, umschlingt Arbok sie mit seinem Körper.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Intimida a sus presas con el dibujo de su vientre y, una vez paralizadas por el miedo, se enrosca a su alrededor y las asfixia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Intimidisce i nemici con il motivo sul ventre e gli si avvinghia intorno mentre sono paralizzati dalla paura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "The pattern on its belly is for intimidation. It constricts foes while they are frozen in fear.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "お腹の　模様で　敵を　威嚇。模様に　おびえて　動けなくなったすきに　体で　絞めつける。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "用腹部的花纹威吓敌人，当对手因惧怕花纹而无法动弹时迅速用身体缠紧。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Intimida a sus presas con el dibujo de su vientre y, una vez paralizadas por el miedo, se enrosca a su alrededor y las asfixia.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようで　てきを　いかく。もように　おびえて　うごけなくなったすきに　からだで　しめつける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬로 상대를 위협한다. 무늬에 겁을 먹고 움직일 수 없게 된 사이에 몸으로 조인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "會用腹部的花紋威嚇敵人。趁著敵人被花紋嚇得無法動彈時，用身體將其勒緊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Le motif sur son corps lui permet d’intimider ses ennemis. Une fois qu’ils sont pétrifiés de peur, il s’enroule autour d’eux pour les étouffer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es schüchtert Gegner mit dem Muster auf seinem Bauch ein. Sind sie starr vor Angst, umschlingt Arbok sie mit seinem Körper.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Intimida a sus presas con el dibujo de su vientre y, una vez paralizadas por el miedo, se enrosca a su alrededor y las asfixia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Intimidisce i nemici con il motivo sul ventre e gli si avvinghia intorno mentre sono paralizzati dalla paura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "The pattern on its belly is for intimidation. It constricts foes while they are frozen in fear.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "お腹の　模様で　敵を　威嚇。模様に　おびえて　動けなくなったすきに　体で　絞めつける。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "用腹部的花纹威吓敌人，当对手因惧怕花纹而无法动弹时迅速用身体缠紧。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Intimida a sus presas con el dibujo de su vientre y, una vez paralizadas por el miedo, se enrosca a su alrededor y las asfixia.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "おなかの　もようが　こわいかおにみえる。　よわいてきは　そのもようをみただけで　にげだしてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "배의 무늬가 무서운 얼굴로 보인다. 약한 적은 그 무늬만 보고도 도망치고 만다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "腹部的花紋看起來像一張可怕的臉。弱小的敵人只要看到這個花紋就會被嚇跑。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Le motif sur son corps ressemble à un visage menaçant. Les adversaires les plus craintifs fuient à la seule vue de ce Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Das Muster auf seinem Bauch ähnelt einer Fratze. Schwache Gegner nehmen bereits beim Anblick Reißaus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "El dibujo que tiene en el vientre parece una cara terrorífica. Los rivales más débiles salen huyendo nada más verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il motivo sulla pancia sembra una faccia spaventosa. Al solo vederlo, i nemici più pavidi si danno alla fuga.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "The pattern on its belly appears to be a frightening face. Weak foes will flee just at the sight of the pattern.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "お腹の　模様が　怖い顔に見える。　弱い敵は　その模様を見ただけで　逃げだしてしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "腹部的花纹看起来像一张可怕的脸。弱小的敌人只要看到这个花纹就会被吓跑。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "El dibujo que tiene en el vientre parece una cara terrorífica. Los rivales más débiles salen huyendo nada más verlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "とても　！\u0003\u0007執念深しゅうねんぶか執念深い　せいかく。いちど　ターゲットに　きめたえものは　どこまでも　おいつづける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "매우 집념이 강한 성격이다. 한번 타깃으로 정한 먹이는 어디든지 쫓아간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "性情非常執著。一旦鎖定了獵物，便會窮追不捨。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "De nature tenace, il ne lâche jamais sa proie une fois qu’il a décidé de la prendre en chasse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Es ist sehr hartnäckig und verfolgt seine Beute überallhin, wenn es sie einmal erspäht hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "De naturaleza muy obstinada, cuando se fija en una presa, no cejará en su empeño e irá tras ella hasta donde haga falta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Estremamente tenace, se individua una preda non si dà pace finché non la raggiunge, a costo di seguirla in capo al mondo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "This Pokémon is very tenacious. Once it targets its prey, it won’t give up the chase, no matter how far the prey goes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "とても　！\u0003\u0007執念深しゅうねんぶか執念深い　性格。一度　ターゲットに　決めた獲物は　どこまでも　追い続ける。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "个性非常执着，一旦锁定了猎物，就会穷追不舍。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "De naturaleza muy obstinada, cuando se fija en una presa, no cejará en su empeño e irá tras ella hasta donde haga falta.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "むねを　ひろげ　いかくするときくちから　もれる　くうきの　おとはぶきみで　あいてを　おびえさせる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "가슴을 펴서 위협할 때 입에서 새는 공기 소리는 으스스해서 상대를 겁먹게 한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "展開胸部威嚇對手時，會同時從口中發出令對手喪膽的恐怖空氣聲。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Pour apeurer ses ennemis, il gonfle sa poitrine et émet d’étranges sons avec sa bouche.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Es dehnt zur Abschreckung seine Brust aus. Die aus seinem Maul entweichende Luft erzeugt unheimliche Laute, die Gegnern Angst einflößen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Aterroriza a sus enemigos con el espeluznante sonido que produce al exhalar aire tras hinchar el pecho en señal de amenaza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Quando dilata il ventre in segno di minaccia il suono inquietante dell’aria che fuoriesce dalla sua bocca terrorizza gli avversari.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "To intimidate foes, it spreads its chest wide and makes eerie sounds by expelling air from its mouth.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "胸を　広げ　威嚇するとき口から　漏れる　空気の　音は不気味で　相手を　おびえさせる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "在展开胸部威吓对手时，能从口中漏出恐怖的空气声来吓唬对手。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Hincha el pecho en señal de amenaza y, al exhalar el aire, aterroriza a sus enemigos con el espeluznante sonido que produce.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

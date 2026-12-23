@@ -198,6 +198,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "がんめん　めがけて　とんでくる。はりつかれた　えものがおどろくあいだにどくバリをさしこむ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "안면을 노리고 덤벼든다 붙어 있던 먹이가 놀라는 순간에 독침을 찌른다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il vole droit vers le visage de sa cible effrayéeet s'y accroche pour lui injecter son poison.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt direkt auf das Gesicht seiner Feinde zuund injiziert ih- nen eine Überdosis tödlichen Gifts.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Vuela directo a la cara del objetivo, y acaba con suaterrada víctima inyectándole veneno.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Vola verso il viso del nemico, lo atterrisce e poilo afferra per iniettargli il suo veleno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "It flies straight\nat its target's\nface then clamps\fdown on the star­\ntled victim to\ninject poison.",
       "language": {
         "name": "en",
@@ -206,6 +272,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "いつもはがけにはりついている。えものをみつけると　はねをひろげかぜにのり　おそいかかってくる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "항상은 벼랑에 붙어 있다 먹이를 발견하면 날개를 펼쳐 바람을 타고 날아 덮친다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il s'accroche souvent aux falai- ses. Sa proierepérée, il plane vers elle pour l'attaquer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es hängt meist an Klippen. Erspäht es Beute, spreiztes seine Flügel und greift diese sofort an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "A veces se sujeta a los precipicios. Cuando divisa unapresa, despliega sus alas y planea para atacar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Di solito sta attaccato agli scogli. Attaccala preda spalan- cando le ali e planando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -220,6 +352,61 @@
       }
     },
     {
+      "flavor_text": "きりたった　がけにすをつくる。いちど　かっくう　したあとはとびはねながら　すにもどる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Il fait son nid sur des corniches. Après avoir plané,il retourne au nid en sautillant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sein Nest liegt an einer steilen Klippe. Ist es zuerschöpft zum Gleiten, hüpft es ins Nest zurück.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Crea su nido en precipicios escar- pados. Después deplanear, va dando saltitos hasta llegar a su nido.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Si fa il nido su ripide scogliere. Prima plana, poisaltella sul terreno per tornare al nido.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "It builds its nest\non a steep cliff.\nWhen it is done\fgliding, it hops\nalong the ground\nback to its nest.",
       "language": {
         "name": "en",
@@ -228,6 +415,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "おとを　たてず　すべる　ように　かっくうする。りょううでの　おおきな　ツメと　あしの　ツメでえものの　かおに　しがみつき　どくばりを　さす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SCORPLANE plane dans les airs sans un bruit, comme s'il glissait. Ce POKéMON s'accroche au visage de son ennemi grâce aux serres de ses pattes arrière et aux pinces de ses pattes avant, et pique avec son dard empoisonné.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SKORGLA segelt lautlos durch die Lüfte. Es verankert sich mit Hilfe der Krallen an seinen Hinterbeinen und der riesigen Scheren an seinen Vorderbeinen am Gesicht eines Feindes fest und vergiftet ihn mit seinem Giftstachel.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "GLIGAR planea por el aire sin hacer ningún ruido, como si se deslizara. Este POKéMON se agarra a la cara de su rival con las patas traseras, con forma de garra, y las pinzas de las delanteras, inyectándole veneno por el aguijón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "GLIGAR fende l'aria impercettibilmente come se stesse scivolando. Questo POKéMON si aggrappa al viso del nemico usando le zampe posteriori artigliate e le possenti chele sulle zampe anteriori, poi avvelena la preda con il suo aculeo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -242,6 +484,61 @@
       }
     },
     {
+      "flavor_text": "おとを　たてず　すべる　ように　かっくうする。りょううでの　おおきな　ツメと　あしの　ツメでえものの　かおに　しがみつき　どくばりを　さす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SCORPLANE plane dans les airs sans un bruit, comme s'il glissait. Ce POKéMON s'accroche au visage de son ennemi grâce aux serres de ses pattes arrière et aux pinces de ses pattes avant, et pique avec son dard empoisonné.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SKORGLA segelt lautlos durch die Lüfte. Es verankert sich mit Hilfe der Krallen an seinen Hinterbeinen und der riesigen Scheren an seinen Vorderbeinen am Gesicht eines Feindes fest und vergiftet ihn mit seinem Giftstachel.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "GLIGAR planea por el aire sin hacer ningún ruido, como si fuera patinando. Este POKéMON se agarra a la cara de su rival con las patas traseras, con forma de garra, y las pinzas de las delanteras y le inyecta veneno por el aguijón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "GLIGAR fende l'aria impercettibilmente come se stesse scivolando. Questo POKéMON si aggrappa al viso del nemico usando le zampe posteriori artigliate e le possenti chele sulle zampe anteriori, poi avvelena la preda con il suo aculeo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "GLIGAR glides through the air without\na sound as if it were sliding.\nThis POKéMON hangs on to the face of\fits foe using its clawed hind legs and\nthe large pincers on its forelegs, then\ninjects the prey with its poison barb.",
       "language": {
         "name": "en",
@@ -250,6 +547,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "おとを　たてず　すべる　ように　かっくうする。りょううでの　おおきな　ツメと　あしの　ツメでえものの　かおに　しがみつき　どくばりを　さす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il plane dans les airs sans un bruit. Il s'accroche au visage de son ennemi grâce à ses serres et aux pinces de ses pattes avant, et pique avec son dard empoisonné.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "SKORGLA segelt lautlos durch die Lüfte. Es verankert sich mit Hilfe der Krallen und riesigen Scheren am Gesicht eines Feindes und vergiftet ihn anschließend.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Planea por el aire sin hacer ruido. Se agarra a la cara del rival con las garras traseras y las pinzas delanteras, inyectándole veneno por el aguijón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "GLIGAR scivola nell'aria senza far rumore. Si aggrappa al viso del nemico con gli artigli posteriori e le chele anteriori, poi l'avvelena con il suo aculeo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -264,6 +616,61 @@
       }
     },
     {
+      "flavor_text": "いつもは　がけに　はりついている。えものをみつけると　はねをひろげかぜにのり　おそいかかってくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il s'accroche souvent aux falaises. Une fois sa proie repérée, il plane vers elle pour l'attaquer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es hängt meist an Klippen. Erspäht es Beute, spreizt es seine Flügel und greift diese sofort an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "A veces se sujeta a los precipicios. Cuando divisa una presa, despliega las alas y planea para atacar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Di solito sta attaccato agli scogli. Attacca la preda spalancando le ali e planando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "It usually clings to cliffs. When it spots\nits prey, it spreads its wings and glides\ndown to attack.",
       "language": {
         "name": "en",
@@ -272,6 +679,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "がんめん　めがけて　とんでくる。はりつかれた　えものが　おどろくあいだに　どくバリを　さしこむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il vole droit vers le visage de sa cible effrayée et s'y accroche pour lui injecter son poison.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt direkt auf das Gesicht seiner Feinde zu und injiziert ihnen eine Überdosis tödlichen Gifts.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Vuela directo a la cara de su aterrada víctima, y acaba con ella inyectándole veneno.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Atterrisce il nemico volando direttamente verso il suo volto, per poi afferrarlo e iniettargli il suo veleno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -286,6 +748,72 @@
       }
     },
     {
+      "flavor_text": "てあしの　まくで　かぜに　のってそらから　おそいかかる　せんぽう。えものの　かおを　ねらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "손과 발의 막으로 바람을 타고 하늘에서 덮치는 전법을 쓴다. 먹이의 얼굴을 노린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il chevauche les vents en tendant ses membres pour frapper depuis le ciel. Il vise toujours au visage.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es segelt durch die Lüfte und breitet seine Gliedmaßen aus, um aus der Luft anzugreifen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Ataca desde el aire con sus extremidades extendidas. Va directo a la cara de su oponente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Si fa trasportare dai venti con le ali spalancate e colpisce la preda dall'alto mirando al volto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It sails on the winds with its\nlimbs extended to strike from the\nsky. It aims for the prey’s face.",
       "language": {
         "name": "en",
@@ -294,6 +822,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "てあしの　まくで　かぜに　のってそらから　おそいかかる　せんぽう。えものの　かおを　ねらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "손과 발의 막으로 바람을 타고 하늘에서 덮치는 전법을 쓴다. 먹이의 얼굴을 노린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il chevauche les vents en tendant ses membres pour frapper depuis le ciel. Il vise toujours au visage.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es segelt durch die Lüfte und breitet seine Gliedmaßen aus, um aus der Luft anzugreifen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Ataca desde el aire con sus extremidades extendidas. Va directo a la cara de su oponente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Si fa trasportare dai venti con le ali spalancate e colpisce la preda dall'alto mirando al volto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -308,6 +902,72 @@
       }
     },
     {
+      "flavor_text": "てあしの　まくで　かぜに　のってそらから　おそいかかる　せんぽう。えものの　かおを　ねらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "손과 발의 막으로 바람을 타고 하늘에서 덮치는 전법을 쓴다. 먹이의 얼굴을 노린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il chevauche les vents en tendant ses membres pour frapper depuis le ciel. Il vise toujours au visage.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es segelt durch die Lüfte und breitet seine Gliedmaßen aus, um aus der Luft anzugreifen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Ataca desde el aire con sus extremidades extendidas. Va directo a la cara de su oponente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Si fa trasportare dai venti con le ali spalancate e colpisce la preda dall'alto mirando al volto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It glides as if sliding. It startles\nfoes by clamping on to their faces,\nthen jabs with its poison stinger.",
       "language": {
         "name": "en",
@@ -316,6 +976,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "がんめん　めがけて　とんでくる。はりつかれた　えものが　おどろくあいだに　どくばりを　さしこむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "얼굴을 겨냥하고 날아와 들러붙어 먹이가 놀라는 사이에 독침을 찌른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il vole droit vers le visage de sa cible effrayée et s'y accroche pour lui injecter son poison.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt direkt auf das Gesicht seiner Feinde zu und injiziert ihnen eine Überdosis Gift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Vuela directo a la cara del objetivo y acaba con su aterrada víctima inyectándole veneno.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Vola in picchiata sulla testa del nemico, lo atterra e gli inietta il suo veleno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -330,6 +1056,72 @@
       }
     },
     {
+      "flavor_text": "いつもは　がけに　はりついている。えものをみつけると　はねをひろげかぜにのり　おそいかかってくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "보통은 벼랑에 붙어 있다. 먹이를 발견하면 날개를 펼쳐 바람을 타고 날아 덮친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il s'accroche souvent aux falaises. Sa proie repérée, il plane vers elle pour l'attaquer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es hängt meist an Klippen. Erspäht es Beute, spreizt es seine Flügel und greift diese sofort an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "A veces se sujeta a los precipicios. Cuando divisa una presa, despliega sus alas y planea para atacar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Di solito sta attaccato agli scogli. Attacca la preda spalancando le ali e planando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It usually clings to cliffs. When it\nspots its prey, it spreads its wings\nand glides down to attack.",
       "language": {
         "name": "en",
@@ -341,10 +1133,65 @@
       }
     },
     {
+      "flavor_text": "そらを　すべるように　とんできてかおに　はりつき　おどろかせてからどくバリで　こうげき　してくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "하늘을 미끄러지듯 날아와서 얼굴에 들러붙어 놀라게 한 뒤에 독침으로 공격해온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il fend l’air et fond sur sa proie\npour s’agripper à son visage et\nla frapper avec son dard.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Erschreckt Gegner, indem es sich an ihre Gesichter klammert und dann mit einem giftigen Stachel angreift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Se desliza y sorprende a sus enemigos lanzándose directamente a la cara para clavarles su aguijón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Vola planando nell'aria. Sorprende i nemici aggrappandosi al loro volto, poi inietta il suo veleno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -363,10 +1210,65 @@
       }
     },
     {
+      "flavor_text": "そらを　すべるように　とんできてかおに　はりつき　おどろかせてからどくバリで　こうげき　してくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "하늘을 미끄러지듯 날아와서 얼굴에 들러붙어 놀라게 한 뒤에 독침으로 공격해온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il fend l’air et fond sur sa proie\npour s’agripper à son visage et\nla frapper avec son dard.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Erschreckt Gegner, indem es sich an ihre Gesichter klammert und dann mit einem giftigen Stachel angreift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Se desliza y sorprende a sus enemigos lanzándose directamente a la cara para clavarles su aguijón.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Vola planando nell'aria. Sorprende i nemici aggrappandosi al loro volto, poi inietta il suo veleno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -382,6 +1284,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ねらった　えものに　はりついておどろきとまどっている　あいだにしっぽの　トゲを　さしこんでくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "노린 먹이에 달라붙어 놀라 당황하고 있는 사이에 꼬리의 바늘을 찌른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es klammert sich an seiner Beute fest und nutzt den Überraschungseffekt, um seinen Giftstachel in sie zu bohren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Se agarra a su presa con firmeza y, aprovechando su estupor, le clava el aguijón de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "D'un tratto salta addosso alla preda e, approfittando del suo smarrimento, la infilza con l'aculeo che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -393,6 +1350,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ねらった　えものに　はりついておどろきとまどっている　あいだにしっぽの　トゲを　さしこんでくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "노린 먹이에 달라붙어 놀라 당황하고 있는 사이에 꼬리의 바늘을 찌른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es klammert sich an seiner Beute fest und nutzt den Überraschungseffekt, um seinen Giftstachel in sie zu bohren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Se agarra a su presa con firmeza y, aprovechando su estupor, le clava el aguijón de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "D'un tratto salta addosso alla preda e, approfittando del suo smarrimento, la infilza con l'aculeo che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -803,7 +1815,326 @@
       }
     },
     {
-      "flavor_text": "Its tail is tipped by a thick, horrible stinger. To bring down prey,\nit will first obscure their vision by covering their faces with its\nbody, and then it will use the stinger to inject them with venom.",
+      "flavor_text": "てあしの　まくで　かぜに　のってそらから　おそいかかる　せんぽう。えものの　かおを　ねらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "손과 발의 막으로 바람을 타고 하늘에서 덮치는 전법을 쓴다. 먹이의 얼굴을 노린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "擅長的戰術是利用手腳上的翼膜，乘著風從空中向下猛撲。會瞄準獵物的臉發動攻擊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sa tactique d’assaut consiste à planer à l’aide de ses membranes, puis à foncer droit sur le visage de ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Mithilfe der Flughäute an den Gliedmaßen segelt es im Wind. Es greift aus der Luft an und zielt dabei auf das Gesicht der Beute.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Planea con la ayuda de las membranas de sus extremidades y ataca lanzándose en picado contra el rostro del oponente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Si libra trasportato dal vento grazie alle membrane tra i suoi arti e colpisce la preda dall’alto mirando al volto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It sails on the winds with its limbs extended to strike from the sky. It aims for the prey’s face.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "手足の　膜で　風に　乗って空から　襲いかかる　戦法。獲物の　顔を　狙う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "擅长利用手脚上的膜乘风移动，然后从空中发起猛扑的战法。会瞄准猎物的脸发动攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Planea con la ayuda de las membranas de sus extremidades y ataca lanzándose en picado contra el rostro del oponente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "てあしの　まくで　かぜに　のってそらから　おそいかかる　せんぽう。えものの　かおを　ねらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "손과 발의 막으로 바람을 타고 하늘에서 덮치는 전법을 쓴다. 먹이의 얼굴을 노린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "擅長的戰術是利用手腳上的翼膜，乘著風從空中向下猛撲。會瞄準獵物的臉發動攻擊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sa tactique d’assaut consiste à planer à l’aide de ses membranes, puis à foncer droit sur le visage de ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Mithilfe der Flughäute an den Gliedmaßen segelt es im Wind. Es greift aus der Luft an und zielt dabei auf das Gesicht der Beute.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Planea con la ayuda de las membranas de sus extremidades y ataca lanzándose en picado contra el rostro del oponente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Si libra trasportato dal vento grazie alle membrane tra i suoi arti e colpisce la preda dall’alto mirando al volto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It sails on the winds with its limbs extended to strike from the sky. It aims for the prey’s face.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "手足の　膜で　風に　乗って空から　襲いかかる　戦法。獲物の　顔を　狙う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "擅长利用手脚上的膜乘风移动，然后从空中发起猛扑的战法。会瞄准猎物的脸发动攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Planea con la ayuda de las membranas de sus extremidades y ataca lanzándose en picado contra el rostro del oponente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "尾の先端　凶悪なる　太い針を　有す。獲物の顔面に　被さり　視覚を遮蔽し尾の針にて　毒を注入し　仕留めたり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "꼬리 끝에 흉악한 굵은 침이 달려 있다. 먹이의 얼굴을 뒤덮어서 시야를 차단하고 꼬리의 침으로 독을 주입해서 마무리한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "尾部尖端長有恐怖的巨針。會撲上獵物的臉，遮蔽其視線，再以尾針注入毒素取其性命。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Quand il chasse, il s’accroche au visage de ses proies pour leur obstruer la vue. Il se sert ensuite du dard épais et meurtrier au bout de sa queue pour leur inoculer du poison et les achever.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Es klammert sich am Gesicht seiner Beute fest, um ihr die Sicht zu nehmen. Anschließend erlegt es sie mit dem Gift aus dem dicken, bedrohlichen Stachel an seiner Schwanzspitze.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Se agarra a la cara de su presa y, aprovechando su falta de visión, acaba con ella inyectándole veneno con el grueso y temible aguijón de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Copre il volto della preda ostruendole la vista e poi la sopprime affondando il grosso aculeo velenifero posto all’estremità della coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Its tail is tipped by a thick, horrible stinger. To bring down prey, it will first obscure their vision by covering their faces with its body, and then it will use the stinger to inject them with venom.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -811,6 +2142,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "尾の先端　凶悪なる　太い針を　有す。獲物の顔面に　被さり　視覚を遮蔽し尾の針にて　毒を注入し　仕留めたり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "尾部尖端长有恐怖的巨针。会扑上猎物的脸，遮蔽其视线，再以尾针注入毒素取其性命。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Se agarra a la cara de su presa y, aprovechando su falta de visión, acaba con ella inyectándole veneno con el grueso y temible aguijón de su cola.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "きりたった　がけに　すをつくる。いちど　かっくうしたあとはとびはねながら　すに　もどる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "깎아지른 듯한 절벽에 집을 짓는다. 한번 활공하고 나면 튀어 오르면서 집으로 돌아간다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會在陡峭的崖壁上築巢。每次滑翔之後，都會跳著回到巢裡。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il construit son nid sur des falaises escarpées. Quand il a fini de planer, il y retourne en sautillant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Skorgla baut sein Nest an steilen Klippen. Wenn es seinen Gleitflug beendet, hüpft es ins Nest zurück.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Construyen sus nidos en precipicios escarpados, a los que regresan dando pequeños saltos una vez que han dado por concluido su planeo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Nidifica su ripide scogliere. Dopo aver planato, torna al nido saltellando.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It builds its nest on a steep cliff. When it is done gliding, it hops along the ground back to its nest.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "切り立った　崖に　巣を作る。一度　滑空したあとは跳びはねながら　巣に　戻る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "在陡峭的岩壁上筑巢。每次滑翔之后，就要跳着回到巢里。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Construyen sus nidos en precipicios escarpados, a los que regresan dando pequeños saltos una vez que han dado por concluido su planeo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "そらを　すべるように　とんできてかおに　はりつき　おどろかせてからどくばりで　こうげきしてくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "하늘을 미끄러지듯 날아와서 얼굴에 들러붙어 놀라게 한 뒤에 독침으로 공격해 온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "會用滑翔的方式撲到對手的臉上嚇唬對方，再用毒針進行攻擊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il fend l’air et surprend sa proie en s’agrippant à son visage, puis il la pique avec son dard.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt gleitend heran und erschreckt seine Opfer, indem es sich an ihr Gesicht klammert. Dann greift es sie mit seinem Giftstachel an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Desciende planeando sobre sus víctimas y las sorprende aferrándose a su rostro para después clavarles el aguijón venenoso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Si avventa sulla vittima planando, la sorprende aggrappandosi al suo volto e infine la attacca con l’aculeo velenoso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It glides as if sliding. It startles foes by clamping on to their faces, then jabs with its poison stinger.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "空を　滑るように　飛んできて顔に　はりつき　驚かせてから毒針で　攻撃してくる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "像在空中滑行一样飞向对手，贴到对手脸上让其大吃一惊后再用毒针进行攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Desciende planeando sobre sus víctimas y las sorprende aferrándose a su rostro para después clavarles el aguijón venenoso.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

@@ -303,6 +303,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "でんげきは　１０まんボルトにたっすることもあり　ヘタにさわるとインドぞうでも　きぜつする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Il doit garder sa queue en contact avec le sol pour éviter toute électrocution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Der lange Schweif dieses POKéMON dient als Erdung zum Schutz vor der körpereigenen Hochspannung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Su larga cola le sirve para protegerse a sí mismo de su potente y alto voltaje",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "La sua lunga coda serve da messa a terra per proteggerlo dalla sua stessa alta tensione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "Its long tail\nserves as a\nground to protect\fitself from its\nown high voltage\npower.",
       "language": {
         "name": "en",
@@ -311,6 +366,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "ながい　しっぽがアースになってみを　まもるため　じぶんじしんはこうでんあつにも　しびれないのだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Il doit garder sa queue en contact avec le sol pour éviter toute électrocution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Der lange Schweif dieses POKéMON dient als Erdung zum Schutz vor der körpereigenen Hochspannung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Su larga cola le sirve para protegerse a sí mismo de su potente y alto voltaje",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "La sua lunga coda serve da messa a terra per proteggerlo dalla sua stessa alta tensione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -325,6 +435,61 @@
       }
     },
     {
+      "flavor_text": "からだに　でんきがたまってくるとこうげきてきな　せいかくにかわる。くらいところで　ひかってみえる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Il devient tout excité quand il emmagasine de l'électricité. Il brille alors dans le noir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Dieses lebhafte POKéMON erzeugt in seinem Körper Elektrizität. Es leuchtet auch im Dunkeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Cuando la electricidad del cuerpo crece, se vuelve irritable. También brilla en la oscuridad",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Quando si accumula elettricità nel suo corpo, si fa irascibile. Al buio brilla di luce propria.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "When electricity\nbuilds up inside\nits body, it\fbecomes feisty.\nIt also glows in\nthe dark.",
       "language": {
         "name": "en",
@@ -333,6 +498,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "でんきがたまってくるときんにくがしげきされ　いつもよりこうげきてきになってしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "전기가 모이면 근육이 자극되어 평상시보다 공격적으로 되어버린다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Quand son taux d'énergie monte, ses muscles secontractent et il devient plus agressif.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es sich auf- lädt, zucken seine Muskeln und eswird aggressiver und kampf- lustiger.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se carga de electricidad, sus músculos se tensany se vuelve más agresivo de lo normal.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Se l'elettricità aumenta, i muscoli sono sollecitatie diventa più aggressivo del solito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -347,6 +578,72 @@
       }
     },
     {
+      "flavor_text": "ほほのでんきぶくろにたまったでんきがさいだいりょうになるとりょうみみはまっすぐ　のびる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "양 볼의 전기주머니에 모인 전기가 가득차게 되면 두 귀가 곧게 선다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Ses oreilles se dressent lorsque les poches àélectricité sur ses joues sont remplies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Wenn seine Backen- taschen voll auf- geladen sind,stehen seine bei- den Ohren senk- recht nach oben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Si sus mejillas se cargan por completo deelectricidad, ambas orejas se levantarán.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Se le tasche elet- triche sulle sue guance si caricanocompletamente, gli si rizzano le orecchie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "If the electric\npouches in its\ncheeks become\ffully charged,\nboth ears will\nstand straight up.",
       "language": {
         "name": "en",
@@ -355,6 +652,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "でんきぶくろがからっぽになるとしっぽをまっすぐ　たててくうきちゅうのでんきをあつめる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Si ses joues sont à court d'énergie, il lève la queueet capte l'élec- tricité contenue dans l'atmosphère.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Lässt die Elektri- zität in den Ba- ckentaschen nach,stellt es seinen Schweif auf, um sich aufzuladen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Cuando descarga los mofletes, levanta la cola yabsorbe la carga eléctrica que hay en el ambiente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Quando le tasche elettriche sono scariche, rizza lacoda raccogliendo elettricità dall'atmosfera.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -369,6 +721,61 @@
       }
     },
     {
+      "flavor_text": "でんきぶくろに　でんきが　たまりすぎた　ときはしっぽを　じめんに　つけて　ほうでんする。す　の　ちかくには　じめんに　やけこげが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Si ses joues contiennent trop d'électricité, RAICHU plante sa queue dans le sol pour se décharger. On trouve des parcelles de terre brûlée à proximité du nid de ce POKéMON.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Wenn seine elektrische Ladung zu groß wird, entlädt RAICHU seine Energie ins Erdreich. Neben dem Nest dieses POKéMON findet man häufig versengtes Erdreich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Si las bolsas de los mofletes se le cargan demasiado, RAICHU planta la cola en el suelo para liberar electricidad. Es común encontrar zonas chamuscadas cerca de la madriguera de este POKéMON.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Se l'elettricità accumulata nelle guance diventa eccessiva, RAICHU la scarica piantando la coda nel terreno. Vicino al suo nido sono presenti spesso chiazze di erba arsa.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "If the electrical sacks become\nexcessively charged, RAICHU plants its\ntail in the ground and discharges.\fScorched patches of ground will be\nfound near this POKéMON’s nest.",
       "language": {
         "name": "en",
@@ -377,6 +784,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "よわい　でんきを　ぜんしんから　だしているのでくらやみでは　うっすら　ひかって　みえるよ。シッポを　じめんに　さして　でんきを　にがす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON libère un faible champ électrique tout autour de son corps, ce qui le rend légèrement lumineux dans le noir. RAICHU plante sa queue dans le sol pour évacuer de l'électricité.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Dieses POKéMON gibt eine schwache elektrische Ladung ab. Dadurch glüht es bei Dunkelheit leicht. RAICHU entlädt Elektrizität, indem es sein Hinterteil in den Boden gräbt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Este POKéMON libera una débil carga eléctrica por todo su cuerpo, que le hace brillar en la oscuridad. RAICHU descarga electricidad plantando la cola en el suelo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "RAICHU emana una debole carica elettrica da tutto il corpo rilucendo così nell'oscurità. Scarica l'elettricità piantando la coda nel terreno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -391,6 +853,61 @@
       }
     },
     {
+      "flavor_text": "でんきが　たまりすぎると　こうげきてきなせいかくに　かわるため　たまに　ほうでんしてきもちを　おちつける　こうどうを　とる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il devient agressif s'il stocke trop d'électricité. Pour éviter ça, il relâche de temps en temps son surplus d'énergie et parvient ainsi à se calmer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Speichert es zu viel Elektrizität, wird es aggressiv. Um dies zu vermeiden, entlädt es gelegentlich überschüssige Energie, um sich abzuregen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Si acumula demasiada electricidad, se vuelve violento. Para evitarlo, suele descargar los excesos de energía, lo que lo mantiene calmado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se immagazzina troppa elettricità, RAICHU diventa molto aggressivo. Per evitare che ciò accada, di tanto in tanto rilascia l'energia in eccesso per calmarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "If it stores too much electricity, its\nbehavior turns aggressive. To avoid this,\nit occasionally discharges excess energy\nand calms itself down.",
       "language": {
         "name": "en",
@@ -399,6 +916,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "でんげきは　１０まんボルトにたっすることもあり　ヘタにさわるとインドぞうでも　きぜつする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON peut accumuler jusqu'à 100 000 volts. Il peut ainsi assommer un éléphant juste en le touchant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Seine elektrischen Ladungen können bis zu 100 000 Volt erreichen. Unvorsichtiger Kontakt kann sogar einem indischen Elefanten das Bewusstsein nehmen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Suelta descargas eléctricas de hasta 100.000 voltios, con lo que es capaz de derribar al mayor de los POKéMON.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Le sue scariche elettriche, che raggiungono i 100.000 volt, potrebbero far svenire persino un elefante indiano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -413,6 +985,61 @@
       }
     },
     {
+      "flavor_text": "ながい　しっぽが　アースになってみを　まもるため　じぶんじしんはこうでんあつにも　しびれないのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il doit garder sa queue en contact avec le sol pour éviter toute électrocution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Der lange Schweif dieses POKéMON dient als Erdung zum Schutz vor der körpereigenen Hochspannung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "La larga cola que tiene le sirve para protegerse a sí mismo de su potente y alto voltaje.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "La sua lunga coda serve da messa a terra per proteggerlo dalla sua stessa alta tensione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "Its long tail serves as a ground to\nprotect itself from its own high-voltage\npower.",
       "language": {
         "name": "en",
@@ -421,6 +1048,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "からだの　でんきが　たまりすぎるとこうげきてきな　きもちになる。しっぽから　でんきを　にがす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "몸의 전기가 지나치게 축적되면 공격적인 성향을 지니게 된다. 꼬리로부터 전기를 흘려보낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il devient agressif lorsque son corps contient trop d'électricité. Il la décharge par sa queue.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Bei zu viel Elektrizität im Körper wird es aggressiv. Es entlädt sich über seinen Schweif.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Se vuelve agresivo si su cuerpo acumula demasiada electricidad, que descarga a través de la cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Diventa aggressivo se accumula in sé troppa carica elettrica. Scarica l'elettricità dalla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -435,6 +1128,72 @@
       }
     },
     {
+      "flavor_text": "でんげきは　１０まんボルト。じぶんの　なんばいも　おおきいあいてを　いちげきで　きぜつさせる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "전기의 충격은 10만 볼트다. 자신보다 몇 배나 큰 상대를 일격에 기절시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il peut terrasser des ennemis bien plus imposants en libérant une décharge de 100 000 volts.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es kann 100 000 Volt mit einem Schlag freisetzen und so viel größere Gegner besiegen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Puede emitir ráfagas de 100000 voltios capaces de acabar con rivales enormes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Può rilasciare scariche elettriche a 100000 volt con cui neutralizza nemici molto più grandi di lui.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It can loose 100,000-volt bursts\nof electricity, instantly downing\nfoes several times its size.",
       "language": {
         "name": "en",
@@ -443,6 +1202,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "からだの　でんきが　たまりすぎるとこうげきてきな　きもちになる。しっぽから　でんきを　にがす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "몸의 전기가 지나치게 축적되면 공격적인 성향을 지니게 된다. 꼬리로부터 전기를 흘려보낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il devient agressif lorsque son corps contient trop d'électricité. Il la décharge par sa queue.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Bei zu viel Elektrizität im Körper wird es aggressiv. Es entlädt sich über seinen Schweif.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Se vuelve agresivo si su cuerpo acumula demasiada electricidad, que descarga a través de la cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Diventa aggressivo se accumula in sé troppa carica elettrica. Scarica l'elettricità dalla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -457,6 +1282,72 @@
       }
     },
     {
+      "flavor_text": "でんきが　たまってくるときんにくが　しげきされ　いつもよりこうげきてきに　なってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "전기가 모이면 근육이 자극되어 여느 때보다 공격적이 된다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Quand son taux d'énergie monte, ses muscles se contractent et il devient plus agressif.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es sich auflädt, zucken seine Muskeln und es wird aggressiver und kampflustiger.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se carga de electricidad, sus músculos se tensan y se vuelve más agresivo de lo normal.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Se l'elettricità aumenta, i muscoli sono sollecitati e diventa più aggressivo del solito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "When its electricity builds, its\nmuscles are stimulated, and it becomes\nmore aggressive than usual.",
       "language": {
         "name": "en",
@@ -465,6 +1356,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "ほほの　でんきぶくろに　たまったでんきが　さいだいりょうに　なるとりょうみみは　まっすぐ　のびる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "양 볼의 전기 주머니에 모인 전기가 가득 차게 되면 두 귀가 곧게 선다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Ses oreilles se dressent lorsque les poches à électricité sur ses joues sont remplies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Wenn seine Backentaschen voll auf- geladen sind, stehen seine beiden Ohren senkrecht nach oben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Si sus mejillas se cargan por completo de electricidad, ambas orejas se levantarán.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Se le tasche elettriche sulle sue guance si caricano completamente, gli si rizzano le orecchie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -479,10 +1436,65 @@
       }
     },
     {
+      "flavor_text": "しっぽが　アースの　やくめをはたしてでんきを　じめんに　にがすのでじぶんじしんは　しびれたりしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "꼬리가 어스 역할을 하여 전기를 지면으로 흘려보내 자신은 감전되거나 하지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es entlädt Elektrizität in den Boden, um sich auf diese Weise vor elektrischen Schlägen zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Su cola descarga electricidad al suelo, y eso le protege de los calambrazos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "La sua coda scarica elettricità a terra, proteggendolo dalle scosse elettriche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -501,10 +1513,65 @@
       }
     },
     {
+      "flavor_text": "しっぽが　アースの　やくめをはたしてでんきを　じめんに　にがすのでじぶんじしんは　しびれたりしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "꼬리가 어스 역할을 하여 전기를 지면으로 흘려보내 자신은 감전되거나 하지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il se protège des décharges grâce\nà sa queue qui dissipe l’électricité\ndans le sol.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es entlädt Elektrizität in den Boden, um sich auf diese Weise vor elektrischen Schlägen zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Su cola descarga electricidad al suelo, y eso le protege de los calambrazos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "La sua coda scarica elettricità a terra, proteggendolo dalle scosse elettriche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -520,6 +1587,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "しっぽが　アースの　やくめをはたしてでんきを　じめんに　にがすのでじぶんじしんは　しびれたりしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "꼬리가 어스 역할을 하여 전기를 지면으로 흘려보내 자신은 감전되거나 하지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es entlädt Elektrizität in den Boden, um sich auf diese Weise vor elektrischen Schlägen zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Su cola descarga electricidad al suelo, y eso le protege de los calambrazos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "La sua coda scarica elettricità a terra, proteggendolo dalle scosse elettriche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -531,6 +1653,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "しっぽが　アースの　やくめをはたしてでんきを　じめんに　にがすのでじぶんじしんは　しびれたりしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "꼬리가 어스 역할을 하여 전기를 지면으로 흘려보내 자신은 감전되거나 하지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es entlädt Elektrizität in den Boden, um sich auf diese Weise vor elektrischen Schlägen zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Su cola descarga electricidad al suelo, y eso le protege de los calambrazos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "La sua coda scarica elettricità a terra, proteggendolo dalle scosse elettriche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1909,7 +3086,326 @@
       }
     },
     {
-      "flavor_text": "It can discharge bursts of electricity exceeding 100,000 volts—\na single strike with that amount of power would incapacitate one\nof the Copperajah of my homeland.",
+      "flavor_text": "からだの　でんきが　たまりすぎるとこうげきてきな　きもちになる。しっぽから　でんきを　にがす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "몸의 전기가 지나치게 축적되면 공격적인 성향을 지니게 된다. 꼬리로부터 전기를 흘려보낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "當體內累積了過多的電力，情緒就會變得帶有攻擊性。會從尾巴放電。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il devient agressif lorsque son corps emmagasine trop d’électricité. Il laisse alors cette électricité s’échapper par sa queue.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sammelt sich zu viel Elektrizität in seinem Körper an, wird es aggressiv. Es entlädt sich dann über seinen Schweif.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se vuelve agresivo si su cuerpo acumula demasiada electricidad, que descarga a través de la cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se il suo corpo accumula troppa energia elettrica, diventa aggressivo. Scarica l’elettricità dalla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It turns aggressive if it has too much electricity in its body. It discharges power through its tail.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "体の　電気が　溜まりすぎると攻撃的な　気持ちになる。しっぽから　電気を　逃がす。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "如果身体里积蓄的电力过多，情绪就会变得具有攻击性。会从尾巴处放电。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se vuelve agresivo si su cuerpo acumula demasiada electricidad, que descarga a través de la cola.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "でんげきは　１０まんボルト。じぶんの　なんばいも　おおきいあいてを　いちげきで　きぜつさせる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "전기의 충격은 10만 볼트다. 자신보다 몇 배나 큰 상대를 일격에 기절시킨다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "電擊的威力高達十萬伏特。能一擊電暈比自己大好幾倍的對手。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie des décharges de 100 000 volts, ce qui lui permet de mettre au tapis des ennemis bien plus imposants que lui en une seule attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es kann bis zu 100 000 V freisetzen und dadurch sogar Gegner, die viel größer sind als es selbst, mit einem Schlag außer Gefecht setzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Puede emitir ráfagas de 100 000 V capaces de acabar de un solo golpe con rivales mucho más grandes que él.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Può rilasciare scariche elettriche da 100.000 volt in grado di far perdere i sensi a nemici diverse volte più grandi di lui.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It can loose 100,000-volt bursts of electricity, instantly downing foes several times its size.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "電撃は　１０万ボルト。自分の　何倍も　大きい　相手を一撃で　気絶させる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "电击的威力高达十万伏特。能一击击晕比自己大好几倍的对手。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Puede emitir ráfagas de 100 000 V capaces de acabar de un solo golpe con rivales mucho más grandes que él.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "放つ　電撃は　１０万ボルトを　凌ぎ我が故郷に　棲む　ダイオウドウをも一撃で　気絶する　威力なり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "방출하는 전격은 10만 볼트를 뛰어넘으며 나의 고향에 사는 대왕끼리동조차 일격에 기절시킬 정도의 위력을 가졌다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "發出的電擊能超過１０萬伏特。其威力之強，即使是吾人故鄉的大王銅象也能一擊電暈。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ses décharges électriques outrepassent les 100 000 volts. Une seule d’entre elles suffirait à assommer un Pachyradjah, un Pokémon de ma région natale.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Raichu kann elektrische Ladungen freisetzen, die 100 000 V übersteigen. Solch eine Kraft reicht aus, um ein Patinaraja aus meiner Heimat zu Fall zu bringen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Libera unas descargas eléctricas que superan los 100 000 V. Con semejante potencia podría derribar de un golpe incluso a un Copperajah, un Pokémon de mi tierra.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Eietta scariche elettriche che superano i 100.000 volt e possono stordire con un sol colpo finanche un Copperajah, creatura della mia terra natia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "It can discharge bursts of electricity exceeding 100,000 volts— a single strike with that amount of power would incapacitate one of the Copperajah of my homeland.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1917,6 +3413,402 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "放つ　電撃は　１０万ボルトを　凌ぎ我が故郷に　棲む　ダイオウドウをも一撃で　気絶する　威力なり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "发出的电击能超过十万伏特。其威力之强，即使是本人故乡的大王铜象也能一击电晕。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Libera unas descargas eléctricas que superan los 100 000 V. Con semejante potencia podría derribar de un golpe incluso a un Copperajah, un Pokémon de mi tierra.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "しっぽが　アースの　やくめをはたしてでんきを　じめんに　にがすので！\u0004\u0006自分自身じぶんじしん自分自身は　しびれたりしない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "꼬리가 어스 역할을 하여 전기를 지면으로 흘려보내므로 자신은 감전되거나 하지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "尾巴會發揮接地線的作用把電氣導入地面，所以自己不會被電得發麻。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il se protège des décharges grâce à sa queue, qui dissipe l’électricité dans le sol.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Mithilfe seines Schweifs entlädt es Elektrizität in den Boden, um sich auf diese Weise vor elektrischen Schlägen zu schützen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Su cola actúa como toma de tierra y descarga electricidad al suelo, lo que le protege de los calambrazos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "La sua coda scarica elettricità a terra, proteggendolo dalle scosse elettriche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Its tail discharges electricity into the ground, protecting it from getting shocked.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "尻尾が　アースの　役目をはたして電気を　地面に　逃がすので！\u0004\u0006自分自身じぶんじしん自分自身は　しびれたりしない。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Su cola actúa como toma de tierra y descarga electricidad al suelo, lo que le protege de los calambrazos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ほほの　でんきぶくろに　たまったでんきが　！\u0003\u0007最大量さいだいりょう最大量になるとりょうみみは　まっすぐ　のびる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "양 볼의 전기 주머니에 모인 전기가 가득 차게 되면 두 귀가 곧게 선다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "如果雙頰上的電囊儲存了飽滿的電力，兩隻耳朵就會直直地豎起。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Ses oreilles se dressent lorsque les poches d’électricité sur ses joues sont chargées.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Wenn seine Backentaschen voll aufgeladen sind, stehen seine beiden Ohren senkrecht nach oben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Si las bolsas de sus mejillas se cargan por completo de electricidad, se le ponen las orejas de punta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Quando le sacche elettriche sulle sue guance si caricano completamente, gli si rizzano le orecchie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "If the electric pouches in its cheeks become fully charged, both ears will stand straight up.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "頬の　電気袋に　溜まった電気が　！\u0003\u0007最大量さいだいりょう最大量になると両耳は　まっすぐ　伸びる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "如果脸颊上的电囊储存的电力达到最大时，两支耳朵就会直直地竖起。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Si las bolsas de sus mejillas se cargan por completo de electricidad, se le ponen las orejas de punta.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "でんきが　たまってくるときんにくが　しげきされいつもより　こうげきてきに　なってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "전기가 모이면 근육이 자극되어 여느 때보다 공격적이게 된다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "儲存的電力達到一定程度時，肌肉會受到刺激，變得比平時更有攻擊性。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Quand il se charge en électricité, ses muscles se contractent et il devient plus agressif.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Wenn Raichu sich auflädt, stimuliert dies seine Muskeln und es wird kampflustiger als sonst.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se carga de electricidad, se le tensan los músculos y se vuelve más agresivo de lo normal.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Quando l’elettricità al suo interno si accumula finisce per stimolarne i muscoli, rendendolo più aggressivo del solito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "When its electricity builds, its muscles are stimulated, and it becomes more aggressive than usual.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "電気が　溜まってくると筋肉が　刺激されいつもより　攻撃的に　なってしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "如果储存的电力过多，肌肉就会受到刺激，它也会变得比平时更具攻击性。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se carga de electricidad, se le tensan los músculos y se vuelve más agresivo de lo normal.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

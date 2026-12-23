@@ -184,6 +184,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "１にち　２０じかん　いじょう　ねそべっている。ほとんど　からだを　うごかさないので　はっぱを３まい　たべれば　１にちの　しょくじが　おわる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "PARECOOL se prélasse pendant plus de vingt heures par jour. Il bouge tellement peu qu'il n'a presque pas besoin de manger. Le repas quotidien de ce POKéMON n'est constitué que de trois feuilles.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "BUMMELZ geht zwanzig Stunden pro Tag müßig. Da es sich sehr wenig bewegt, braucht es auch nicht viel Nahrung. Seine Tagesration besteht lediglich aus drei Blättern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SLAKOTH se pasa más de veinte horas al día tumbado. Como se mueve tan poco, necesita muy poca comida. De hecho, la única toma que hace al día la componen tan solo tres hojas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SLAKOTH ciondola in ozio per oltre venti ore al giorno. Poiché si muove così poco, non ha bisogno di molto nutrimento. L'unico pasto giornaliero di questo POKéMON consiste in tre foglie fresche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "SLAKOTH lolls around for over twenty\nhours every day. Because it moves so\nlittle, it does not need much food.\fThis POKéMON’s sole daily meal consists\nof just three leaves.",
       "language": {
         "name": "en",
@@ -192,6 +247,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "しんぞうの　こどうは　１ぷんかんに　１かい。とにかく　じっと　ねそべっている　ポケモンでうごく　すがたを　みることは　ほとんど　ない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Le cœur de PARECOOL ne bat qu'une fois par minute. Quoi qu'il arrive, il se contente de s'avachir, immobile. Il est très rare de voir ce POKéMON se déplacer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "BUMMELZ' Herz schlägt nur ein Mal pro Minute. Dieses POKéMON ist damit zufrieden, bewegungslos herumzulungern. Nur ganz selten sieht man dieses POKéMON sich bewegen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "A SLAKOTH le late el corazón una vez por minuto. Ya puede pasar lo que pase, que este POKéMON no mueve un dedo. Está todo el día holgazaneando. Es muy raro verlo en movimiento.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Il cuore di SLAKOTH batte con una frequenza di appena un battito al minuto. Qualsiasi cosa accada, non si muove mai. Infatti adora poltrire, riducendo al minimo i suoi movimenti.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -206,6 +316,61 @@
       }
     },
     {
+      "flavor_text": "１にちの　うち　ほとんどの　じかん　ねている。いっしょう　すみかを　かえないが　たまにかわを　およいで　ながい　きょりを　いどうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il passe tout son temps à dormir, de jour comme de nuit. Il garde le même nid toute sa vie mais voyage de temps en temps sur de grandes distances en nageant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es schläft den ganzen Tag und die ganze Nacht. Auch baut es in seinem ganzen Leben nur ein Nest. Manchmal legt es aller- dings große Strecken in Flüssen zurück.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Duerme prácticamente día y noche. Nunca cambia de madriguera, aunque a veces suele recorrer grandes distancias nadando en las aguas de los ríos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "SLAKOTH sonnecchia tutto il giorno e tutta la notte. La sua tana è la stessa per tutta la vita. Talvolta, però, si avventura in lunghe nuotate che lo portano lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "It sleeps virtually all day and night long.\nIt doesn’t change its nest its entire life,\nbut it sometimes travels great distances\nby swimming in rivers.",
       "language": {
         "name": "en",
@@ -214,6 +379,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "１にちの　うち　２０じかん　ねむる。みている　あいての　ねむけをさそうのも　のうりょくの　ひとつ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "PARECOOL dort 20 heures par jour. Il suffit de lui jeter un regard pour avoir envie de bâiller.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es schläft 20 Stunden am Tag. Eine seiner Fähigkeiten liegt darin, diejenigen, denen es begegnet, schläfrig zu machen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Se pasa 20 horas al día durmiendo. Una de sus habilidades es hacer que le entre sueño al que tiene al lado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Dorme 20 ore al giorno. Una delle sue abilità è far venire sonnolenza a chi lo osserva.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -228,6 +448,61 @@
       }
     },
     {
+      "flavor_text": "１にちの　うち　２０じかん　ねむる。みている　あいての　ねむけをさそうのも　のうりょくの　ひとつ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "PARECOOL dort 20 heures par jour. Il suffit de lui jeter un regard pour avoir envie de bâiller.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es schläft 20 Stunden am Tag. Eine seiner Fähigkeiten liegt darin, diejenigen, denen es begegnet, schläfrig zu machen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Se pasa 20 horas al día durmiendo. Una de sus habilidades es hacer que le entre sueño al que tiene al lado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Dorme 20 ore al giorno. Una delle sue abilità è far venire sonnolenza a chi lo osserva.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It sleeps for 20 hours every day. Making\ndrowsy those that see it is one of\nits abilities.",
       "language": {
         "name": "en",
@@ -236,6 +511,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il passe le plus clair de son temps affalé. Rien qu'à le voir, on a envie de bâiller.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es verbringt fast den ganzen Tag mit Faulenzen und Schlafen. Selbst sein Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día repanchingado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo si prova sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -250,6 +591,72 @@
       }
     },
     {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il passe le plus clair de son temps affalé. Rien qu'à le voir, on a envie de bâiller.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es verbringt fast den ganzen Tag mit Faulenzen und Schlafen. Selbst sein Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día repanchingado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo si prova sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It spends nearly all its time in a\nday sprawled out. Just seeing it\nmakes one drowsy.",
       "language": {
         "name": "en",
@@ -258,6 +665,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il passe le plus clair de son temps affalé. Rien qu'à le voir, on a envie de bâiller.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es verbringt fast den ganzen Tag mit Faulenzen und Schlafen. Selbst sein Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día repanchingado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo si prova sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -272,6 +745,72 @@
       }
     },
     {
+      "flavor_text": "ナマケロの　なまけた　ようすはみている　ひとの　なまけごころをぞんぶんに　しげきするのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "게을로의 게으른 모습은 보고 있는 사람의 게으른 마음을 충분히 자극한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Rien qu'à voir un PARECOOL, on n'a plus envie de bouger et on s'endort.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Allein bei BUMMELZ' Anblick werden Gegner von Trägheit gepackt und schlummern alsbald ein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "SLAKOTH se pasa todo el día holgazaneando y solo con verlo a uno le entra mucha pereza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Coloro che osservano SLAKOTH, perdono la voglia di muoversi e vengono colti da sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "The way SLAKOTH lolls around makes\nanyone who watches it feel like\ndoing the same.",
       "language": {
         "name": "en",
@@ -280,6 +819,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "ナマケロの　なまけた　ようすはみている　ひとの　なまけごころをぞんぶんに　しげきするのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "게을로의 게으른 모습은 보고 있는 사람의 게으른 마음을 충분히 자극한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Rien qu'à voir un PARECOOL, on n'a plus envie de bouger et on s'endort.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Allein bei BUMMELZ' Anblick werden Gegner von Trägheit gepackt und schlummern alsbald ein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "SLAKOTH se pasa todo el día holgazaneando y solo con verlo a uno le entra mucha pereza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Coloro che osservano SLAKOTH, perdono la voglia di muoversi e vengono colti da sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -294,10 +899,65 @@
       }
     },
     {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il passe le plus clair de son temps\naffalé. Rien qu’à le voir, on a\nenvie de bâiller.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es verbringt fast den ganzen Tag mit Faulenzen und Schlafen. Selbst sein Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día repanchingado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo si prova sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -316,10 +976,65 @@
       }
     },
     {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il passe le plus clair de son temps\naffalé. Rien qu’à le voir, on a\nenvie de bâiller.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es verbringt fast den ganzen Tag mit Faulenzen und Schlafen. Selbst sein Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día repanchingado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo si prova sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -335,6 +1050,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "１にちに　はっぱを　３まいもたべれば　まんぞくで　それいがいは２０じかんも　ねむっている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "하루에 잎을 3장만 먹으면 만족하고 그 외에는 20시간이나 자고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Solange es täglich drei Blätter zu essen bekommt, ist es zufrieden. Abgesehen davon schläft es 20 Stunden am Tag.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Si se come tres hojas al día, ya se queda satisfecho. Aparte de eso, se pasa durmiendo 20 horas al día.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Tre foglie al giorno bastano a saziarlo e dorme fino a 20 ore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -346,6 +1116,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "１にちに　はっぱを　３まいもたべれば　まんぞくで　それいがいは２０じかんも　ねむっている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "하루에 잎을 3장만 먹으면 만족하고 그 외에는 20시간이나 자고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Solange es täglich drei Blätter zu essen bekommt, ist es zufrieden. Abgesehen davon schläft es 20 Stunden am Tag.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Si se come tres hojas al día, ya se queda satisfecho. Aparte de eso, se pasa durmiendo 20 horas al día.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Tre foglie al giorno bastano a saziarlo e dorme fino a 20 ore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -753,6 +1578,490 @@
       "version": {
         "name": "alpha-sapphire",
         "url": "/api/v2/version/26/"
+      }
+    },
+    {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "一天內絕大部分時間都會躺著度過。一直看著牠那副樣子會讓人睡意漸濃。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il passe pratiquement toute la journée allongé. Le simple fait de le voir donne sommeil.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Es liegt nahezu den gesamten Tag müßig herum. Sein bloßer Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día tumbado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo provoca sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It spends nearly all its time in a day sprawled out. Just seeing it makes one drowsy.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "１日のうち　ほとんどの　時間を寝転がって　過ごす。その　様子を見ていると　眠気に　襲われる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "一天内绝大部分时间都躺着不动。一直看着它这副懒样会让人昏昏欲睡。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día tumbado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "１にちのうち　ほとんどの　じかんをねころがって　すごす。その　ようすをみていると　ねむけに　おそわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "하루 동안 대부분의 시간을 누워 뒹굴며 지낸다. 그 모습을 보고 있으면 졸음이 밀려온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "一天內絕大部分時間都會躺著度過。一直看著牠那副樣子會讓人睡意漸濃。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il passe pratiquement toute la journée allongé. Le simple fait de le voir donne sommeil.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es liegt nahezu den gesamten Tag müßig herum. Sein bloßer Anblick macht bereits müde.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día tumbado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Passa quasi tutto il tempo sdraiato. Soltanto a guardarlo provoca sonnolenza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It spends nearly all its time in a day sprawled out. Just seeing it makes one drowsy.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "１日のうち　ほとんどの　時間を寝転がって　過ごす。その　様子を見ていると　眠気に　襲われる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "一天内绝大部分时间都躺着不动。一直看着它这副懒样会让人昏昏欲睡。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Pasa la mayor parte del día tumbado. Entra sueño solo de verlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "１にちのうち　２０じかん　ねむる。みている　あいての　ねむけをさそうのも　のうりょくの　ひとつ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "하루 중 20시간을 잔다. 보고 있는 상대의 졸음을 유도하는 것도 가지고 있는 능력 중 하나.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "１天會睡上２０個小時。使看著自己的對手睡意漸濃也是牠的能力之一。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Parecool dort vingt heures par jour. Il suffit de le regarder pour avoir envie de piquer un somme.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es schläft 20 Stunden am Tag. Eines seiner Talente besteht darin, jeden, der es anschaut, schläfrig zu machen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Se pasa 20 horas al día durmiendo. Una de sus habilidades es hacer que le entre sueño a quien lo mire.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Dorme 20 ore al giorno. Una delle sue abilità è indurre sonnolenza in chi lo osserva.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It sleeps for 20 hours every day. Making drowsy those that see it is one of its abilities.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "１日のうち　２０時間　眠る。見ている　相手の　眠気を誘うのも　能力の　ひとつ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "１天要睡２０个小时。它还有一种能力是让看着自己的对手睡意渐浓。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Se pasa 20 horas al día durmiendo. Una de sus habilidades es hacer que le entre sueño a quien lo mire.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ナマケロの　なまけた　ようすはみている　ひとの　なまけごころをぞんぶんに　しげきするのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "게을로의 게으른 모습은 보고 있는 사람의 게으른 마음을 충분히 자극한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "懶人獺慵懶的樣子會深深地刺激看著牠的人的懶惰之心。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "La paresse de Parecool donne aux personnes qui le voient l’envie de se laisser aller à ne rien faire à leur tour.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Schon der bloße Anblick von Bummelz führt dazu, dass man ebenfalls von Trägheit überwältigt wird.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Slakoth se pasa todo el día holgazaneando y, solo con verlo, a uno le entra mucha pereza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "I movimenti di questo Pokémon sono talmente letargici da indurre alla pigrizia chiunque lo osservi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "The way Slakoth lolls around makes anyone who watches it feel like doing the same.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "ナマケロの　怠けた　様子は見ている　人の　怠け心を存分に　刺激するのだ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "懒人獭慵懒的样子会深深地刺激看着它的人的懒惰之心。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Slakoth se pasa todo el día holgazaneando y, solo con verlo, a uno le entra mucha pereza.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

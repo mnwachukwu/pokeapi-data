@@ -181,6 +181,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "あたまの　てっぺんを　きの　えだに　くっつけてぶらさがり　ながら　すいぶんを　すいとっている。みずを　のむほど　からだが　ツヤツヤ　ひかる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "GRAINIPIOT s'accroche par la tête aux branches d'arbre. Il en profite alors pour absorber l'humidité de l'arbre. Plus ce POKéMON boit d'eau, plus son corps devient brillant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SAMURZEL hängt sich mit dem Kopf an einen Ast. Dabei entzieht es dem Baum Feuchtigkeit. Je mehr Wasser es trinkt, desto glänzender wird der Körper dieses POKéMON.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SEEDOT se queda enganchado a las ramas de los árboles por el extremo que tiene en la cabeza. Mientras está ahí colgado, aprovecha para tomar la humedad del árbol. Cuanta más agua bebe, más lustroso se le ve.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SEEDOT si attacca ai rami degli alberi usando il picciolo che ha sul capo. In questa posizione succhia la linfa dell'albero per nutrirsi. Più acqua assume, più lucido appare il suo corpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "SEEDOT attaches itself to a tree\nbranch using the top of its head.\nIt sucks moisture from the tree while\fhanging off the branch.\nThe more water it drinks, the glossier\nthis POKéMON’s body becomes.",
       "language": {
         "name": "en",
@@ -189,6 +244,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがる　すがたは　きのみ　そっくり。いきなり　うごいて　ポケモンを　ビックリさせる。１にち　１かい　はっぱで　からだを　みがくよ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "GRAINIPIOT ressemble à s'y méprendre à un gland quand il s'accroche à une branche. Il effraie les autres POKéMON quand il se met à bouger. Ce POKéMON se lustre le corps une fois par jour avec des feuilles.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SAMURZEL sieht aus wie eine Eichel, wenn es an einem Ast hängt. Es erschreckt andere POKéMON, indem es sich dann plötzlich bewegt. Dieses POKéMON poliert seinen Körper einmal am Tag mit Blättern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SEEDOT es igualito que una bellota colgada de la rama de un árbol. A veces asusta a más de un POKéMON con movimientos repentinos. SEEDOT suele acicalarse con hojas una vez al día.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SEEDOT è molto simile ad una ghianda penzolante dal ramo della quercia. È solito spaventare gli altri POKéMON con movimenti improvvisi. Pulisce il proprio corpo una volta al giorno usando delle foglie.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -203,6 +313,61 @@
       }
     },
     {
+      "flavor_text": "えだに　ぶらさがり　えいようを　きゅうしゅう。しょくじを　おえて　からだの　おもくなったタネボーは　ぽとりぽとりと　じめんに　おちる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il s'accroche aux branches et absorbe leurs nutriments. Une fois rassasié, il a pris tant de poids qu'il se laisse tomber lourdement sur le sol.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es hängt von Ästen und nimmt Nährstoffe auf. Nach dem Essen ist sein Körper so schwer, dass es sich einfach fallen lässt und mit lautem Knall aufschlägt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se cuelga de las ramas y absorbe sus nutrientes. Cuando acaba de comer, se queda tan lleno que acaba cayéndose al suelo y dándose un tortazo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "SEEDOT sta appeso ai rami succhiando le sostanze nutritive degli alberi. Alla fine del pasto, il suo corpo è così pesante che il POKéMON cade a terra con un tonfo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "It hangs off branches and absorbs\nnutrients. When it finishes eating, its\nbody becomes so heavy that it drops to\nthe ground with a thump.",
       "language": {
         "name": "en",
@@ -211,6 +376,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "じっと　うごかずに　いると　きのみとくべつが　つかない。ついばみに　きたポッポを　おどろかせて　あそぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "S'il reste immobile, il est impossible de le distinguer parmi de véritables noix. Il adore surprendre les ROUCOOL qui cherchent de la nourriture.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Verhält es sich regungslos, kann man es nicht von echten Nüssen unterschei- den. Es hat Freude daran, TAUBSI bei der Nahrungssuche zu überraschen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se queda inmóvil, parece una bellota de verdad. Le encanta sorprender a los PIDGEY cuando van buscando grano.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Quando è immobile è difficile distinguerlo dalle vere ghiande. Così PIDGEY, quando tenta di beccarlo, fugge spaventato.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -225,6 +445,61 @@
       }
     },
     {
+      "flavor_text": "じっと　うごかずに　いると　きのみとくべつが　つかない。ついばみに　きたポッポを　おどろかせて　あそぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "S'il reste immobile, il est impossible de le distinguer parmi de véritables noix. Il adore surprendre les ROUCOOL qui cherchent de la nourriture.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Verhält es sich regungslos, kann man es nicht von echten Nüssen unterschei- den. Es hat Freude daran, TAUBSI bei der Nahrungssuche zu überraschen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Cuando se queda inmóvil, parece una bellota de verdad. Le encanta sorprender a los PIDGEY cuando van buscando grano.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Quando è immobile è difficile distinguerlo dalle vere ghiande. Così PIDGEY, quando tenta di beccarlo, fugge spaventato.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "If it remains still, it becomes impossible\nto distinguish from real nuts. It delights\nin surprising foraging PIDGEY.",
       "language": {
         "name": "en",
@@ -233,6 +508,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il ressemble à un gland pendu à une branche. Il adore effrayer les autres Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere PKMN zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -247,6 +588,72 @@
       }
     },
     {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il ressemble à un gland pendu à une branche. Il adore effrayer les autres Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere PKMN zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "When it dangles from a tree\nbranch, it looks just like an acorn.\nIt enjoys scaring other Pokémon.",
       "language": {
         "name": "en",
@@ -255,6 +662,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il ressemble à un gland pendu à une branche. Il adore effrayer les autres Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere PKMN zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -269,6 +742,72 @@
       }
     },
     {
+      "flavor_text": "あたまの　さきを　えだに　くっつけてぶらさがる。きょうふうに　あおられおちてしまう　ことも　あるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "머리끝을 가지에 붙여 매달린다. 강풍이 불어 떨어지기도 한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il se suspend aux branches par l'extrémité de sa tête. Il arrive qu'il tombe s'il est pris de panique.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Mit dem Stiel auf seinem Kopf hängt es sich an Äste. Bei starkem Wind fällt es durchaus einmal herunter.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Se cuelga de las ramas con el extremo de su cabeza. A veces se cae cuando soplan vientos fuertes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Si attacca ai rami degli alberi usando il picciolo che ha sul capo. Talvolta il vento lo fa cadere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It attaches itself to a tree branch\nusing the top of its head. Strong\nwinds can sometimes make it fall.",
       "language": {
         "name": "en",
@@ -277,6 +816,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "あたまの　さきを　えだに　くっつけてぶらさがる。きょうふうに　あおられおちてしまう　ことも　あるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "머리끝을 가지에 붙여 매달린다. 강풍이 불어 떨어지기도 한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il se suspend aux branches par l'extrémité de sa tête. Il arrive qu'il tombe s'il est pris de panique.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Mit dem Stiel auf seinem Kopf hängt es sich an Äste. Bei starkem Wind fällt es durchaus einmal herunter.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Se cuelga de las ramas con el extremo de su cabeza. A veces se cae cuando soplan vientos fuertes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Si attacca ai rami degli alberi usando il picciolo che ha sul capo. Talvolta il vento lo fa cadere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -291,10 +896,65 @@
       }
     },
     {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il ressemble à un gland pendu à\nune branche. Il adore effrayer\nles autres Pokémon.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere Pokémon zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -313,10 +973,65 @@
       }
     },
     {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il ressemble à un gland pendu à\nune branche. Il adore effrayer\nles autres Pokémon.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere Pokémon zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -332,6 +1047,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere Pokémon zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -343,6 +1113,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아먹으려 한 포켓몬을 놀래주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere Pokémon zu erschrecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a otros Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare gli altri Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -992,6 +1817,490 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아 먹으려 한 포켓몬을 놀래 주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Quand il se suspend à une branche, il ressemble comme deux gouttes d’eau à une Baie. Il aime effrayer les Pokémon qui le picorent par erreur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es an Ästen hängt, sieht es aus wie eine Eichel. Es erschreckt gerne andere Pokémon, die versuchen, an ihm zu picken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a los Pokémon que intentan picotearlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare i Pokémon che cercano di beccarlo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "When it dangles from a tree branch, it looks just like an acorn. It enjoys scaring other Pokémon that try to peck at it.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "枝に　ぶらさがっていると木の実に　そっくり。ついばもうとしたポケモンを　驚かせて　喜ぶ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a los Pokémon que intentan picotearlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "えだに　ぶらさがっているときのみに　そっくり。ついばもうとしたポケモンを　おどろかせて　よろこぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "가지에 매달려 있으면 나무열매와 똑 닮았다. 쪼아 먹으려 한 포켓몬을 놀래 주며 좋아한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Quand il se suspend à une branche, il ressemble comme deux gouttes d’eau à une Baie. Il aime effrayer les Pokémon qui le picorent par erreur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es an Ästen hängt, sieht es aus wie eine Eichel. Es erschreckt gerne andere Pokémon, die versuchen, an ihm zu picken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a los Pokémon que intentan picotearlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Quando si attacca a un ramo, sembra una vera ghianda. Si diverte a spaventare i Pokémon che cercano di beccarlo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "When it dangles from a tree branch, it looks just like an acorn. It enjoys scaring other Pokémon that try to peck at it.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "枝に　ぶらさがっていると木の実に　そっくり。ついばもうとしたポケモンを　驚かせて　喜ぶ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Cuando cuelga de las ramas, parece una bellota. Le encanta asustar a los Pokémon que intentan picotearlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "せいそくちを　ひろげるため　きのみのふりをして　とりポケモンに　つかまりとおくまで　はこんでもらうのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "서식지를 넓히기 위해 나무열매를 흉내 내어 새포켓몬에게 붙잡히는 방식으로 먼 곳까지 이동한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會假裝成樹果，讓鳥寶可夢將牠抓住並運到遙遠的地方，藉此拓展棲息地。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Pour étendre son habitat, il se fait passer pour une Baie et se laisse transporter sur de longues distances par des Pokémon oiseaux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Zur Erweiterung seines Habitats gibt es vor, eine Eichel zu sein, damit Vogel-Pokémon es aufpicken und in die Ferne tragen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Pretenden ser una bellota para que los Pokémon pájaro se los lleven volando de un lado a otro y así expandir su hábitat.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Per espandere il suo habitat, finge di essere una ghianda e si fa afferrare dai Pokémon alati per essere trasportato lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "To expand its habitat, it pretends to be a nut so that bird Pokémon will pick it up and carry it far away.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "生息地を　広げるため　木の実の振りをして　鳥ポケモンに　つかまり遠くまで　運んでもらうのだ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "为了扩大栖息地，会假装成树果，让鸟宝可梦把自己抓到远方去。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Pretenden ser una bellota para que los Pokémon pájaro se los lleven volando de un lado a otro y así expandir su hábitat.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "きのえだに　ぶらさがり　すいぶんをすいとり　くらす。　わかくて　おおきなじゅもくに　タネボーが　つらなる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "나뭇가지에 매달려서 수분을 흡수하며 지낸다. 어리고 큰 나무일수록 도토링이 줄지어 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "懸掛在樹枝上吸收水分生活。在年輕又巨大的樹木上，會有成排的橡實果。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il se suspend aux branches des arbres et en absorbe l’eau. On trouve parfois plusieurs Grainipiot alignés sur les jeunes arbres imposants.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Es hängt von Ästen herab und lebt dort, indem es ihnen Feuchtigkeit entzieht. An großen, jungen Bäumen finden sich reihenweise Samurzel.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Viven colgados de las ramas de los árboles y absorben su humedad. Los árboles más grandes y jóvenes atraen mayor cantidad de Seedot.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Vive appeso ai rami degli alberi, assorbendone l’umidità. Gli alberi giovani e grandi attraggono un maggior numero di Seedot.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Seedot live in trees, hanging from the branches and leeching moisture. Rows of them can be found dangling from large, young trees.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "木の枝に　ぶら下がり　水分を吸いとり　暮らす。　若くて　大きな樹木に　タネボーが　連なる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "悬挂在树枝下吸收水分生活。在年轻且巨大的树木上，会有成排的橡实果。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Viven colgados de las ramas de los árboles y absorben su humedad. Los árboles más grandes y jóvenes atraen mayor cantidad de Seedot.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

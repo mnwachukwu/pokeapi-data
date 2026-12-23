@@ -187,6 +187,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "マユルドの　からだは　くちから　だした　ほそいいとが　からだを　つつみ　かたくなった　もの。マユの　なかで　しんかの　じゅんびを　している。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "BLINDALYS fabrique son cocon protecteur en s'enveloppant dans la soie qui sort de sa bouche. Une fois la soie autour de son corps, elle se met à durcir. Ce POKéMON prépare son évolution à l'intérieur du cocon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "PANEKON baut seinen schützenden Kokon, indem es seinen Körper mit feiner Seide einwickelt, die aus seinem Mund austritt. Wenn sein Körper mit Seide bedeckt ist, wird diese hart. Im Kokon wartet es auf seine Entwicklung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "CASCOON forma el capullo que lo protege enrollándose por completo en la seda que libera por la boca. Cuando está totalmente recubierto, se prepara para evolucionar en el interior del capullo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "CASCOON crea il bozzolo protettivo avvolgendo interamente il proprio corpo con finissima seta secreta dalla bocca. Successivamente la seta si indurisce. A questo punto CASCOON si prepara all'evoluzione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "CASCOON makes its protective cocoon\nby wrapping its body entirely with a\nfine silk from its mouth. Once the silk\fgoes around its body, it hardens.\nThis POKéMON prepares for its evolution\ninside the cocoon.",
       "language": {
         "name": "en",
@@ -195,6 +250,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "うごくと　つよい　からだに　しんか　できないのでどんなに　いためつけられても　じっと　している。そのとき　うけた　いたみは　ずっと　わすれない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Lorsqu'il est attaqué, BLINDALYS reste immobile, même s'il a très mal. En effet, s'il bougeait, son corps serait affaibli lors de son évolution. En revanche, ce POKéMON n'oubliera pas la douleur endurée.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es angegriffen wird, bewegt sich PANEKON in keiner Weise, egal, wie schwer es dabei verletzt wird. Wenn es sich bewegen würde, wäre sein Körper zu schwach für seine Entwicklung. Die Schmerzen allerdings vergisst es nie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Si atacan a CASCOON, se queda inmóvil aunque le hayan hecho mucho daño. Y es que, si se moviera, perdería fuerzas para evolucionar. Aunque nunca olvida el daño que le han hecho.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "In caso di aggressione CASCOON rimane immobile indipendentemente dalla violenza dell'attacco subito. Questo lo aiuta a rafforzare il suo corpo in vista dell'evoluzione. Non dimentica mai il dolore provato.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -209,6 +319,61 @@
       }
     },
     {
+      "flavor_text": "てきに　みつからない　ように　おおきな　はっぱのうらがわや　えだの　すきまで　じっとしている。かれはを　からだに　くっつけて　カムフラージュ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Pour éviter d'être repéré, il se cache sans bouger entre les branches des arbres et attache également des feuilles mortes sur lui pour se camoufler.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Um von Feinden nicht entdeckt zu werden, versteckt es sich unter Laubbergen oder in Astgabeln. Auch abgefallene Blätter dienen ihm als Tarnung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que el enemigo lo descubra, se oculta inmóvil debajo de hojas grandes o entre ramas. También se recubre de hojas secas para camuflarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Per non farsi vedere dal nemico, CASCOON se ne sta immobile sotto ampie foglie e nelle fessure dei tronchi. Talvolta si mimetizza coprendosi di foglie secche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "To avoid detection by its enemies, it hides\nmotionlessly beneath large leaves and in\nthe gaps of branches. It also attaches\ndead leaves to its body for camouflage.",
       "language": {
         "name": "en",
@@ -217,6 +382,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "やわらかい　いとで　できた　からだはじかんと　ともに　かたくなっていく。ひびわれると　しんかは　まぢかだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Son corps, constitué de soie fine, durcit avec le temps. Si vous voyez apparaître des fissures, c'est qu'il va très bientôt évoluer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Sein aus weicher Seide bestehender Körper erhärtet mit der Zeit. Sobald Risse sichtbar sind, steht die Ent- wicklung kurz bevor.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por seda que se endurece poco a poco. Si se resquebraja el capullo, está a punto de evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo di soffice seta si indurisce nel corso del tempo. Quando appaiono crepe, l'evoluzione è vicina.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -231,6 +451,61 @@
       }
     },
     {
+      "flavor_text": "やわらかい　いとで　できた　からだはじかんと　ともに　かたくなっていく。ひびわれると　しんかは　まぢかだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Son corps, constitué de soie fine, durcit avec le temps. Si vous voyez apparaître des fissures, c'est qu'il va très bientôt évoluer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Sein aus weicher Seide bestehender Körper erhärtet mit der Zeit. Sobald Risse sichtbar sind, steht die Ent- wicklung kurz bevor.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por seda que se endurece poco a poco. Si se resquebraja el capullo, está a punto de evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo di soffice seta si indurisce nel corso del tempo. Quando appaiono crepe, l'evoluzione è vicina.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "Its body, which is made of soft silk,\nhardens over time. When cracks appear,\nevolution is near.",
       "language": {
         "name": "en",
@@ -239,6 +514,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "マユの　なかは　おんどが　たかい。そのなかで　ぜんしんの　さいぼうがしんかの　エネルギーを　つくりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "고치 안은 온도가 높다. 그 안에서 전신의 세포가 진화의 에너지를 만들어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il est au chaud dans son cocon. Ses cellules produisent l'énergie nécessaire à son évolution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "In seinem Kokon ist es heiß. Seine Körperzellen produzieren die Hitze, damit es sich entwickeln kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Mantiene el calor en su capullo. Dedica todas las células de su cuerpo a evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Dentro, il suo bozzolo è caldo. Ogni cellula del suo corpo contribuisce a creare energia per l'evoluzione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -253,6 +594,72 @@
       }
     },
     {
+      "flavor_text": "かたい　マユに　つつまれて　あいてのこうげきを　じっと　たえている。あいての　すがたは　わすれない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "단단한 고치에 둘러싸여 상대의 공격을 가만히 견디고 있다. 상대의 모습은 잊지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il encaisse les coups, protégé par son dur cocon. Il n'oublie jamais le visage d'un ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "In seinem Kokon sicher unterge- bracht, übersteht es Angriffe. Es vergisst niemals einen Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Se esconde en su duro capullo para repeler ataques. No olvida nunca a sus enemigos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Si rinchiude nel bozzolo per respingere gli attacchi. Non dimentica mai l'aspetto dei nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "Encased within its tough cocoon, it\nendures attacks. It never forgets\nthe appearance of its foes.",
       "language": {
         "name": "en",
@@ -261,6 +668,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "マユの　なかは　おんどが　たかい。そのなかで　ぜんしんの　さいぼうがしんかの　エネルギーを　つくりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "고치 안은 온도가 높다. 그 안에서 전신의 세포가 진화의 에너지를 만들어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il est au chaud dans son cocon. Ses cellules produisent l'énergie nécessaire à son évolution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "In seinem Kokon ist es heiß. Seine Körperzellen produzieren die Hitze, damit es sich entwickeln kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Mantiene el calor en su capullo. Dedica todas las células de su cuerpo a evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Dentro, il suo bozzolo è caldo. Ogni cellula del suo corpo contribuisce a creare energia per l'evoluzione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -275,6 +748,72 @@
       }
     },
     {
+      "flavor_text": "てきの　こうげきに　じっと　たえる。そのときの　いたみが　ちからと　なりつよい　からだに　しんかするのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "적의 공격을 계속 참는다. 그때의 아픔이 힘이 되어 강한 몸으로 진화하는 것이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il encaisse toutes les attaques. Les blessures reçues renforceront son corps quand il évoluera.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Stoisch erträgt es die Attacken seiner Gegner, denn umso stärker wird es nach seiner Entwicklung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Aguanta los ataques enemigos sin moverse pero ese dolor lo hace más fuerte al evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Sopporta immobile l'aggressione, trasformando il dolore in energia. Si evolve così in un Pokémon forte.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It endures attacks with patience,\nbecause the more pain before\nevolution, the sturdier it becomes.",
       "language": {
         "name": "en",
@@ -283,6 +822,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "てきの　こうげきに　じっと　たえる。そのときの　いたみが　ちからと　なりつよい　からだに　しんかするのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "적의 공격을 계속 참는다. 그때의 아픔이 힘이 되어 강한 몸으로 진화하는 것이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il encaisse toutes les attaques. Les blessures reçues renforceront son corps quand il évoluera.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Stoisch erträgt es die Attacken seiner Gegner, denn umso stärker wird es nach seiner Entwicklung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Aguanta los ataques enemigos sin moverse pero ese dolor lo hace más fuerte al evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Sopporta immobile l'aggressione, trasformando il dolore in energia. Si evolve così in un Pokémon forte.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -297,10 +902,65 @@
       }
     },
     {
+      "flavor_text": "マユに　こもっている　あいだにうけた　こうげきは　しんかしてもわすれずに　かならず　しかえしする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "고치에 들어가 있는 사이에 받은 공격은 진화해도 잊지 않고 반드시 앙갚음한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Rancunier, il n’oublie aucune des\nattaques subies dans le cocon et\nse venge une fois qu’il a évolué.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es vergisst keinen Angriff, den es im Kokon erdulden musste. Nach der Entwicklung sinnt es auf Rache.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Jamás olvida a quienes lo atacaron mientras estaba en su capullo. Cuando evoluciona, busca venganza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Non dimentica mai gli attacchi subiti dentro il bozzolo. Dopo l'evoluzione cerca di vendicarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -319,10 +979,65 @@
       }
     },
     {
+      "flavor_text": "マユに　こもっている　あいだにうけた　こうげきは　しんかしてもわすれずに　かならず　しかえしする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "고치에 들어가 있는 사이에 받은 공격은 진화해도 잊지 않고 반드시 앙갚음한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Rancunier, il n’oublie aucune des\nattaques subies dans le cocon et\nse venge une fois qu’il a évolué.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es vergisst keinen Angriff, den es im Kokon erdulden musste. Nach der Entwicklung sinnt es auf Rache.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Jamás olvida a quienes lo atacaron mientras estaba en su capullo. Cuando evoluciona, busca venganza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Non dimentica mai gli attacchi subiti dentro il bozzolo. Dopo l'evoluzione cerca di vendicarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -338,6 +1053,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "マユに　こもっている　あいだにうけた　こうげきは　しんかしてもわすれずに　かならず　しかえしする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "고치에 들어가 있는 사이에 받은 공격은 진화해도 잊지 않고 반드시 앙갚음한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es vergisst keinen Angriff, den es im Kokon erdulden musste. Nach der Entwicklung sinnt es auf Rache.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Jamás olvida a quienes lo atacaron mientras estaba en su capullo. Cuando evoluciona, busca venganza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Non dimentica mai gli attacchi subiti dentro il bozzolo. Dopo l'evoluzione cerca di vendicarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -349,6 +1119,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "マユに　こもっている　あいだにうけた　こうげきは　しんかしてもわすれずに　かならず　しかえしする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "고치에 들어가 있는 사이에 받은 공격은 진화해도 잊지 않고 반드시 앙갚음한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es vergisst keinen Angriff, den es im Kokon erdulden musste. Nach der Entwicklung sinnt es auf Rache.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Jamás olvida a quienes lo atacaron mientras estaba en su capullo. Cuando evoluciona, busca venganza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Non dimentica mai gli attacchi subiti dentro il bozzolo. Dopo l'evoluzione cerca di vendicarsi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -759,10 +1584,362 @@
       }
     },
     {
-      "flavor_text": "The silk coating its body is thin but sufficiently strong. Cascoon's\nsilk has a luster and texture superior to that of Silcoon's, and\nclothes made using Cascoon silk are regarded as top-notch.",
+      "flavor_text": "マユの　なかは　おんどが　たかい。そのなかで　ぜんしんの　さいぼうがしんかの　エネルギーを　つくりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "고치 안은 온도가 높다. 그 안에서 전신의 세포가 진화의 에너지를 만들어 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "繭內的溫度很高，全身的細胞都會在其中製造出進化的能量。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il fait chaud à l’intérieur du cocon de ce Pokémon. Ses cellules y produisent l’énergie nécessaire à son évolution.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "In seinem Kokon ist es heiß, denn sämtliche Körperzellen produzieren in dessen Innerem Energie, damit es sich entwickeln kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "La temperatura del interior del capullo es muy elevada, pues todas las células de su cuerpo generan la energía necesaria para evolucionar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "La temperatura interna del suo bozzolo è molto alta. Ogni cellula del suo corpo contribuisce a creare energia per l’evoluzione.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It is hot inside its cocoon. All the cells in its body create the energy for it to evolve.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "マユの　中は　温度が　高い。その中で　全身の　細胞が進化の　エネルギーを　作り出す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "茧内温度非常高，浑身细胞都在里面制造进化所需的能量。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "La temperatura del interior del capullo es muy elevada, pues todas las células de su cuerpo generan la energía necesaria para evolucionar.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "かたい　マユに　つつまれて　あいてのこうげきを　じっと　たえている。あいての　すがたは　わすれない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "단단한 고치에 둘러싸여 상대의 공격을 가만히 견디고 있다. 상대의 모습은 잊지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "被堅硬的繭裹住，一動也不動地承受對手的攻擊。不會忘記攻擊過牠的對手長什麼樣子。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Protégé par son solide cocon, ce Pokémon encaisse les coups sans bouger. Il n’oublie jamais le visage d’un ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Geschützt durch seinen stabilen Kokon übersteht es die Angriffe seiner Gegner. Es vergisst niemals deren Aussehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Protegido por el duro capullo que lo envuelve, soporta inmóvil los ataques, pero no olvida jamás a sus enemigos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Resiste agli attacchi chiuso nel suo duro bozzolo. Non dimentica mai l’aspetto dei nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Encased within its tough cocoon, it endures attacks. It never forgets the appearance of its foes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "硬い　マユに　包まれて　相手の攻撃を　じっと　耐えている。相手の　姿は　忘れない。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "身体被坚硬的茧包裹着，一动不动地忍受对手的攻击。不会忘记对手长什么样子。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Protegido por el duro capullo que lo envuelve, soporta inmóvil los ataques, pero no olvida jamás a sus enemigos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体　包む　糸は　細くも　強度は十分。カラサリスの糸より　色艶　秀でており仕立てた着物は　上物と　評判なり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "몸을 감싸는 실은 가늘지만 충분히 튼튼하다. 실쿤의 실보다 빛깔이 뛰어나서 이로 지은 옷은 고급스럽다고 평가받는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "包裹全身的絲雖細，但強度十足，且色澤更勝甲殼繭的絲，以此織成的衣物被人們視為上品。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Les fils de soie dans lesquels il s’enveloppe sont fins, mais résistants. D’une qualité supérieure à ceux d’Armulys, ils servent à confectionner des vêtements réputés pour leur raffinement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Es wickelt sich in feine, aber robuste Fäden, deren Glanz und Farbe denen von Schaloko überlegen sind. Daraus gefertigte Kleidung gilt als besonders hochwertig.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "La seda que lo envuelve es fina pero resistente, y de un color y un lustre superiores a la de Silcoon. Las prendas hechas con ella son muy apreciadas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il filo che lo avvolge è fine ma ben resistente. Colore e fulgore eccedono quelli del filo di Silcoon. È adoprato per la confezione di abiti di pregio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "The silk coating its body is thin but sufficiently strong. Cascoon’s silk has a luster and texture superior to that of Silcoon’s, and clothes made using Cascoon silk are regarded as top-notch.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "体　包む　糸は　細くも　強度は十分。カラサリスの糸より　色艶　秀でており仕立てた着物は　上物と　評判なり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "包裹全身的丝虽细，但强度十足，且色泽更胜甲壳茧的丝，以此织成的衣物被人们视为上品。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "La seda que lo envuelve es fina pero resistente, y de un color y un lustre superiores a la de Silcoon. Las prendas hechas con ella son muy apreciadas.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
       },
       "version": {
         "name": "legends-arceus",

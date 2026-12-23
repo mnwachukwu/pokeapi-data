@@ -276,7 +276,25 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2351/"
+        "url": "/api/v2/machine/1885/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "machine": {
+        "url": "/api/v2/machine/2434/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "machine": {
+        "url": "/api/v2/machine/2487/"
       },
       "version_group": {
         "name": "mega-dimension",
@@ -286,6 +304,72 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "てきを　おこらせて　こんらんさせるがこうげきも　グーンと　あげてしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "적을 화나게 만들어서 혼란에 빠뜨리지만 적의 공격력도 올려준다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Rend confus et monte l'ATTAQUE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt und hebt ANGR-Wert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión y sube el ATAQUE.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Causa confusione e aumenta ATTACCO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "Causes confusion\nand raises ATTACK.",
       "language": {
         "name": "en",
@@ -294,6 +378,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "てきを　おこらせて　こんらんさせるがこうげきも　グーンと　あげてしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Rend confus et monte l'ATTAQUE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt und hebt ANGR-Wert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión y sube el ATAQUE.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Causa confusione e aumenta ATTACCO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -308,6 +447,61 @@
       }
     },
     {
+      "flavor_text": "てきを　おこらせて　こんらんさせるがこうげきも　グーンと　あげてしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Rend l'ennemi confus et booste l'ATTAQUE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht ANGR.-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión, pero también sube el ATAQUE.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Confonde il nemico e ne aumenta l'ATTACCO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "Confuses the foe, but also\nsharply raises ATTACK.",
       "language": {
         "name": "en",
@@ -316,6 +510,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "てきを　おこらせて　こんらんさせるがこうげきも　グーンと　あげてしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Rend l'ennemi confus et booste l'ATTAQUE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht ANGR.-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión, pero también sube el ATAQUE.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Confonde il nemico e ne aumenta l'ATTACCO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -330,6 +579,61 @@
       }
     },
     {
+      "flavor_text": "あいてを　おこらせてこんらん　じょうたいにするが　そのかわりこうげきも　グーンとあげて　しまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Rend l'ennemi confus et booste l'ATTAQUE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht den ANGR.-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión, pero también sube el ATAQUE.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Confonde il nemico ma ne aumenta di molto l'ATTACCO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "A move that makes\nthe foe confused,\nbut also sharply\nraises its ATTACK.",
       "language": {
         "name": "en",
@@ -338,6 +642,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "あいてを　おこらせてこんらん　させる。いかりで　あいてのこうげきは　ぐーんとあがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란 시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager l'ennemi et le plonge dans la confusion, mais augmente fortement son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht den gegnerischen Angriffs-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el enemigo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il nemico e lo confonde, facendo però aumentare di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -352,6 +722,72 @@
       }
     },
     {
+      "flavor_text": "あいてを　おこらせてこんらん　させる。いかりで　あいてのこうげきは　ぐーんとあがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란 시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager l'ennemi et le plonge dans la confusion, mais augmente fortement son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht den gegnerischen Angriffs-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el enemigo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il nemico e lo confonde, facendo però aumentare di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "The user enrages the\nfoe into confusion.\nHowever, it also\nsharply raises the\nfoe’s Attack stat.",
       "language": {
         "name": "en",
@@ -360,6 +796,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "あいてを　おこらせてこんらん　させる。いかりで　あいてのこうげきは　ぐーんとあがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란 시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager l'ennemi et le plonge dans la confusion, mais augmente fortement son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt den Gegner und erhöht den gegnerischen Angriffs-Wert deutlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el enemigo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il nemico e lo confonde, facendo aumentare però di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -374,10 +876,65 @@
       }
     },
     {
+      "flavor_text": "あいてを　おこらせて　こんらん　させる。いかりで　あいての　こうげきはぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Fait enrager la cible et la plonge dans\nla confusion, mais augmente fortement\nson Attaque.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt das Ziel und erhöht dessen Angriffs-Wert stark.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il bersaglio e lo confonde, facendo aumentare però di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -393,6 +950,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "あいてを　おこらせて　こんらん　させる。いかりで　あいての　こうげきはぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt das Ziel und erhöht dessen Angriffs-Wert stark.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il bersaglio e lo confonde, facendo aumentare però di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -1089,7 +1701,205 @@
       }
     },
     {
-      "flavor_text": "The user enrages and confuses the target. However, this also sharply raises the target's Attack stat.",
+      "flavor_text": "あいてを　おこらせて　こんらん　させる。いかりで　あいての　こうげきはぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "讓對手火大並陷入混亂。 但對手的攻擊會因憤怒 而大幅提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager la cible et la plonge dans la confusion, mais augmente beaucoup son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt das Ziel und erhöht dessen Angriffs-Wert stark.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il bersaglio e lo confonde, facendo aumentare però di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "The user enrages and confuses the target. However, this also sharply raises the target’s Attack stat.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "相手を　怒らせて　混乱させる。怒りで　相手の　攻撃はぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "激怒对手，使其混乱。 因为愤怒，对手的攻击 会大幅提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "あいてを　おこらせて　こんらん　させる。いかりで　あいての　こうげきはぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "讓對手火大並陷入混亂。 但對手的攻擊會因憤怒 而大幅提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager la cible et la plonge dans la confusion, mais augmente beaucoup son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt das Ziel und erhöht dessen Angriffs-Wert stark.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa provoca il bersaglio e lo confonde, facendo aumentare però di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "The user enrages and confuses the target. However, this also sharply raises the target’s Attack stat.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1100,7 +1910,117 @@
       }
     },
     {
-      "flavor_text": "The user enrages and confuses the target. However, this also sharply boosts the target's Attack stat.",
+      "flavor_text": "相手を　怒らせて　混乱させる。怒りで　相手の　攻撃はぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "激怒对手，使其混乱。 因为愤怒，对手的攻击 会大幅提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Provoca confusión en el objetivo, pero también sube mucho su Ataque.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "相手を　怒らせて　混乱させる。怒りで　相手の　攻撃はぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 상대의 공격은 크게 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "讓對手火大並陷入混亂。 但對手的攻擊會因憤怒 而大幅提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Fait enrager la cible et la plonge dans la confusion, mais augmente beaucoup son Attaque.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Verwirrt das Ziel und erhöht dessen Angriffs-Wert stark.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Hace enfurecer y confunde al objetivo, pero también aumenta mucho su Ataque.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon provoca il bersaglio e lo confonde, facendo aumentare di molto il suo Attacco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "The user enrages and confuses the target. However, this also sharply boosts the target’s Attack stat.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1108,6 +2028,160 @@
       "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "相手を　怒らせて　混乱させる。怒りで　相手の　攻撃はぐーんと　あがってしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "激怒对手，使其混乱。 因为愤怒，对手的攻击 会大幅提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Hace enfurecer y confunde al objetivo, pero también aumenta mucho su Ataque.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "相手を怒らせて混乱させる。怒りで相手の攻撃はしばらくのあいだ上がってしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "상대를 화내게 해서 혼란시킨다. 분노로 인해 상대의 공격이 한동안 올라가 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "讓對手火大並陷入混亂。 但對手的攻擊會因憤怒 而在一段時間內提高。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur fait enrager sa cible et la plonge dans la confusion, mais cela augmente l’Attaque de la cible pendant un certain temps.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender bringt das Ziel in Rage. Getroffene Gegner werden verwirrt und vor lauter Zorn wird ihr Angriff für einige Zeit erhöht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Hace enfurecer y confunde al objetivo, pero también aumenta su Ataque durante un tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon provoca il bersaglio e lo confonde, facendo aumentare il suo Attacco per un certo tempo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user enrages targets, leaving them confused but boosting their Attack stats for a while.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "相手を怒らせて混乱させる。怒りで相手の攻撃はしばらくのあいだ上がってしまう。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "激怒对手，使其混乱。 因为愤怒，对手的攻击 会在一段时间内提高。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Hace enfurecer y confunde al objetivo, pero también aumenta su Ataque durante un tiempo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -4297,6 +5371,10 @@
       "url": "/api/v2/pokemon/944/"
     },
     {
+      "name": "grafaiai",
+      "url": "/api/v2/pokemon/945/"
+    },
+    {
       "name": "scovillain",
       "url": "/api/v2/pokemon/952/"
     },
@@ -4307,6 +5385,10 @@
     {
       "name": "revavroom",
       "url": "/api/v2/pokemon/966/"
+    },
+    {
+      "name": "greavard",
+      "url": "/api/v2/pokemon/971/"
     },
     {
       "name": "houndstone",
@@ -4955,6 +6037,10 @@
     {
       "name": "meowth-galar",
       "url": "/api/v2/pokemon/10161/"
+    },
+    {
+      "name": "mr-mime-galar",
+      "url": "/api/v2/pokemon/10168/"
     },
     {
       "name": "slowking-galar",

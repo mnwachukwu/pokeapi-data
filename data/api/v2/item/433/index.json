@@ -28,6 +28,61 @@
   ],
   "flavor_text_entries": [
     {
+      "text": "れんらくせんにのるとき　ひつよう",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Un ticket requis pour embarquer à bord d'un ferry.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket zur Fahrt auf einer Fähre.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per salire su un traghetto.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The ticket required\nfor sailing on a\nferry.",
       "version_group": {
         "name": "ruby-sapphire",
@@ -36,6 +91,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "れんらくせんにのるとき　ひつよう",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Un ticket requis pour embarquer à bord d'un ferry.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket zur Fahrt auf einer Fähre.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per salire su un traghetto.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -50,6 +160,61 @@
       }
     },
     {
+      "text": "サント・アンヌごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Un ticket requis pour embarquer à bord d'un ferry.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der M.S. ANNE zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el S.S. ANNE. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per salire sulla M/N ANNA.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The ticket required for sailing on\nthe ferry S.S. ANNE.\nIt has a drawing of a ship on it.",
       "version_group": {
         "name": "firered-leafgreen",
@@ -58,6 +223,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "サント・アンヌごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "상트앙느호에 탈 때 필요한 승선티켓. 배의 그림이 그려져 있다.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le ticket requis pour embarquer à bord du ferry L'Océane. Il y a un bateau dessiné dessus.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der M.S. Anne zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el S.S. ANNE. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto necessario per salire sulla M/N Anna. C'è disegnata una nave.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -72,6 +303,72 @@
       }
     },
     {
+      "text": "サント・アンヌごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "상트앙느호에 탈 때 필요한 승선티켓. 배의 그림이 그려져 있다.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le ticket requis pour embarquer à bord du ferry L'Océane. Il y a un bateau dessiné dessus.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der M.S. Anne zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el S.S. Anne. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto necessario per salire sulla M/N Anna. C'è disegnata una nave.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The ticket required for sailing on the\nferry S.S. Anne. It has a drawing of a\nship on it.",
       "version_group": {
         "name": "platinum",
@@ -80,6 +377,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "こうそくせん　アクアごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le Bateau Express Aquaria. Il y a un bateau dessiné dessus.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der M.S. Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S.S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto necessario per salire sulla M/N ACQUA. C'è disegnata una nave.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -94,6 +457,28 @@
       }
     },
     {
+      "text": "こうそくせん　アクアごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
       "text": "Un ticket nécessaire pour embarquer\nsur le Bateau Express Aquaria.\nIl y a un bateau dessiné dessus.",
       "version_group": {
         "name": "black-white",
@@ -105,6 +490,39 @@
       }
     },
     {
+      "text": "Ein Ticket, um auf der M.S. Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S.S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto necessario per salire sulla M/N Acqua. C'è disegnata una nave.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The ticket required for sailing on the\nferry S.S. Aqua. It has a drawing of a\nship on it.",
       "version_group": {
         "name": "black-white",
@@ -113,6 +531,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "こうそくせん　アクアごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der M.S. Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S.S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto necessario per salire sulla M/N Acqua. C'è disegnata una nave.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -226,6 +699,105 @@
       }
     },
     {
+      "text": "こうそくせん　アクアごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le ferry L’Aquaria. Un bateau est dessiné dessus.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der MS Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Llave con forma de tarjeta que abre las puertas de la Torre Radio.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per imbarcarsi sulla Motonave Acqua. C’è disegnata una nave.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "A ticket required for sailing on the ferry S.S. Aqua. It has a drawing of a ship on its front.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "Llave con forma de tarjeta que abre las puertas de la Torre Radio.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
       "text": "こうそくせん　アクアごうに　のるとき\nひつような　ふねの　チケット。\nふねの　えが　かかれている。",
       "version_group": {
         "name": "sun-moon",
@@ -703,6 +1275,490 @@
       "version_group": {
         "name": "sword-shield",
         "url": "/api/v2/version-group/20/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "こうそくせん　アクアごうに　のるとき ひつような　ふねの　チケット。 ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流號時 所需的船票。 上面繪有船的圖案。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le ferry L’Aquaria. Un bateau est dessiné dessus.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der MS Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per imbarcarsi sulla Motonave Acqua. C’è disegnata una nave.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "A ticket required for sailing on the ferry S.S. Aqua. It has a drawing of a ship on its front.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき 必要な　船の　チケット。 船の　絵が　描かれている。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流号时所需的船票。 上面绘有船的图案。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "こうそくせん　アクアごうに　のるときひつような　ふねの　チケット。ふねの　えが　かかれている。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流號時所需的船票。上面繪有船的圖案。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le ferry L’Aquaria. Un bateau est dessiné dessus.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der MS Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per imbarcarsi sulla Motonave Acqua. C’è disegnata una nave.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "A ticket required for sailing on the ferry S.S. Aqua. It has a drawing of a ship on its front.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流号时所需的船票。上面绘有船的图案。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Es el billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流號時所需的船票。上面繪有船的圖案。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le ferry L’Aquaria. Un bateau est dessiné dessus.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der MS Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per imbarcarsi sulla Motonave Acqua. C’è disegnata una nave.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "A ticket required for sailing on the high-speed ferry S.S. Aqua. It has a drawing of a ship on it.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流号时所需的船票。上面绘有船的图案。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "쾌속선 아쿠아호에 탈 때 필요한 승선티켓. 배 그림이 그려져 있다.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流號時所需的船票。上面繪有船的圖案。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Un ticket nécessaire pour embarquer sur le ferry L’Aquaria. Un bateau est dessiné dessus.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein Ticket, um auf der MS Aqua zu fahren. Eine Zeichnung der Fähre ist auf dem Ticket zu sehen.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Billete válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Biglietto per imbarcarsi sulla Motonave Acqua. C’è disegnata una nave.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "A ticket required for sailing on the high-speed ferry S.S. Aqua. It has a drawing of a ship on it.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "高速船アクア号に　乗るとき必要な　船の　チケット。船の　絵が　描かれている。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "乘坐高速船水流号时所需的船票。上面绘有船的图案。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Boleto válido para embarcar en el Ferry S. S. Aqua. Tiene dibujado un barco.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       },
       "language": {
         "name": "es-419",

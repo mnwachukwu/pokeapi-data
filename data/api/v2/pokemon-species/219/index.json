@@ -194,6 +194,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "せなかのカラはひふがひえてかたまっただけ。なにかがふれただけで　かんたんにくずれる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "등껍질은 피부가 식어서 딱딱해진 것으로 뭔가가 부딪히기만 하면 간단히 부서진다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "La coquille sur son dos est une partie de sa peauqui s'est refroi- die et solidifiée. Elle est fragile.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Das Haus auf sei- nem Rücken ist ausgehärtete Haut.Es zerbricht schon bei der geringsten Berührung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "La concha de su lomo son restos de piel enfriada yendurecida. Se rompe fácilmente con sólo tocarla.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il guscio sul dorso è pelle raffreddata esecca. Si rompe facilmente al minimo tocco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "The shell on its\nback is just skin\nthat has cooled\fand hardened. It\nbreaks easily with\na slight touch.",
       "language": {
         "name": "en",
@@ -202,6 +268,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "せなかのカラはくずれやすいがときどき　たいないをめぐっているこうねつのほのおがふきだす",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "등껍질은 깨어지기 쉽지만 가끔 체내를 순환하고 있는 고열의 화염을 뿜어낸다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Sa coquille, très fragile, projette régulièrement desflammes qui cir- culent dans son corps.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Aus seinem porösen Schneckengehäuse sprudeln Feuer-fontänen, die seinen Körper durchfluten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "En ocasiones, su resbaladiza concha lanza intensasllamaradas que recorren todo su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "A volte, intense fiamme partono dal fragile guscio,circolando lungo tutto il suo corpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -216,6 +348,61 @@
       }
     },
     {
+      "flavor_text": "からだはいつも　なみうっていてようがんのようにあつい。ときどき　カラから　ひのこがもれる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Son corps en ébul- lition est aussi chaud que de lalave. Des flammes sortent de sa coquille.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sein Körper ist heißer als Lava und wogt stets.Manchmal schießen Flammen aus seinem Haus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Tiene un cuerpo que no deja de hincharse y tancaliente como la lava. La concha suelta llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo caldo come lava è sempre in ebollizione.A volte si vedono fiammate uscire dal guscio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "Its body is as hot\nas lava and is\nalways billowing.\fFlames will\noccasionally burst\nfrom its shell.",
       "language": {
         "name": "en",
@@ -224,6 +411,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "カラは　ひふが　ひえて　かたまった　もの。さわった　だけで　ボロボロと　くずれて　しまう。マグマに　はいると　もとの　おおきさに　もどる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "La carapace de VOLCAROPOD est en fait constituée de sa peau, qui s'est durcie après un refroidissement. Elle est très cassante et fragile. Il suffit de la toucher pour qu'elle casse. Il reprend sa forme en plongeant dans le magma.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "MAGCARGOs Schale ist eigentlich seine Haut, die erhärtet ist, als es auskühlte. Seine Schale ist sehr spröde und zerbrechlich. Schon bei einer leichten Berührung bricht sie auseinander. Dann muss es ein Bad in Magma nehmen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "La coraza de MAGCARGO es en realidad su propia piel que quedó endurecida al enfriarse. Está muy resquebrajada y es muy frágil; se desharía solo con tocarla. Este POKéMON debe sumergirse en magma para recuperar su forma.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "La corazza di MAGCARGO è formata dalla sua pelle induritasi per effetto del raffreddamento. La corazza è fragile e friabile: cade a pezzi al minimo contatto. Riacquista le sue dimensioni normali immergendosi nel magma.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -238,6 +480,61 @@
       }
     },
     {
+      "flavor_text": "たいおんが　やく１まんども　あるので　あまつぶにうたれると　じょうきが　もうもうと　たちこめてあたりは　ふかい　きりに　おおわれると　いう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "La température de VOLCAROPOD est d'environ 10 000 degrés. L'eau s'évapore à son contact. Si ce POKéMON se retrouve sous la pluie, les gouttes d'eau forment de la vapeur et couvrent la zone de brouillard.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "MAGCARGOs Körpertemperatur liegt bei etwa 10.000 Grad. Dieses POKéMON bringt Wasser sofort zum Verdampfen. Wenn dieses POKéMON im Regen steht, werden die Tropfen augenblicklich zu Dampf und es entsteht dichter Nebel.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "MAGCARGO tiene una temperatura corporal de 1.000 grados centígrados aproximadamente. El agua se evapora al contacto con él. Si llueve, las gotas que le rozan se transforman en vapor al instante y crean una densa niebla.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "La temperatura corporea di MAGCARGO si aggira attorno ai 10.000 gradi centigradi. A contatto col suo corpo l'acqua diventa vapore all'istante. In caso di pioggia la zona circostante è invasa da una fitta nebbia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "MAGCARGO’s body temperature is\napproximately 18,000 degrees F.\nWater is vaporized on contact.\fIf this POKéMON is caught in the rain,\nthe raindrops instantly turn into\nsteam, cloaking the area in a thick fog.",
       "language": {
         "name": "en",
@@ -246,6 +543,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "せなかの　カラは　マグマが　かたまって　できた。なんまんねんもの　あいだ　かざんの　かこうでくらす　うちに　からだが　マグマに　なった。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "La carapace sur son dos est faite de magma durci. Des dizaines de milliers d'années passées dans les cratères volcaniques ont transformé son corps en magma.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Das Haus auf seinem Rücken ist erhärtetes Magma. Zehntausende von Jahren in Vulkankratern ließen den Körper von MAGCARGO zu Magma werden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "El caparazón que lleva es magma solidificado. Los miles de años que lleva viviendo en cráteres volcánicos han hecho del cuerpo de MAGCARGO puro magma.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il guscio che hanno sul dorso non è altro che magma indurito. Nel corso dei secoli, i corpi dei MAGCARGO, che vivono nei crateri, si sono trasformati in magma.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -260,6 +612,61 @@
       }
     },
     {
+      "flavor_text": "せなかの　カラは　くずれやすいがときどき　たいないを　めぐっているこうねつの　ほのおが　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Sa coquille, très fragile, projette régulièrement des flammes qui circulent dans tout son corps.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Aus seinem porösen Schneckengehäuse sprudeln Feuerfontänen, die seinen Körper durchfluten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "En ocasiones, lanza por la resbaladiza coraza que tiene intensas llamaradas que recorren todo su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "A volte, intense fiamme scaturiscono dal fragile guscio, circolando lungo tutto il suo corpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "Its brittle shell occasionally spouts\nintense flames that circulate throughout\nits body.",
       "language": {
         "name": "en",
@@ -268,6 +675,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "せなかのカラは　ひふが　ひえてかたまっただけ。なにかがふれただけで　かんたんに　くずれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "La coquille sur son dos est une partie de sa peau qui s'est refroidie et solidifiée. Elle est très fragile.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Das Haus auf seinem Rücken ist ausgehärtete Haut. Es zerbricht schon bei der geringsten Berührung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "La concha que tiene en el lomo son restos de piel enfriada y endurecida, que se rompe con sólo tocarla.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il guscio sul dorso è pelle raffreddata e secca. Si rompe facilmente al minimo tocco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -282,6 +744,72 @@
       }
     },
     {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Sa température corporelle avoisine les 10 000 °C. Des flammes fusent des fissures de sa coquille.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10000 grados. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "Its body temperature is roughly\n18,000 degrees F. Flames spout\nfrom gaps in its hardened shell.",
       "language": {
         "name": "en",
@@ -290,6 +818,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Sa température corporelle avoisine les 10 000 °C. Des flammes fusent des fissures de sa coquille.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10000 grados. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -304,6 +898,72 @@
       }
     },
     {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Sa température corporelle avoisine les 10 000 °C. Des flammes fusent des fissures de sa coquille.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10000 grados. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "Its body temperature is roughly\n18,000 degrees F. Flames spout\nfrom gaps in its hardened shell.",
       "language": {
         "name": "en",
@@ -312,6 +972,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "せなかのカラは　ひふが　ひえてかたまっただけ。なにかがふれただけで　かんたんに　くずれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "등껍질은 피부가 식어서 딱딱해졌을 뿐이다. 뭔가가 부딪히기만 해도 간단히 부서진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "La coquille sur son dos est une partie de sa peau qui s'est refroidie et solidifiée. Elle est fragile.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Das Haus auf seinem Rücken ist aus- gehärtete Haut. Es zerbricht schon bei der geringsten Berührung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "La concha de su lomo son restos de piel enfriada y endurecida. Se rompe fácilmente con solo tocarla.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il guscio sul dorso è pelle raffreddata e secca. Si rompe facilmente al minimo tocco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -326,6 +1052,72 @@
       }
     },
     {
+      "flavor_text": "せなかの　カラは　くずれやすいがときどき　たいないを　めぐっているこうねつの　ほのおが　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "등껍질은 깨어지기 쉽지만 가끔 체내를 순환하고 있는 고열의 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Sa coquille, très fragile, projette régulièrement des flammes qui circulent dans son corps.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Aus seinem porösen Schneckengehäuse sprudeln Feuerfontänen, die seinen Körper durchfluten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "En ocasiones, su resbaladiza concha lanza intensas llamaradas que recorren todo su cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "A volte intense fiamme partono dal fragile guscio e avvolgono tutto il suo corpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "Its brittle shell occasionally\nspouts intense flames that\ncirculate throughout its body.",
       "language": {
         "name": "en",
@@ -337,10 +1129,65 @@
       }
     },
     {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Sa température corporelle avoisine\nles 10 000 °C. Des flammes fusent\ndes fissures de sa coquille.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10 000°. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -359,10 +1206,65 @@
       }
     },
     {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Sa température corporelle avoisine\nles 10 000 °C. Des flammes fusent\ndes fissures de sa coquille.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10 000°. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -378,6 +1280,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10 000°. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -389,6 +1346,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Seine Körpertemperatur beträgt etwa 10 000 Grad. Aus seiner Schale treten immer wieder Flammen aus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerpo está a una temperatura de 10 000°. De las fisuras de su cuerpo escapan llamas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000°C. Dai fori del guscio fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -796,6 +1808,490 @@
       "version": {
         "name": "alpha-sapphire",
         "url": "/api/v2/version/26/"
+      }
+    },
+    {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sa température corporelle avoisine les 10 000 ºC. Des flammes jaillissent des fissures de sa coquille composée de magma durci.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon hat eine Körpertemperatur von rund 10 000 ºC. Den Spalten seiner Schale aus erhärtetem Magma entweichen Flammen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Su temperatura corporal es de unos 10 000 ºC. Escupe llamas por las fisuras de la concha, formada a partir de magma solidificado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000 ºC. Dalle fessure nel guscio di lava indurita fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Its body temperature is roughly 18,000 degrees Fahrenheit. Flames burst from gaps in its shell made of hardened magma.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "体温は　約１万度。マグマが　固まって　できた　殻のすきまから　炎を　吹き出す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Su temperatura corporal es de unos 10 000 ºC. Escupe llamas por las fisuras de la concha, formada a partir de magma solidificado.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "たいおんは　やく１まんど。マグマが　かたまって　できた　カラのすきまから　ほのおを　ふきだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "체온은 약 10000도다. 마그마가 굳어 생긴 껍질의 틈새로부터 불꽃을 뿜어낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sa température corporelle avoisine les 10 000 ºC. Des flammes jaillissent des fissures de sa coquille composée de magma durci.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon hat eine Körpertemperatur von rund 10 000 ºC. Den Spalten seiner Schale aus erhärtetem Magma entweichen Flammen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Su temperatura corporal es de unos 10 000 ºC. Escupe llamas por las fisuras de la concha, formada a partir de magma solidificado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ha una temperatura corporea di circa 10.000 ºC. Dalle fessure nel guscio di lava indurita fuoriescono intense fiammate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Its body temperature is roughly 18,000 degrees Fahrenheit. Flames burst from gaps in its shell made of hardened magma.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体温は　約１万度。マグマが　固まって　できた　殻のすきまから　炎を　吹き出す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Su temperatura corporal es de unos 10 000 ºC. Escupe llamas por las fisuras de la concha, formada a partir de magma solidificado.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "かざんの　！\u0004\u0006火口付近かこうふきん火口付近で　くらす。マグマが　ひえて　かたまった　からにほのおエネルギーを　たくわえている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "화산 분화구 근처에 산다. 마그마가 식어서 딱딱해진 껍데기에 불꽃 에너지를 비축하고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "生活在火山口附近。在熔岩冷卻後凝固而成的殼裡面儲存火之能量。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il vit à proximité des cratères volcaniques. Il emmagasine de l’énergie thermique dans sa coquille faite de magma refroidi puis durci.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es lebt in der Nähe von Vulkankratern. In seiner Schale aus ausgekühltem und erhärtetem Magma speichert es Feuer-Energie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Habita cerca de cráteres volcánicos. Almacena energía ígnea en el interior de la coraza, la cual está formada por magma enfriado y solidificado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Vive nei pressi dei crateri vulcanici. Accumula energia Fuoco nel guscio fatto di magma raffreddato e indurito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "This Pokémon lives near the craters of volcanoes. It stores fire energy in its shell of cooled and hardened magma.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "火山の　！\u0004\u0006火口付近かこうふきん火口付近で　暮らす。マグマが　冷えて　固まった　殻に炎エネルギーを　蓄えている。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "生活在火山口附近。由熔岩冷却凝固而成的壳里积蓄着火之能量。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Habita cerca de cráteres volcánicos. Almacena energía ígnea en el interior de la coraza, la cual está formada por magma enfriado y solidificado.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "やせいの　マグカルゴが　とつぜんふえたときは　かざんが　ふんかするまえぶれという　でんしょうがある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "야생 마그카르고가 갑자기 늘어나는 것은 화산이 분화할 징조라는 전승이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "自古相傳如果野生的熔岩蝸牛突然變多了，那就是火山爆發的前兆。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Selon une légende, une prolifération soudaine de Volcaropod sauvages serait le signe annonciateur d’une éruption volcanique.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Überlieferungen zufolge steht ein Vulkanausbruch kurz bevor, wenn plötzlich vermehrt wilde Magcargo auftauchen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que, si de repente aparecen más Magcargo salvajes de lo habitual, es una señal de que un volcán entrará en erupción pronto.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Secondo alcune leggende, un aumento improvviso di Magcargo selvatici indica un’eruzione vulcanica imminente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "According to folklore, a sudden increase in the wild Magcargo population heralds a volcanic eruption.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "野生の　マグカルゴが　突然増えたときは　火山が　噴火する前触れという　伝承がある。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "传说野生的熔岩蜗牛数量突然增加是火山爆发的前兆。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Se dice que, si de repente aparecen más Magcargo salvajes de lo habitual, es una señal de que un volcán entrará en erupción pronto.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

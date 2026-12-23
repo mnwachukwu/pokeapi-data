@@ -209,6 +209,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "こわい　かおつきだがこころねはとても　やさしく　じょせいにもだいにんきの#",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "무서운 얼굴 표정이지만 마음은 매우 상냥해서 여성들에게도 매우 인기있는 포켓몬",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Bien qu'il ait l'air menaçant, il est gentil et trèsaffectueux. Il est très populaire chez les femmes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es angst- einflößend aus- sieht, ist es sehrliebevoll und bei Frauen sehr beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca aterrador, en realidad es amabley afectuoso. Es muy popular entre las mujeres.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Nonostante l' aspetto spaventoso è in realtà caroe affettuoso. È molto popolare tra le donne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "Although it looks\nfrightening, it is\nactually kind and\faffectionate. It\nis very popular\namong women.",
       "language": {
         "name": "en",
@@ -217,6 +283,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "かっぱつで　あそびずきな　せいかく。なついてくれるので　いっしょにあそびたがる　じょせいも　おおい",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "활발하고 노는 것을 좋아하는 성격 잘 따르기 때문에 함께 놀고싶어하는 여성들이 많다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il est d'une nature joviale. De nombreusesfemmes l'ap- précient pour sa gentillesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es ist von Natur aus verspielt. Es tollt mit vie-len Frauen herum, da es ihnen zuge- neigt ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Muy travieso por naturaleza, a muchas mujeresles gusta jugar con él porque es muy cariñoso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Ha uno spirito at- tivo e giocoso. A molti piace gio-cherellare con lui per i suoi modi affettuosi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -231,6 +363,61 @@
       }
     },
     {
+      "flavor_text": "じつはおくびょうな　せいかく。おびえているのがばれないようにひっしにうなりごえをあげる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "C'est en fait un POKéMON peureux. Il aboie fort pourcacher sa peur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Eigentlich ist es ein feiges POKé- MON. Es brülltseine Feinde an, um so seine Angst zu verbergen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "En realidad es muy cobarde. Cuando se enfrenta a unoponente, se enva- lentona para disi- mular el miedo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Ringhia spavaldo per nascondere la paura verso ilnemico, ma in realtà è piuttosto codardo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "In truth, it is a\ncowardly POKéMON.\nIt growls eagerly\fin order to hide\nits fear from its\nopponent.",
       "language": {
         "name": "en",
@@ -239,6 +426,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "キバを　むきだして　こわい　かおを　すればちいさな　ポケモンなら　おびえて　にげだす。にげられた　ブルーは　ちょっと　さみしそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SNUBBULL terrorise les POKéMON plus petits que lui en montrant les dents et en faisant une grimace. Cependant, ce POKéMON est toujours un peu triste de voir ses ennemis prendre la fuite.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Indem es seine Zähne fletscht und ein Furcht erregendes Gesicht macht, schlägt SNUBBULL kleinere POKéMON in die Flucht. Es scheint darüber jedoch etwas traurig zu sein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Al tener los colmillos por fuera, SNUBBULL da miedo y espanta, aterrados, a los POKéMON pequeños. Aunque a él parece que le da un poco de pena que salgan huyendo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Mostrando le zanne e ringhiando furiosamente, SNUBBULL terrorizza i POKéMON più piccoli mettendoli in fuga. Tuttavia, pare intristirsi ogni volta che il nemico scappa atterrito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -253,6 +495,61 @@
       }
     },
     {
+      "flavor_text": "キバを　むきだして　こわい　かおを　すればちいさな　ポケモンなら　おびえて　にげだす。にげられた　ブルーは　ちょっと　さみしそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SNUBBULL terrorise les POKéMON plus petits que lui en montrant les dents et en faisant une grimace. Cependant, ce POKéMON est toujours un peu triste de voir ses ennemis prendre la fuite.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Indem es seine Zähne fletscht und ein Furcht erregendes Gesicht macht, schlägt SNUBBULL kleinere POKéMON in die Flucht. Es scheint darüber jedoch etwas traurig zu sein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Al tener los colmillos por fuera, SNUBBULL da miedo y espanta, aterrados, a los POKéMON pequeños. Aunque a él parece que le da un poco de pena que salgan huyendo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Mostrando le zanne e ringhiando furiosamente, SNUBBULL terrorizza i POKéMON più piccoli mettendoli in fuga. Tuttavia, pare intristirsi ogni volta che il nemico scappa atterrito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "By baring its fangs and making a scary\nface, SNUBBULL sends smaller POKéMON\nscurrying away in terror.\fHowever, this POKéMON seems a little\nsad at making its foes flee.",
       "language": {
         "name": "en",
@@ -261,6 +558,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "キバを　むきだして　こわい　かおを　すればちいさな　ポケモンなら　おびえて　にげだす。にげられた　ブルーは　ちょっと　さみしそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il terrorise les POKéMON plus petits que lui en montrant les dents et en faisant une grimace. Cependant, il est toujours un peu triste de voir ses ennemis s'enfuir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Indem es seine Zähne fletscht und ein Furcht erregendes Gesicht macht, schlägt SNUBBULL kleinere PKMN in die Flucht. Darüber ist es jedoch etwas traurig.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Al tener los colmillos por fuera, SNUBBULL da miedo y espanta, aterrados, a los POKéMON pequeños. Aunque a él parece que le da un poco de pena que salgan huyendo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Mostrando le zanne e ringhiando, SNUBBULL terrorizza i POKéMON più piccoli mettendoli in fuga. Tuttavia, pare intristirsi ogni volta che il nemico scappa atterrito.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -275,6 +627,61 @@
       }
     },
     {
+      "flavor_text": "かっぱつで　あそびずきな　せいかく。なついてくれるので　いっしょにあそびたがる　じょせいも　おおい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il est d'une nature joviale. De nombreuses femmes l'apprécient pour sa gentillesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es ist von Natur aus verspielt. Es tollt mit vielen Frauen herum, da es ihnen zugeneigt ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Muy travieso por naturaleza, a muchas mujeres les gusta jugar con él porque es muy cariñoso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ha uno spirito attivo e giocoso. Per i suoi modi affettuosi, è apprezzato soprattutto dalle donne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "It has an active, playful nature. Many\nwomen like to frolic with it because of\nits affectionate ways.",
       "language": {
         "name": "en",
@@ -283,6 +690,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "こわい　かおつきだが　こころねはとても　やさしく　じょせいにもだいにんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Bien qu'il ait l'air menaçant, il est gentil et très affectueux. Il est très populaire chez les femmes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es Angst einflößend aussieht, ist es sehr liebevoll und bei Frauen sehr beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca aterrador, en realidad es amable y afectuoso. Es muy popular entre las mujeres.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Nonostante l'aspetto spaventoso è in realtà caro e affettuoso. È molto popolare tra le donne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -297,6 +759,72 @@
       }
     },
     {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Son visage horrible fait fuir les petits Pokémon. Par contre, les femmes le trouvent mignon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Kleine PKMN fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "Small Pokémon flee from its scary\nface. It is, however, considered\nby women to be cute.",
       "language": {
         "name": "en",
@@ -305,6 +833,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Son visage horrible fait fuir les petits Pokémon. Par contre, les femmes le trouvent mignon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Kleine PKMN fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -319,6 +913,72 @@
       }
     },
     {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Son visage horrible fait fuir les petits Pokémon. Par contre, les femmes le trouvent mignon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Kleine PKMN fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "Small Pokémon flee from its scary\nface. It is, however, considered\nby women to be cute.",
       "language": {
         "name": "en",
@@ -327,6 +987,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "こわい　かおつきだが　こころねはとても　やさしく　じょせいにもだいにんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "무서운 얼굴 생김새지만 마음은 매우 상냥해서 여성에게도 아주 인기있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Malgré son air menaçant, il est gentil et très affectueux. Il est très populaire chez les femmes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es angsteinflößend aussieht, ist es sehr liebevoll und bei Frauen sehr beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca aterrador, en realidad es amable y afectuoso. Es muy popular entre las mujeres.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Nonostante l'aspetto spaventoso è in realtà dolce e affettuoso. È molto popolare tra le donne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -341,6 +1067,72 @@
       }
     },
     {
+      "flavor_text": "かっぱつで　あそびずきな　せいかく。なついてくれるので　いっしょにあそびたがる　じょせいも　おおい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "활발하고 노는 것을 좋아하는 성격. 잘 따르기 때문에 함께 놀고 싶어하는 여성들이 많다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il est d'une nature joviale. De nombreuses femmes l'apprécient pour sa gentillesse.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es ist von Natur aus verspielt. Es tollt mit vielen Frauen herum, da es ihnen zugeneigt ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Muy travieso por naturaleza, a muchas mujeres les gusta jugar con él porque es muy cariñoso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Ha uno spirito attivo e giocoso. A molti piace giocherellare con lui per i suoi modi affettuosi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It has an active, playful nature.\nMany women like to frolic with it\nbecause of its affectionate ways.",
       "language": {
         "name": "en",
@@ -352,10 +1144,65 @@
       }
     },
     {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Son visage horrible fait fuir les\npetits Pokémon. Par contre, les\nfemmes le trouvent mignon.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Kleine Pokémon fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -374,10 +1221,65 @@
       }
     },
     {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Son visage horrible fait fuir les\npetits Pokémon. Par contre, les\nfemmes le trouvent mignon.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Kleine Pokémon fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -393,6 +1295,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Kleine Pokémon fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -404,6 +1361,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Kleine Pokémon fliehen beim Anblick seines Gesichts. Frauen aber finden es niedlich.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara agresiva. No obstante, para muchas féminas es mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Ma le donne lo trovano carino.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1295,6 +2307,490 @@
       "version": {
         "name": "ultra-moon",
         "url": "/api/v2/version/30/"
+      }
+    },
+    {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Son visage effrayant fait fuir les petits Pokémon. Certaines personnes le trouvent toutefois mignon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sein furchterregendes Gesicht schlägt viele kleine Pokémon in die Flucht. Bei einigen Trainern ist es jedoch gerade wegen seines Aussehens beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara de aspecto agresivo, pero es popular entre ciertas personas que lo consideran mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Tuttavia, molte persone la trovano adorabile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Small Pokémon flee from its scary face. It is, however, considered by many people to be cute.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "小さな　ポケモンが　逃げ出すほどの怖い顔が　逆に　かわいいと女性に　人気の　ポケモン。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara de aspecto agresivo, pero es popular entre ciertas personas que lo consideran mono.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "ちいさな　ポケモンが　にげだすほどのこわいかおが　ぎゃくに　かわいいとじょせいに　にんきの　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "작은 포켓몬이 도망칠 정도의 무서운 얼굴이 반대로 귀엽다며 여성에게 인기가 있는 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Son visage effrayant fait fuir les petits Pokémon. Certaines personnes le trouvent toutefois mignon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sein furchterregendes Gesicht schlägt viele kleine Pokémon in die Flucht. Bei einigen Trainern ist es jedoch gerade wegen seines Aussehens beliebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara de aspecto agresivo, pero es popular entre ciertas personas que lo consideran mono.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "I Pokémon più piccoli fuggono alla vista della sua faccia terrificante. Tuttavia, molte persone la trovano adorabile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Small Pokémon flee from its scary face. It is, however, considered by many people to be cute.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "小さな　ポケモンが　逃げ出すほどの怖い顔が　逆に　かわいいと女性に　人気の　ポケモン。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Los Pokémon pequeños huyen al ver su cara de aspecto agresivo, pero es popular entre ciertas personas que lo consideran mono.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "じつは　おくびょうな　せいかく。おびえているのが　ばれないようにひっしに　うなりごえを　あげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "실은 겁이 많은 성격이다. 겁먹은 것을 들키지 않기 위해 필사적으로 으르렁거린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "其實個性相當膽小。會拼命地發出低吼聲，以防被察覺自己很害怕。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "En dépit des apparences, c’est un Pokémon craintif. Il grogne de toutes ses forces pour dissimuler sa peur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Snubbull ist eigentlich ein feiges Pokémon. Es knurrt lautstark, um so seine Angst zu verbergen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "En realidad es muy cobarde. Gruñe con desaforo en un intento por disimular su miedo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "È piuttosto codardo, ma ringhia a più non posso per nascondere la paura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "In truth, it is a cowardly Pokémon. It growls eagerly in order to hide its fear from its opponent.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "じつは　臆病な　性格。怯えているのが　ばれないように必死に　唸り声を　あげる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "其实性格很胆小。为了掩饰害怕的样子，会拼命发出呜呜声。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "En realidad es muy cobarde. Gruñe con desaforo en un intento por disimular su miedo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "うなりごえは　あいてを　ふあんにさせる。　ふだんは　のんびりやで１にちの　はんぶんは　ねているよ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "으르렁거리는 소리는 상대를 불안하게 만든다. 평소에는 느긋한 성격으로 하루의 절반은 자고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "發出的低吼聲讓對手不安。平時是很悠閒的傢伙，１天中有一半時間都在睡覺。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Ses grognements inspirent la peur chez ses adversaires. D’ordinaire, il aime la tranquillité et passe la moitié de ses journées à dormir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Snubbulls Knurren jagt Gegnern Angst ein. Normalerweise geht es die Dinge gemütlich an und schläft den halben Tag.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Sus gruñidos inquietan a sus adversarios. Normalmente tiene una personalidad afable y se pasa la mitad del día durmiendo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Emette versi inquietanti, ma di solito è tranquillo e passa metà della giornata a dormire.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Its growls make its opponents uneasy. This laid-back Pokémon tends to sleep half the day.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "唸り声は　相手を　不安にさせる。　普段は　のんびり屋で１日の　半分は　寝ているよ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "呜呜声让对手不安。平时是很悠闲的家伙，１天中有一半时间都在睡觉哦。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Sus gruñidos inquietan a sus adversarios. Normalmente tiene una personalidad afable y se pasa la mitad del día durmiendo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

@@ -212,6 +212,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "ぜんしんのどくばりをとばすため１０リットルのみずをいっきにのみこみ　からだをふくらませる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 날리기 위해 10리터의 물을 한번에 마시고 몸을 부풀려놓는다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Pour tirer ses dards empoisonnés, il gonfle soncorps en buvant 10 litres d'eau subitement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Um seine Gift- stacheln abzufeu- ern, muss es sei-nen Körper auf- pumpen, indem es 10 Liter trinkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Para arrojar sus venenosas púas, infla su cuerpobebiendo hasta 10 litros de agua de una sola vez.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Per sparare le punte velenose, gonfia il corpobevendo più di 10 litri d'acqua in una volta.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "To fire its poison\nspikes, it must\ninflate its body\fby drinking over\n2.6 gallons of\nwater all at once.",
       "language": {
         "name": "en",
@@ -220,6 +286,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんのちいさな　ハリはうろこがへんかしたもの。ささると　どくで　きをうしなう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "전신의 작은 바늘은 비늘이 변화한 것 찔리면 독 때문에 정신을 잃게된다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Son corps est recouvert de pics provenant de sesécailles. Ils sécrètent un poi- son étourdissant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Die kleinen Sta- cheln an seinem Körper sind ausSchuppen entstan- den. Damit inji- ziert es Gift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Las pequeñas púas que cubren su cuerpo eranescamas. Inyectan una toxina que debilita.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "I piccoli aculei che coprono il suo corpo sono natidalle squame. Con- tengono una tossi- na che fa svenire.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -234,6 +366,61 @@
       }
     },
     {
+      "flavor_text": "あいてがおおきいほど　からだがはれつする　げんかいまで　みずをのみこみ　からだをふくらませる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Face à un adver- saire plus volumi- neux, il avale unegrande quantité d'eau pour avoir la même taille.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sieht es sich ei- nem größerem Feind gegenüber, trinktes möglichst viel Wasser, um größer zu wirken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Cuando su rival es mayor que él, bebe unos buenos tragosde agua hasta con- seguir igualarle en tamaño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Se incontra un nemico più grande, ingoia molta acquaper raggiungere le dimensioni dell'avversario.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "When faced with a\nlarger opponent,\nit swallows as\fmuch water as it\ncan to match the\nopponent's size.",
       "language": {
         "name": "en",
@@ -242,6 +429,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "のみこんだ　みずの　ちからを　りようしてぜんしんの　どくばりを　いっせいに　うちだす。およぐのは　ちょっと　にがてな　ポケモンだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH se gonfle en aspirant de l'eau. Ce POKéMON utilise la pression de l'eau avalée pour envoyer d'un coup les pointes toxiques de son corps. Nager lui demande un gros effort.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "BALDORFISH saugt Wasser ein, um sich aufzublasen. Dieses POKéMON nutzt den Druck des Wassers dazu, giftige Stacheln aus seinem Körper zu verschießen. Es betrachtet Schwimmen als eine echte Herausforderung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH bebe agua y se hincha y, a continuación, usa la presión del agua que ha tragado para lanzar plumas tóxicas por todo el cuerpo. Para este POKéMON nadar es una especie de desafío.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH si gonfia assorbendo acqua. Poi usa la pressione dell'acqua ingerita per sparare i suoi aculei velenosi tutti insieme in un colpo solo. Non si può certo dire che sia un grande nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -256,6 +498,61 @@
       }
     },
     {
+      "flavor_text": "のみこんだ　みずの　ちからを　りようしてぜんしんの　どくばりを　いっせいに　うちだす。およぐのは　ちょっと　にがてな　ポケモンだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH se gonfle en aspirant de l'eau. Ce POKéMON utilise la pression de l'eau avalée pour envoyer d'un coup les pointes toxiques de son corps. Nager lui demande un gros effort.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "BALDORFISH saugt Wasser ein, um sich aufzublasen. Dieses POKéMON nutzt den Druck des Wassers dazu, giftige Stacheln zu verschießen. Es betrachtet Schwimmen als eine echte Heraus- forderung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH bebe agua y se hincha, y a continuación usa la presión del agua que ha tragado para lanzar plumas tóxicas por todo el cuerpo. Para este POKéMON nadar es una especie de desafío.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH si gonfia assorbendo acqua. Poi usa la pressione dell'acqua ingerita per sparare i suoi aculei velenosi tutti insieme in un colpo solo. Non si può certo dire che sia un grande nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "QWILFISH sucks in water, inflating\nitself. This POKéMON uses the pressure\nof the water it swallowed to shoot\ftoxic quills all at once from all over\nits body. It finds swimming somewhat\nchallenging.",
       "language": {
         "name": "en",
@@ -264,6 +561,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "のみこんだ　みずの　ちからを　りようしてぜんしんの　どくばりを　いっせいに　うちだす。およぐのは　ちょっと　にがてな　ポケモンだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il se gonfle en aspirant de l'eau. Il utilise la pression de l'eau avalée pour envoyer d'un coup les pointes toxiques de son corps. Nager lui demande un gros effort.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "BALDORFISH saugt Wasser ein, um sich auf- zublasen. Es nutzt den Druck des Wassers dazu, Giftstacheln aus seinem Körper zu verschießen. Schwimmen fällt ihm schwer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Bebe agua, se hincha y usa la presión del agua que ha tragado para lanzar plumas tóxicas a través de la piel. Para QWILFISH, nadar es todo un desafío.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "QWILFISH si gonfia assorbendo acqua e usa poi la pressione dell'acqua ingerita per sparare i suoi aculei velenosi. Non si può certo dire che sia un grande nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -278,6 +630,61 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　ちいさな　ハリはうろこが　へんかしたもの。ささると　どくで　きをうしなう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Son corps est recouvert de piques qui proviennent de ses écailles. Elles sécrètent un poison étourdissant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Die kleinen Stacheln an seinem Körper sind aus Schuppen entstanden. Damit injiziert es Gift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Las pequeñas púas que cubren su cuerpo eran escamas. Inyectan una toxina que debilita.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "I piccoli aculei che coprono il suo corpo sono nati dalle squame. Contengono una tossina che fa svenire.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "The small spikes covering its body\ndeveloped from scales. They inject a\ntoxin that causes fainting.",
       "language": {
         "name": "en",
@@ -286,6 +693,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくばりを　とばすため１０リットルの　みずを　いっきにのみこみ　からだを　ふくらませる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Pour tirer ses dards empoisonnés, il gonfle son corps en buvant 10 litres d'eau subitement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Um seine Giftstacheln abzufeuern, muss es seinen Körper aufpumpen, indem es 10 Liter Wasser trinkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Para arrojar sus venenosas púas, se infla bebiendo hasta 10 litros de agua de una sola vez.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Per sparare gli aculei velenosi, gonfia il corpo bevendo più di 10 litri d'acqua in una volta.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -300,6 +762,72 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie ses piquants empoisonnés à la ronde. Sa forme sphérique en fait un piètre nageur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It shoots the poison spines on its\nbody in all directions. Its round\nform makes it a poor swimmer.",
       "language": {
         "name": "en",
@@ -308,6 +836,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie ses piquants empoisonnés à la ronde. Sa forme sphérique en fait un piètre nageur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -322,6 +916,72 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie ses piquants empoisonnés à la ronde. Sa forme sphérique en fait un piètre nageur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It shoots the poison spines on its\nbody in all directions. Its round\nform makes it a poor swimmer.",
       "language": {
         "name": "en",
@@ -330,6 +990,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくばりを　とばすため１０リットルの　みずを　いっきにのみこみ　からだを　ふくらませる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 날리기 위해 10리터의 물을 단번에 마시고 몸을 부풀린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Pour tirer ses dards empoisonnés, il gonfle son corps en buvant 10 litres d'eau subitement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Um seine Giftstacheln abzufeuern, muss es seinen Körper aufpumpen, indem es 10 Liter trinkt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Para arrojar sus venenosas púas, infla su cuerpo bebiendo hasta diez litros de agua de una sola vez.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Per sparare le punte velenose, gonfia il corpo bevendo più di 10 litri d'acqua in una volta.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -344,6 +1070,72 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　ちいさな　ハリはうろこが　へんかしたもの。ささると　どくで　きをうしなう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "전신의 작은 바늘은 비늘이 변화한 것이다. 찔리면 독 때문에 정신을 잃게 된다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Son corps est recouvert de pics provenant de ses écailles. Ils sécrètent un poison étourdissant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Die kleinen Stacheln an seinem Körper sind aus Schuppen ent- standen. Damit injiziert es Gift.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Las pequeñas púas que cubren su cuerpo eran escamas. Inyectan una toxina que debilita.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "I piccoli aculei che coprono il suo corpo si sono formati dalle squame. Contengono una tossina che fa svenire.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "The small spikes covering its body\ndeveloped from scales. They inject\na toxin that causes fainting.",
       "language": {
         "name": "en",
@@ -355,10 +1147,65 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il envoie ses piquants empoisonnés\nà la ronde. Sa forme sphérique en\nfait un piètre nageur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -377,10 +1224,65 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il envoie ses piquants empoisonnés\nà la ronde. Sa forme sphérique en\nfait un piètre nageur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -396,6 +1298,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -407,6 +1364,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아댄다. 둥근 몸은 헤엄치는데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln seines Körpers in alle Richtungen. Es ist kein guter Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Essendo un po' tondetto, non è un gran nuotatore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1059,7 +2071,326 @@
       }
     },
     {
-      "flavor_text": "Fishers detest this troublesome Pokémon because it sprays\npoison from its spines, getting it everywhere. A different form\nof Qwilfish lives in other regions.",
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아 댄다. 둥근 몸은 헤엄치는 데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie ses piquants empoisonnés dans toutes les directions. Sa forme sphérique fait de lui un piètre nageur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln auf seinem Körper in alle Richtungen. Seine runde Form macht es zu einem schlechten Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Il suo corpo rotondo non lo rende adatto al nuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It shoots the poison spikes on its body in all directions. Its round form makes it a poor swimmer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "全身の　毒針を四方八方に　撃ち出す。丸い　体は　泳ぎが　苦手。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　どくバリをしほうはっぽうに　うちだす。まるい　からだは　およぎが　にがて。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "전신의 독침을 사방팔방으로 쏘아 댄다. 둥근 몸은 헤엄치는 데 서투르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il envoie ses piquants empoisonnés dans toutes les directions. Sa forme sphérique fait de lui un piètre nageur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es verschießt die giftigen Stacheln auf seinem Körper in alle Richtungen. Seine runde Form macht es zu einem schlechten Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Spara i suoi aculei velenosi in tutte le direzioni. Il suo corpo rotondo non lo rende adatto al nuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It shoots the poison spikes on its body in all directions. Its round form makes it a poor swimmer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "全身の　毒針を四方八方に　撃ち出す。丸い　体は　泳ぎが　苦手。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Lanza púas venenosas en todas direcciones. Debido a su forma redonda, es muy mal nadador.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "針より　毒　散らす　厄介者ゆえ漁師には　忌み嫌われし　存在。他の地方では　異なる姿で　生息す。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "침으로 독을 흩뿌리며 귀찮게 하기 때문에 어부들이 몹시 싫어하는 존재다. 다른 지방에서는 다른 모습으로 서식한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "會用針散布毒素的棘手傢伙，因而受到漁民們的厭惡。棲息在其他地區的千針魚則是呈現著不同的姿態。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Les pêcheurs exècrent les Qwilfish, car leurs épines expulsent des toxines. Les spécimens d’autres régions se présentent sous une forme dissemblable.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Fischer verabscheuen dieses Pokémon, da es über seine Stacheln Gift abgibt. In anderen Regionen ansässige Exemplare weisen eine unterschiedliche Form auf.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Segrega veneno a través de las agujas, razón por la que los pescadores lo odian. Los ejemplares de otras regiones presentan una forma diferente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "È il cruccio dei pescatori, che lo detestano per via delle spine velenifere. Gli esemplari stabilitisi in altre regioni hanno fattezze dissimili.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Fishers detest this troublesome Pokémon because it sprays poison from its spines, getting it everywhere. A different form of Qwilfish lives in other regions.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1067,6 +2398,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "針より　毒　散らす　厄介者ゆえ漁師には　忌み嫌われし　存在。他の地方では　異なる姿で　生息す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "会用针散布毒素的棘手家伙，因而受到渔民们的厌恶。栖息在其他地区的千针鱼则是呈现着不同的姿态。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Segrega veneno a través de las agujas, razón por la que los pescadores lo odian. Los ejemplares de otras regiones presentan una forma diferente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "みずを　のみこみはじめたら　きけん。ぜんしんに　はえている　どくばりをまきちらし　おそいかかってくる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "물을 들이마시기 시작하면 위험하다. 온몸에 난 독침을 흩뿌려서 공격해 오기 때문이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "如果牠開始喝水那就危險了。牠會灑出長滿全身的毒針，然後朝著你襲擊過來。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "S’il se met à avaler de l’eau, cela signifie qu’il s’apprête à attaquer en projetant les épines empoisonnées qui poussent sur son corps.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es sich mit Wasser vollsaugt, ist Vorsicht geboten. Dann verschießt es nämlich bald die giftigen Stacheln, die seinen Körper bedecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Si comienza a beber agua para hincharse, es señal de amenaza. Ataca al rival arrojando las púas tóxicas que le recubren el cuerpo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Se comincia a gonfiarsi d’acqua, bisogna fare attenzione: sta per attaccare lanciando gli aculei velenosi che gli crescono su tutto il corpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Be cautious if this Pokémon starts sucking in water—it will soon attack by scattering the toxic spikes that grow all over its body.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "水を　飲みこみはじめたら　危険。全身に　生えている　毒針をまき散らし　襲いかかってくる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "当它开始喝水就代表危险了。它会挥洒长满全身的毒针，然后朝对手发动袭击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Si comienza a beber agua para hincharse, es señal de amenaza. Ataca al rival arrojando las púas tóxicas que le recubren el cuerpo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "どくばりを　うちだした　ちょくごのむぼうびな　じょうたいを　ねらうとベテランの　りょうしは　かたる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "독침을 발사한 직후의 무방비 상태를 노려야 한다는 것이 베테랑 어부의 조언.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "資深的漁夫說道，在牠剛射出毒針而呈現毫無防備的狀態時，就是捕捉牠的大好機會。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Les spécialistes de la pêche conseillent d’attraper les Qwilfish lorsqu’ils sont sans défense, après qu’ils ont projeté leurs épines empoisonnées.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Angelveteranen zufolge sollte man Baldorfish unmittelbar nach Abschuss seiner Giftstacheln versuchen zu fangen, weil es dann wehrlos ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Los pescadores veteranos aconsejan pescarlo justo después de que arroje sus púas tóxicas, pues es cuando se encuentra indefenso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "I pescatori esperti consigliano di aspettare il momento in cui i Qwilfish sono indifesi, cioè subito dopo aver sparato i loro aculei velenosi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Experienced fishers say they try to catch Qwilfish in the brief moment that these Pokémon become defenseless just after launching poisonous spikes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "毒針を　撃ち出した　直後の無防備な　状態を　狙うとベテランの　漁師は　語る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "资深的渔夫说道，在它刚刚射出毒针后的毫无防备的状态时，就是捕捉它的大好机会。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Los pescadores veteranos aconsejan pescarlo justo después de que arroje sus púas tóxicas, pues es cuando se encuentra indefenso.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

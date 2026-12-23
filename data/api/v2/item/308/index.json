@@ -28,6 +28,61 @@
   ],
   "flavor_text_entries": [
     {
+      "text": "せいしんを　しゅうちゅうさせて　とくこうととくぼうを　あげる",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Concentration pour monter l'ATQ. SPE. et la DEF. SPE.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Verstärkt SP. ANGR. und SP. VERT. durch Konzentration.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Se concentra para subir el AT. ESP. y la DEF. ESP.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Concentrazione che aumenta l'ATT. SP. e la DIF. SP.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "Raises SP. ATK and\nSP. DEF by focusing\nthe mind.",
       "version_group": {
         "name": "ruby-sapphire",
@@ -36,6 +91,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "せいしんを　しゅうちゅうさせて　とくこうととくぼうを　あげる",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Concentration pour monter l'ATQ. SPE. et la DEF. SPE.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Verstärkt SP. ANGR. und SP. VERT. durch Konzentration.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Se concentra para subir el AT. ESP. y la DEF. ESP.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Concentrazione che aumenta l'ATT. SP. e la DIF. SP.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -50,6 +160,61 @@
       }
     },
     {
+      "text": "こころを　おちつかせてしゅうちゅうする　ことでじぶんの　とくこうととくぼうを　あげる。",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Concentration pour monter l'ATQ. SPE. et la DEF. SPE.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Verstärkt SP. ANG. und SP. VER. durch Konzentration.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Se concentra para subir el AT. ESP. y la DEF. ESP.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Concentrazione che aumenta l'ATTACCO SPECIALE e la DIFESA SPECIALE.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The user focuses\nits mind to raise\nthe SP. ATK and\nSP. DEF stats.",
       "version_group": {
         "name": "firered-leafgreen",
@@ -58,6 +223,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le lanceur se concentre et fait le vide dans son esprit pour monter son Atq. Spé. et sa Déf. Spé.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa si concentra mentalmente e calma il suo spirito per aumentare l'Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -72,6 +303,72 @@
       }
     },
     {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le lanceur se concentre et fait le vide dans son esprit pour monter son Atq. Spé. et sa Déf. Spé.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa si concentra mentalmente e calma il suo spirito per aumentare l'Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The user quietly focuses its mind and\ncalms its spirit to raise its Sp. Atk\nand Sp. Def stats.",
       "version_group": {
         "name": "platinum",
@@ -80,6 +377,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le lanceur se concentre et fait le vide dans son esprit pour monter son Atq. Spé. et sa Déf. Spé.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa si concentra mentalmente e calma il suo spirito per aumentare l'Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -94,6 +457,28 @@
       }
     },
     {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
       "text": "Le lanceur se concentre et fait le vide\ndans son esprit pour monter son\nAtq. Spé. et sa Déf. Spé.",
       "version_group": {
         "name": "black-white",
@@ -105,6 +490,39 @@
       }
     },
     {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa, meditando, placa il proprio spirito per aumentare l'Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "The user quietly focuses its mind and\ncalms its spirit to raise its Sp. Atk\nand Sp. Def stats.",
       "version_group": {
         "name": "black-white",
@@ -113,6 +531,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa, meditando, placa il proprio spirito per aumentare l'Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -219,6 +692,105 @@
       "version_group": {
         "name": "x-y",
         "url": "/api/v2/version-group/15/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "しずかに　せいしんを　とういつしてこころを　しずめることで　じぶんのとくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일해서 마음을 가라앉혀 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Le lanceur se concentre et fait le vide dans son esprit pour augmenter son Attaque Spéciale et sa Défense Spéciale.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Der Anwender konzentriert und beruhigt sich. So werden Spezial-Angriff und Spezial-Verteidigung verstärkt.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Un ataque de gran potencia que resulta más fuerte cuanto menos le guste el Entrenador al Pokémon que lo usa.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa, meditando, placa il proprio spirito per aumentare l’Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "静かに　精神を　統一し心を　鎮めることで　自分の特攻と　特防を　あげる。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "Un ataque de gran potencia que resulta más fuerte cuanto menos le guste el Entrenador al Pokémon que lo usa.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
       },
       "language": {
         "name": "es-419",
@@ -708,6 +1280,490 @@
         "name": "es-419",
         "url": "/api/v2/language/14/"
       }
+    },
+    {
+      "text": "しずかに　せいしんを　とういつし こころを　しずめる　ことで　じぶんの とくこうと　とくぼうを　あげる。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "조용히 정신을 통일하고 마음을 가라앉혀서 자신의 특수공격과 특수방어를 올린다.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "屏氣凝神， 提高自己的特攻和特防。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Le lanceur se concentre et fait le vide dans son esprit pour augmenter son Attaque Spéciale et sa Défense Spéciale.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Erhöht Spezial-Angriff und Spezial-Verteidigung durch Konzentration.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Aumenta la concentración y calma el espíritu para subir el Ataque Especial y la Defensa Especial.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Chi la usa placa il proprio spirito meditando per aumentare l’Attacco Speciale e la Difesa Speciale.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "静かに　精神を　統一し 心を　鎮めることで　自分の 特攻と　特防を　あげる。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "静心凝神， 从而提高自己的特攻和特防。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Aumenta la concentración y calma el espíritu para subir el Ataque Especial y la Defensa Especial.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "れいきを　こめた　パンチであいてを　こうげきする。こおり　じょうたいに　することが　ある。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "냉기를 담은 펀치로 상대를 공격한다. 얼음 상태로 만들 때가 있다.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "用帶有寒氣的拳頭攻擊對手。有時會讓對手陷入冰凍狀態。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Un coup de poing glacé vient frapper l’ennemi. Peut le geler.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Ein eisiger Schlag, der das Ziel eventuell einfriert.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Puñetazo helado que puede llegar a congelar.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Colpisce il bersaglio con un pugno di ghiaccio che può congelarlo.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "The target is punched with an icy fist. This may also leave the target frozen.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "冷気を　こめた　パンチで相手を　攻撃する。こおり状態に　することが　ある。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "用充满寒气的拳头攻击对手。有时会让对手陷入冰冻状态。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Puñetazo helado que puede llegar a congelar.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "N/A",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
     }
   ],
   "game_indices": [
@@ -1061,7 +2117,16 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/1819/"
+        "url": "/api/v2/machine/1802/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "machine": {
+        "url": "/api/v2/machine/1902/"
       },
       "version_group": {
         "name": "scarlet-violet",
@@ -1070,7 +2135,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2216/"
+        "url": "/api/v2/machine/2299/"
       },
       "version_group": {
         "name": "legends-za",

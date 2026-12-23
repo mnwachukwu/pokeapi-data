@@ -93,10 +93,10 @@
         },
         "black-white": {
           "animated": {
-            "back_shiny": null,
+            "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/shiny/669-yellow.gif",
             "back_female": null,
             "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/669-yellow.gif",
-            "back_default": null,
+            "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/669-yellow.gif",
             "front_female": null,
             "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/669-yellow.gif",
             "back_shiny_female": null,
@@ -406,6 +406,13 @@
       }
     },
     {
+      "name": "黃花",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
       "name": "Fleur Jaune",
       "language": {
         "name": "fr",
@@ -445,6 +452,13 @@
       "language": {
         "name": "ja",
         "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "name": "黄花",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
       }
     },
     {

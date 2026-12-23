@@ -215,6 +215,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "ながい　たいもうにおおわれてめのまえのようすがわからずひたすらにとっしんをくりかえす",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "길다란 털로 덮혀있어서 눈앞의 상태를 잘 모르고 오직 돌진만을 반복한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Ses yeux sont masqués par ses longs poils. Il nevoit rien et se déplace en chargeant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Da sein haariges Fell seine Sicht enorm beeinträch-tigt, greift es ständig an, um den Gegner zu treffen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo vello corporal le impide ver conclaridad, sigue atacando repetidamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo sul suo corpo gli impedisce divedere, non fa che caricare il nemico senza tregua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "Because the long\nhair all over its\nbody obscures its\fsight, it just\nkeeps charging\nrepeatedly.",
       "language": {
         "name": "en",
@@ -223,6 +289,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "あいて　めがけて　とっしんするときせなかのたいもうがさかだつ。おとにものすごく　びんかん",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "상대를 목표로 삼고 돌진할 때 등에 있는 털이 곤두선다 소리에 매우 민감하다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "S'il charge un ennemi, les poils de son dos sedressent. Il est très sensible au son.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Beim Angriff auf einen Gegner stellen sich seineRückenhaare auf. Es hört außerge- wöhnlich gut.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Si carga contra un enemigo, los pelos de su lomo seerizarán. Es muy sensible al sonido.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Quando carica il nemico, i peli gli si rizzano suldorso. È molto sensibile ai suoni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -237,6 +369,61 @@
       }
     },
     {
+      "flavor_text": "４ほんのあしはみじかいがヒヅメはひろく　ギザギザ　なのでゆきのうえでも　すべらず　あるける",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Bien que pourvu de courtes pattes, ses sabots sontpointus pour l'em- pêcher de glisser sur la glace.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Trotz kurzer Beine rutscht es auf eisigen Flächennicht aus, da sei- ne Hufe ihm genü- gend Halt bieten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Aunque tiene las patas cortas, las fuertes pezuñas lepermiten agarrarse bien al suelo, a pesar del hielo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Ha le zampe corte, ma grazie agli zoccoli ruvidi,riesce a non scivolare neppure sul ghiaccio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "Although its legs\nare short, its\nrugged hooves\fprevent it from\nslipping, even on\nicy ground.",
       "language": {
         "name": "en",
@@ -245,6 +432,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "こごえる　さむさにも　たえられる　ようにあつくて　ながい　けがわに　おおわれている。こおりに　うまった　エサを　キバで　ほりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "COCHIGNON est recouvert de longs poils épais qui lui permettent de supporter le froid hivernal. Ce POKéMON utilise ses défenses pour déterrer la nourriture cachée sous la glace.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "KEIFEL hat ein dichtes Fell aus langen Haaren. Dadurch ist es gegen eisige Kälte gewappnet. Dieses POKéMON benutzt seine Hauer, um an Nahrung zu gelangen, die unter dem Eis eingeschlossen ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "PILOSWINE está cubierto por un pelaje tupido y de largas cerdas que le permite soportar el frío polar. Este POKéMON usa los colmillos para desenterrar los alimentos que hayan podido quedar bajo el hielo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "PILOSWINE è ricoperto da una fitta chioma di pelo lungo che lo aiuta a contrastare il freddo pungente. Usa le proprie zanne per scavare in cerca del cibo sepolto sotto i ghiacci.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -259,6 +501,61 @@
       }
     },
     {
+      "flavor_text": "こごえる　さむさにも　たえられる　ようにあつくて　ながい　けがわに　おおわれている。こおりに　うまった　エサを　キバで　ほりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "COCHIGNON est recouvert de longs poils épais qui lui permettent de supporter le froid hivernal. Ce POKéMON utilise ses défenses pour déterrer la nourriture cachée sous la glace.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "KEIFEL hat ein dichtes Fell aus langen Haaren. Dadurch ist es gegen eisige Kälte gewappnet. Dieses POKéMON benutzt seine Stoßzähne, um an Nahrung zu gelangen, die unter dem Eis eingeschlossen ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "PILOSWINE está cubierto por un pelaje tupido y de largas cerdas que le permite soportar el frío polar. Este POKéMON usa los colmillos para desenterrar los alimentos que hayan podido quedar bajo el hielo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "PILOSWINE è ricoperto da una fitta chioma di pelo lungo che lo aiuta a contrastare il freddo pungente. Usa le proprie zanne per scavare in cerca del cibo sepolto sotto i ghiacci.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "PILOSWINE is covered by a thick coat\nof long hair that enables it to endure\nthe freezing cold.\fThis POKéMON uses its tusks to dig up\nfood that has been buried under ice.",
       "language": {
         "name": "en",
@@ -267,6 +564,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "こごえる　さむさにも　たえられる　ようにあつくて　ながい　けがわに　おおわれている。こおりに　うまった　エサを　キバで　ほりだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il est recouvert de longs poils épais lui permettant de supporter le froid hivernal. Il utilise ses défenses pour déterrer la nourriture cachée sous la glace.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "KEIFEL hat ein dichtes Fell aus langen Haaren. Dadurch ist es gegen eisige Kälte gewappnet. Es benutzt seine Hauer, um an die Nahrung unter dem Eis zu gelangen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Está cubierto por un pelaje tupido y de largas cerdas que le permite soportar el frío. Usa los colmillos para desenterrar los alimentos cubiertos por el hielo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "PILOSWINE è ricoperto da una fitta chioma di pelo lungo che lo aiuta a contrastare il freddo pungente. Usa le zanne per cercare il cibo sepolto sotto i ghiacci.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -281,6 +633,61 @@
       }
     },
     {
+      "flavor_text": "あいて　めがけて　とっしんするときせなかの　たいもうが　さかだつ。おとに　ものすごく　びんかん。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "S'il charge un ennemi, les poils de son dos se dressent. Il est très sensible au bruit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Beim Angriff auf einen Gegner stellen sich seine Rückenhaare auf. Es hört außergewöhnlich gut.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Si carga contra un enemigo, los pelos del lomo se le erizarán. Es muy sensible al ruido.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Quando carica il nemico, i peli gli si rizzano sul dorso. È molto sensibile ai suoni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "If it charges at an enemy, the hairs on\nits back stand up straight. It is very\nsensitive to sound.",
       "language": {
         "name": "en",
@@ -289,6 +696,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうに　おおわれてめのまえの　ようすが　わからずひたすらに　とっしんを　くりかえす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Ses yeux sont masqués par ses longs poils. Il ne voit rien et se déplace en chargeant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Da sein haariges Fell seine Sicht enorm beeinträchtigt, greift es ständig an, um den Gegner zu treffen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo vello corporal le impide ver con claridad, sigue atacando repetidamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo sul suo corpo gli impedisce di vedere, non fa che caricare il nemico senza tregua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -303,6 +765,72 @@
       }
     },
     {
+      "flavor_text": "ながい　たいもうで　おおわれていてめが　みえないが　びんかんな　はなをつかって　まわりの　ようすを　しる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈이 보이지 않지만 민감한 코를 써서 주위의 상황을 안다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il ne voit rien à cause de sa fourrure touffue et se repère à l'aide de son nez délicat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Sein dichtes Fell verdeckt seine Augen. Es untersucht seine Umgebung mit seiner Nase.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Como su pelaje le impide ver, estudia lo que le rodea con su potente olfato.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo gli impedisce di vedere, sonda il terreno circo- stante con il sensibilissimo naso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "Its shaggy coat makes it unable\nto see. It checks surroundings\nwith its sensitive nose instead.",
       "language": {
         "name": "en",
@@ -311,6 +839,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうで　おおわれていてめが　みえないが　びんかんな　はなをつかって　まわりの　ようすを　しる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈이 보이지 않지만 민감한 코를 써서 주위의 상황을 안다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il ne voit rien à cause de sa fourrure touffue et se repère à l'aide de son nez délicat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Sein dichtes Fell verdeckt seine Augen. Es untersucht seine Umgebung mit seiner Nase.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Como su pelaje le impide ver, estudia lo que le rodea con su potente olfato.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo gli impedisce di vedere, sonda il terreno circo- stante con il sensibilissimo naso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -325,6 +919,72 @@
       }
     },
     {
+      "flavor_text": "ながい　たいもうで　おおわれていてめが　みえないが　びんかんな　はなをつかって　まわりの　ようすを　しる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈이 보이지 않지만 민감한 코를 써서 주위의 상황을 안다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il ne voit rien à cause de sa fourrure touffue et se repère à l'aide de son nez délicat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Sein dichtes Fell verdeckt seine Augen. Es untersucht seine Umgebung mit seiner Nase.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Como su pelaje le impide ver, estudia lo que le rodea con su potente olfato.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo gli impedisce di vedere, sonda il terreno circo- stante con il sensibilissimo naso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "Covered by a shaggy coat, it is\nstrong against the cold. Its tusks\nof ice thicken when it snows.",
       "language": {
         "name": "en",
@@ -333,6 +993,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうに　おおわれてめのまえの　ようすが　わからずひたすらに　とっしんを　くりかえす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈앞의 상태를 모르고 한결같이 돌진만을 반복한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Ses yeux sont masqués par ses longs poils. Il ne voit rien et se déplace en chargeant.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Da sein haariges Fell seine Sicht enorm beeinträchtigt, greift es ständig an, um den Gegner zu treffen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, sigue atacando repetidamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo sul suo corpo gli impedisce di vedere, non fa che caricare il nemico senza tregua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -347,6 +1073,72 @@
       }
     },
     {
+      "flavor_text": "あいて　めがけて　とっしんするときせなかの　たいもうが　さかだつ。おとに　ものすごく　びんかん。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "상대를 목표로 삼고 돌진할 때 등에 있는 털이 곤두선다. 소리에 매우 민감하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "S'il charge un ennemi, les poils de son dos se dressent. Il est très sensible au son.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Beim Angriff auf einen Gegner stellen sich seine Rückenhaare auf. Es hört außergewöhnlich gut.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Si carga contra un enemigo, los pelos de su lomo se erizarán. Es muy sensible al sonido.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Quando carica il nemico, i peli gli si rizzano sul dorso. È molto sensibile ai suoni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "If it charges at an enemy, the\nhairs on its back stand up straight.\nIt is very sensitive to sound.",
       "language": {
         "name": "en",
@@ -358,10 +1150,65 @@
       }
     },
     {
+      "flavor_text": "ながい　たいもうに　おおわれていてさむさに　つよく　こおりの　キバはゆきがふると　さらに　ふとくなる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "긴 털에 뒤덮여 있기에 추위에도 강하며 얼음 이빨은 눈이 내리면 더욱 두꺼워진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il est protégé du froid mordant par\nson épais manteau de fourrure. Ses\ncornes sont formées de glace.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Schützt sich mit seinem dicken Fell vor der Kälte. Seine Stoßzähne aus Eis werden dicker, wenn es schneit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Su tupido pelaje le protege del frío. Sus colmillos de hielo se endurecen cuando nieva.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Il suo fitto pelo lo protegge dal freddo. Ha zanne di ghiaccio che si ispessiscono quando nevica.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -380,10 +1227,65 @@
       }
     },
     {
+      "flavor_text": "ながい　たいもうに　おおわれていてさむさに　つよく　こおりの　キバはゆきがふると　さらに　ふとくなる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "긴 털에 뒤덮여 있기에 추위에도 강하며 얼음 이빨은 눈이 내리면 더욱 두꺼워진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il est protégé du froid mordant par\nson épais manteau de fourrure. Ses\ncornes sont formées de glace.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Schützt sich mit seinem dicken Fell vor der Kälte. Seine Stoßzähne aus Eis werden dicker, wenn es schneit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Su tupido pelaje le protege del frío. Sus colmillos de hielo se endurecen cuando nieva.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Il suo fitto pelo lo protegge dal freddo. Ha zanne di ghiaccio che si ispessiscono quando nevica.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -399,6 +1301,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "きゅうかくに　すぐれ　こおっているじめんの　したに　うもれたキノコだって　さがしだすのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "후각이 뛰어나 언 땅 아래 파묻힌 버섯도 찾아낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Sein Geruchssinn ist stark genug ausgeprägt, um damit Pilze unter vereisten Erdmassen aufzuspüren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Su tremendamente desarrollado sentido del olfato le permite desenterrar setas ocultas bajo suelos congelados.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Con l'olfatto sopraffino riesce persino a scovare i funghi che sono sepolti sotto la terra ghiacciata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -410,6 +1367,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "きゅうかくに　すぐれ　こおっているじめんの　したに　うもれたキノコだって　さがしだすのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "후각이 뛰어나 언 땅 아래 파묻힌 버섯도 찾아낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Sein Geruchssinn ist stark genug ausgeprägt, um damit Pilze unter vereisten Erdmassen aufzuspüren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Su tremendamente desarrollado sentido del olfato le permite desenterrar setas ocultas bajo suelos congelados.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Con l'olfatto sopraffino riesce persino a scovare i funghi che sono sepolti sotto la terra ghiacciata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1062,7 +2074,326 @@
       }
     },
     {
-      "flavor_text": "The long fur of this Pokémon covers its eyes, ears, and even\nlimbs, allowing Piloswine to resist harshly frigid conditions.\nThe Pokémon's white tusks can be used to defeat its enemies.",
+      "flavor_text": "ながい　たいもうで　おおわれていてめが　みえないが　びんかんな　はなをつかって　まわりの　ようすを　しる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈이 보이지 않지만 민감한 코를 써서 주위의 상황을 안다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "由於眼睛被長長的體毛蓋住，導致牠看不見任何東西，但牠會用靈敏的鼻子掌握周邊狀況。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il ne voit rien à cause de sa fourrure touffue et se repère à l’aide de son odorat fin.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sein langes Fell verdeckt ihm die Augen und beeinträchtigt seine Sicht, daher erkundet es die Umgebung mit seiner empfindlichen Nase.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, estudia lo que lo rodea con su potente olfato.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo gli ostacola la vista, sonda il terreno circostante con il sensibilissimo naso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Its shaggy coat makes it unable to see. It checks surroundings with its sensitive nose instead.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "長い　体毛で　覆われていて目が　見えないが　敏感な　鼻を使って　まわりの　様子を　知る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "全身被长长的体毛覆盖着。虽然眼睛看不见，但它能通过敏感的鼻子知晓周围的情况。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, estudia lo que lo rodea con su potente olfato.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうで　おおわれていてめが　みえないが　びんかんな　はなをつかって　まわりの　ようすを　しる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈이 보이지 않지만 민감한 코를 써서 주위의 상황을 안다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "由於眼睛被長長的體毛蓋住，導致牠看不見任何東西，但牠會用靈敏的鼻子掌握周邊狀況。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il ne voit rien à cause de sa fourrure touffue et se repère à l’aide de son odorat fin.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sein langes Fell verdeckt ihm die Augen und beeinträchtigt seine Sicht, daher erkundet es die Umgebung mit seiner empfindlichen Nase.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, estudia lo que lo rodea con su potente olfato.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo gli ostacola la vista, sonda il terreno circostante con il sensibilissimo naso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Its shaggy coat makes it unable to see. It checks surroundings with its sensitive nose instead.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "長い　体毛で　覆われていて目が　見えないが　敏感な　鼻を使って　まわりの　様子を　知る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "全身被长长的体毛覆盖着。虽然眼睛看不见，但它能通过敏感的鼻子知晓周围的情况。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, estudia lo que lo rodea con su potente olfato.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "長毛にて　目や口のみならず　四肢まで覆い　厳しい冷気に　耐えうる姿なり。敵　打ち負かす　白き牙　備える。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "긴 털이 눈과 입뿐만 아니라 사지까지 덮고 있어서 혹독한 추위에도 견딜 수 있다. 상대를 제압하는 하얀 엄니를 갖고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "口部、雙眼以至於四肢都被長毛所覆蓋，因而得以對抗嚴寒。擁有足以擊敗敵手的白色獠牙。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il supporte le froid le plus rigoureux grâce à la longue toison qui couvre son visage et ses quatre membres. En outre, ses défenses lui permettent de triompher de ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Sein langes Fell, welches Maul, Augen und sogar seine Beine bedeckt, schützt es vor bitterer Kälte. Feinde bezwingt es mit seinen weißen Stoßzähnen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "El largo pelaje que lo recubre protege del frío extremo no solo sus ojos y hocico, sino también sus patas. Se vale de sus colmillos blancos para abatir a sus rivales.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il lungo vello ricopre non solo occhi e fauci, ma pure gli arti, proteggendolo da temperature austere. Sgomina gli inimici con le bianche zanne.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "The long fur of this Pokémon covers its eyes, ears, and even limbs, allowing Piloswine to resist harshly frigid conditions. The Pokémon’s white tusks can be used to defeat its enemies.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1070,6 +2401,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "長毛にて　目や口のみならず　四肢まで覆い　厳しい冷気に　耐えうる姿なり。敵　打ち負かす　白き牙　備える。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "口部、双眼以至于四肢都被长毛所覆盖，因而得以对抗严寒。拥有足以击败敌手的白色獠牙。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "El largo pelaje que lo recubre protege del frío extremo no solo sus ojos y hocico, sino también sus patas. Se vale de sus colmillos blancos para abatir a sus rivales.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうに　おおわれていてさむさに　つよく　こおりの　キバはゆきがふると　さらに　ふとくなる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "긴 털에 뒤덮여 있기에 추위에도 강하며 얼음 이빨은 눈이 내리면 더욱 두꺼워진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "全身被長長的體毛覆蓋，非常耐寒。冰的獠牙在下雪時會變得更粗。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Sa longue et épaisse fourrure le protège du froid. Ses défenses de glace deviennent plus épaisses quand il neige.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Durch sein langes Fell ist es resistent gegen Kälte. Seine Stoßzähne aus Eis werden dicker, wenn es schneit.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Su tupido pelaje lo protege del frío. Sus colmillos de hielo se engruesan cuando nieva.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il suo fitto pelo lo protegge dal freddo. Ha zanne di ghiaccio che si ispessiscono quando nevica.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Covered by a shaggy coat, it is resistant to the cold. Its tusks of ice thicken when it snows.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "長い　体毛に　覆われていて寒さに　強く　氷の　キバは雪が降ると　さらに　太くなる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Su tupido pelaje lo protege del frío. Sus colmillos de hielo se engruesan cuando nieva.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ながい　たいもうに　おおわれてめのまえの　ようすが　わからずひたすらに　とっしんを　くりかえす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "긴 털로 덮여 있어서 눈앞의 상태를 모르고 한결같이 돌진만을 반복한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Ses longs poils masquent ses yeux et l’empêchent de voir. Cela peut le pousser à charger plusieurs fois d’affilée.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Da sein langes Fell ihm die Sicht verdeckt, prescht es einfach unablässig immer wieder nach vorne.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, carga hacia delante repetidamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Poiché il lungo pelo sul suo corpo gli impedisce di vedere, non fa che caricare il nemico senza tregua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Because the long hair all over its body obscures its sight, it just keeps charging repeatedly.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "長い　体毛に　覆われて目の前の　様子が　わからずひたすらに　突進を　繰り返す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地猛冲。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Como su largo pelaje le impide ver con claridad, carga hacia delante repetidamente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

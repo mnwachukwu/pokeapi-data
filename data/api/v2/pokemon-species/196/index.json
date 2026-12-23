@@ -264,6 +264,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "ぜんしんのこまかな　たいもうでくうきのながれをかんじとりあいてのこうどうをよそくする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "전신의 세밀한 털로 공기의 흐름을 느껴서 상대방의 행동을 예측한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Son fin pelage enregistre les courants d'airprovoqués par les déplacements de ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen Kör- perhaaren nimmt es Luftströmungenwahr. Dadurch sagt es gegnerische Attacken voraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Usa el corto pelaje que cubre su cuerpo parasentir el viento y predecir las acciones enemigas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il pelo sottile che ricopre il suo corpo analizza lecorrenti d'aria e predice le mosse del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "It uses the fine\nhair that covers\nits body to sense\fair currents and\npredict its ene­\nmy's actions.",
       "language": {
         "name": "en",
@@ -272,6 +338,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "くうきのながれをよみとることでこれからのてんきや　あいてのうごきなどをすべて　あててしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "공기의 흐름을 읽어내는 것으로 이제부터의 날씨와 상대방의 움직임등을 모두 맞혀버린다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "En analysant les courants aériens, il peut prédirele climat ou même les mouvements de son adversaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es liest die Luft- strömungen und kann dadurch dasWetter oder den Angriff des Geg- ners vorhersehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Basándose en las corrientes de aire predice cosascomo el clima o el próximo ataque del enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Legge le correnti d'aria per predi- re le condizioniatmosferiche o la prossima mossa del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -286,6 +418,61 @@
       }
     },
     {
+      "flavor_text": "あいてのうごきをよち　するときふたまたになっている　しっぽのさきはびみょうにゆれている",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Le bout fourchu de sa queue frémit lorsqu'il préditla prochaine atta- que de son adver- saire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Die Spitze seines geteilten Schweifs bebt, wenn es dienächste Attacke seines Feindes voraussagt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Al predecir el si- guiente movimiento de su rival,chasquea el extremo de la cola bífida que tiene.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Mentre predice la prossima mossa del nemico, la codabiforcuta gli inizia a tremare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "The tip of its\nforked tail\nquivers when it is\fpredicting its\nopponent's next\nmove.",
       "language": {
         "name": "en",
@@ -294,6 +481,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "みとめた　トレーナーには　きわめて　ちゅうじつ。トレーナーを　きけんから　まもる　ためによちのうりょくが　はったつしたと　いわれている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "MENTALI est extrêmement loyal envers les DRESSEURS qu'il respecte. On raconte que ce POKéMON a développé des talents divinatoires pour protéger son DRESSEUR.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "PSIANA ist jedem TRAINER treu, dem es zugetan ist. Dieses POKéMON hat die Fähigkeit der Prophezeiung entwickelt, um seine TRAINER vor Unheil zu bewahren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "ESPEON es tremendamente leal al ENTRENADOR que le merece la pena. Dicen que este POKéMON desarrolló sus poderes adivinatorios para evitar que su ENTRENADOR sufra ningún daño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "ESPEON è estremamente leale nei confronti di qualsiasi ALLENATORE considerato all'altezza. Si dice che questo POKéMON abbia sviluppato capacità precognitive per proteggere il proprio ALLENATORE.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -308,6 +550,61 @@
       }
     },
     {
+      "flavor_text": "みとめた　トレーナーには　きわめて　ちゅうじつ。トレーナーを　きけんから　まもる　ためによちのうりょくが　はったつしたと　いわれている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "MENTALI est extrêmement loyal envers les DRESSEURS qu'il respecte. On raconte que ce POKéMON a développé des talents divinatoires pour protéger son DRESSEUR.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "PSIANA ist jedem TRAINER treu, dem es zugetan ist. Dieses POKéMON hat die Fähigkeit der Prophezeiung entwickelt, um seine TRAINER vor Unheil zu bewahren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "ESPEON es tremendamente leal al ENTRENADOR que le merece la pena. Dicen que este POKéMON desarrolló sus poderes adivinatorios para evitar que su ENTRENADOR sufra ningún daño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "ESPEON è estremamente leale nei confronti di qualsiasi ALLENATORE considerato all'altezza. Si dice che questo POKéMON abbia sviluppato capacità precognitive per proteggere il proprio ALLENATORE.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "ESPEON is extremely loyal to any\nTRAINER it considers to be worthy.\nIt is said that this POKéMON developed\fits precognitive powers to protect its\nTRAINER from harm.",
       "language": {
         "name": "en",
@@ -316,6 +613,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "みとめた　トレーナーには　きわめて　ちゅうじつ。トレーナーを　きけんから　まもる　ためによちのうりょくが　はったつしたと　いわれている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "MENTALI est extrêmement loyal envers les DRESSEURS qu'il respecte. On raconte que ce POKéMON a développé des talents divinatoires pour protéger son DRESSEUR.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "PSIANA ist jedem TRAINER treu, dem es zugetan ist. Es hat die Fähigkeit der Prophezeiung entwickelt, um seine TRAINER vor Unheil zu bewahren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Un ESPEON es muy leal al ENTRENADOR que considera digno. Dicen que desarrolló sus poderes adivinatorios para evitar que su ENTRENADOR sufriera ningún daño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "È leale nei confronti degli ALLENATORI che considera alla sua altezza. Si dice abbia sviluppato capacità precognitive per proteggere il proprio ALLENATORE.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -330,6 +682,61 @@
       }
     },
     {
+      "flavor_text": "くうきの　ながれを　よみとることでこれからの　てんきや　あいてのうごきなどを　すべて　あててしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "En analysant les déplacements du vent, il peut prédire le climat ou même les mouvements de son adversaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es liest die Luftströmungen und kann dadurch das Wetter oder den Angriff des Gegners vorhersehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Basándose en las corrientes de aire predice cosas como el clima o el próximo ataque del enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Legge le correnti d'aria per predire le condizioni atmosferiche o la prossima mossa del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "By reading air currents, it can predict\nthings such as the weather or its foe’s\nnext move.",
       "language": {
         "name": "en",
@@ -338,6 +745,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまかな　たいもうでくうきの　ながれを　かんじとりあいての　こうどうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Son fin pelage enregistre les courants d'air provoqués par les déplacements de ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen Körperhaaren nimmt es Luftströmungen wahr. Dadurch sagt es gegnerische Attacken voraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Está recubierto por un corto pelaje que le permite sentir el viento y predecir las acciones enemigas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il pelo sottile che ricopre il suo corpo analizza le correnti d'aria e predice le mosse del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -352,6 +814,72 @@
       }
     },
     {
+      "flavor_text": "たいもうは　ビロードの　つやとはだざわり。サイコパワーを　つかうとき　ひたいの　たまが　かがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "털은 벨벳의 광택과 촉감을 가지고 있다. 사이코파워를 사용할 때 이마의 구슬이 빛난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Son pelage a l'aspect et la texture du velours. L'orbe à son front luit quand il utilise ses pouvoirs psy.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Sein Fell ist wie Samt. Setzt es Psycho-Kräfte ein, leuchtet die Kugel in seiner Stirn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es como el terciopelo. La esfera de su frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il suo pelo è simile al velluto. Quando usa i suoi poteri psichici, la sfera che ha sulla fronte brilla.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "Its fur has the look and feel of\nvelvet. The orb on its forehead\nglows when it uses psycho-power.",
       "language": {
         "name": "en",
@@ -360,6 +888,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "たいもうは　ビロードの　つやとはだざわり。サイコパワーを　つかうとき　ひたいの　たまが　かがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "털은 벨벳의 광택과 촉감을 가지고 있다. 사이코파워를 사용할 때 이마의 구슬이 빛난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Son pelage a l'aspect et la texture du velours. L'orbe à son front luit quand il utilise ses pouvoirs psy.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Sein Fell ist wie Samt. Setzt es Psycho-Kräfte ein, leuchtet die Kugel in seiner Stirn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es como el terciopelo. La esfera de su frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "La sua pelliccia, al tocco, ricorda il velluto. La sfera sulla fronte brilla quando usa i poteri psichici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -374,6 +968,72 @@
       }
     },
     {
+      "flavor_text": "たいもうは　ビロードの　つやとはだざわり。サイコパワーを　つかうとき　ひたいの　たまが　かがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "털은 벨벳의 광택과 촉감을 가지고 있다. 사이코파워를 사용할 때 이마의 구슬이 빛난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Son pelage a l'aspect et la texture du velours. L'orbe à son front luit quand il utilise ses pouvoirs psy.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Sein Fell ist wie Samt. Setzt es Psycho-Kräfte ein, leuchtet die Kugel in seiner Stirn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es como el terciopelo. La esfera de su frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il suo pelo è simile al velluto. Quando usa i suoi poteri psichici, la sfera che ha sulla fronte brilla.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "Its fur is so sensitive, it can\nsense minute shifts in the air\nand predict the weather.",
       "language": {
         "name": "en",
@@ -382,6 +1042,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまかな　たいもうでくうきの　ながれを　かんじとりあいての　こうどうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "전신의 세밀한 털로 공기의 흐름을 감지해 상대방의 행동을 예측한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Son fin pelage enregistre les courants d'air provoqués par les déplacements de ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen Körperhaaren nimmt es Luftströmungen wahr. Dadurch sagt es gegnerische Attacken voraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Usa el corto pelaje que cubre su cuerpo para sentir el viento y predecir las acciones enemigas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il pelo sottile che ricopre il suo corpo analizza le correnti d'aria e predice le mosse del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -396,6 +1122,72 @@
       }
     },
     {
+      "flavor_text": "くうきの　ながれを　よみとることでこれからの　てんきや　あいてのうごきなどを　すべて　あててしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "공기의 흐름을 읽어내서 앞으로의 날씨와 상대의 움직임 등을 모두 맞혀버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "En analysant les courants aériens, il peut prédire le climat ou même les mouvements de son adversaire.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es liest die Luftströmungen und kann dadurch das Wetter oder den Angriff des Gegners vorhersehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Basándose en las corrientes de aire predice cosas como el clima o el próximo ataque del enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Analizza le correnti d'aria per predire le condizioni atmosferiche o la prossima mossa del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "By reading air currents, it can\npredict things such as the weather\nor its foe’s next move.",
       "language": {
         "name": "en",
@@ -407,10 +1199,65 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　たいもうは　びんかん。わずかな　くうきの　ゆれも　かんじてこれからの　てんきを　あててしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "전신에 나있는 털이 민감하다. 아주 적은 공기의 진동도 느껴 앞으로의 날씨를 맞춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Sa fourrure est si sensible qu’il\npeut détecter les vibrations de\nl’air et prédire le temps qu’il fera.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Kann durch sein Fell geringste Luftveränderungen wahrnehmen und das Wetter vorhersagen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que puede percibir cualquier cambio en el aire y predecir el tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Con il pelo sensibile riesce ad analizzare le correnti d'aria e a prevedere le condizioni atmosferiche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -429,10 +1276,65 @@
       }
     },
     {
+      "flavor_text": "ぜんしんの　たいもうは　びんかん。わずかな　くうきの　ゆれも　かんじてこれからの　てんきを　あててしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "전신에 나있는 털이 민감하다. 아주 적은 공기의 진동도 느껴 앞으로의 날씨를 맞춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Sa fourrure est si sensible qu’il\npeut détecter les vibrations de\nl’air et prédire le temps qu’il fera.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Kann durch sein Fell geringste Luftveränderungen wahrnehmen und das Wetter vorhersagen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que puede percibir cualquier cambio en el aire y predecir el tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Con il pelo sensibile riesce ad analizzare le correnti d'aria e a prevedere le condizioni atmosferiche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -448,6 +1350,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまやかな　たいもうでくうきの　ながれを　かんじて　てきのかんがえや　てんこうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "전신의 세밀한 털로 공기의 흐름을 알아차려 상대의 생각이나 날씨를 예측한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Die Haare seines Fells sind so feinfühlig, dass es am Wind ablesen kann, was seine Gegner denken und wie das Wetter wird.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que percibe los cambios en el aire y predice así los ataques de sus enemigos y el tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Grazie al pelo sensibile, percepisce pure gli spostamenti d'aria. Sa leggere nel pensiero e prevedere il tempo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -459,6 +1416,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまやかな　たいもうでくうきの　ながれを　かんじて　てきのかんがえや　てんこうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "전신의 세밀한 털로 공기의 흐름을 알아차려 상대의 생각이나 날씨를 예측한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Die Haare seines Fells sind so feinfühlig, dass es am Wind ablesen kann, was seine Gegner denken und wie das Wetter wird.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que percibe los cambios en el aire y predice así los ataques de sus enemigos y el tiempo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Grazie al pelo sensibile, percepisce pure gli spostamenti d'aria. Sa leggere nel pensiero e prevedere il tempo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1595,7 +2607,326 @@
       }
     },
     {
-      "flavor_text": "Wields an arcane power with which it can predict the weather\nand even people's thoughts. When bathed in sunshine, the\nscarlet orb on its brow glows and builds energy.",
+      "flavor_text": "たいもうは　ビロードの　つやとはだざわり。サイコパワーを　つかうとき　ひたいの　たまが　かがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "털은 벨벳의 광택과 촉감을 가지고 있다. 사이코 파워를 사용할 때 이마의 구슬이 빛난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "牠的體毛有著天鵝絨般的光澤和觸感。使用精神力量時，額頭的珠子會發出光芒。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Son pelage a l’aspect et la texture du velours. L’orbe sur son front luit quand il utilise ses pouvoirs psychiques.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Sein Fell schimmert nicht nur wie Samt, es fühlt sich auch so an. Setzt es Psycho-Kräfte ein, leuchtet die Kugel an seiner Stirn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es suave y lustroso como el terciopelo. La esfera que tiene en la frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il suo pelo è lucido e vellutato. Quando usa i suoi poteri psichici, la sfera che ha sulla fronte brilla.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Its fur has the look and feel of velvet. The orb on its forehead glows when it uses psychic power.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "体毛は　ビロードの　艶と肌触り。サイコパワーを　使うとき　額の　玉が　輝く。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "体毛有着天鹅绒般的光泽和手感。当它使用精神力量时，额头的珠子会放出光芒。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es suave y lustroso como el terciopelo. La esfera que tiene en la frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "たいもうは　ビロードの　つやとはだざわり。サイコパワーを　つかうとき　ひたいの　たまが　かがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "털은 벨벳의 광택과 촉감을 가지고 있다. 사이코 파워를 사용할 때 이마의 구슬이 빛난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "牠的體毛有著天鵝絨般的光澤和觸感。使用精神力量時，額頭的珠子會發出光芒。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Son pelage a l’aspect et la texture du velours. L’orbe sur son front luit quand il utilise ses pouvoirs psychiques.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sein Fell schimmert nicht nur wie Samt, es fühlt sich auch so an. Setzt es Psycho-Kräfte ein, leuchtet die Kugel an seiner Stirn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es suave y lustroso como el terciopelo. La esfera que tiene en la frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il suo pelo è lucido e vellutato. Quando usa i suoi poteri psichici, la sfera che ha sulla fronte brilla.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Its fur has the look and feel of velvet. The orb on its forehead glows when it uses psychic power.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体毛は　ビロードの　艶と肌触り。サイコパワーを　使うとき　額の　玉が　輝く。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "体毛有着天鹅绒般的光泽和手感。当它使用精神力量时，额头的珠子会放出光芒。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es suave y lustroso como el terciopelo. La esfera que tiene en la frente brilla cuando usa sus poderes psíquicos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "摩訶不思議な力　操りて　空模様や人心　先読みす。　日の光　浴びしとき額の　緋の珠　輝きて　活力を増す。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "불가사의한 힘을 부려서 날씨나 사람의 마음을 예지한다. 햇빛을 받으면 이마의 붉은 구슬이 빛나며 활력이 넘친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "能夠發揮不可思議的力量，預測天候及人心。當沐浴在日光下時，額上紅珠會發亮，令牠活力大增。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Grâce à ses pouvoirs sibyllins, Mentali peut prédire le temps et lire dans les cœurs. Lorsqu’il est exposé à la lumière du soleil, il devient plus énergique et le joyau rouge sur son front luit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen rätselhaften Kräften kann es das Wetter vorhersehen und die Gedanken von Menschen lesen. Sonnenbäder verleihen ihm Vitalität und lassen die rote Kugel an der Stirn aufleuchten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Predice el tiempo y lee los pensamientos humanos gracias a un misterioso poder. El sol le aporta vitalidad y hace brillar la esfera roja de su frente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ha facoltà di prevedere il tempo e leggere le menti umane. Il sole gli dona vitalità, facendo rilucere la sfera scarlatta sulla fronte.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Wields an arcane power with which it can predict the weather and even people’s thoughts. When bathed in sunshine, the scarlet orb on its brow glows and builds energy.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1603,6 +2934,402 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "摩訶不思議な力　操りて　空模様や人心　先読みす。　日の光　浴びしとき額の　緋の珠　輝きて　活力を増す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "能够发挥不可思议的力量，预测天候及人心。当沐浴在日光下时，额上红珠会发亮，令它活力大增。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Predice el tiempo y lee los pensamientos humanos gracias a un misterioso poder. El sol le aporta vitalidad y hace brillar la esfera roja de su frente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "あいての　うごきを　よちするときふたまたに　なっている　しっぽの　さきはびみょうに　ゆれている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "상대의 움직임을 예지할 때 두 갈래로 갈라져 있는 꼬리의 끝이 미세하게 떨린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "預知對手的行動時，分叉的尾巴前端就會微妙地擺動。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Quand il prédit la prochaine attaque de son adversaire, l’extrémité fourchue de sa queue frémit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Die Spitze seines geteilten Schweifs bebt, wenn es die nächste Attacke seines Feindes voraussagt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Al predecir el siguiente movimiento de su rival, los extremos de su cola bífida tiemblan ligeramente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Mentre prevede la prossima mossa del nemico, le punte della sua coda biforcuta tremano lievemente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "The tip of its forked tail quivers when it is predicting its opponent’s next move.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "相手の　動きを　予知するときふたまたに　なっている　尻尾の　先は微妙に　揺れている。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "预知对手的行动时，分叉的尾巴前端就会微妙地摆动。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Al predecir el siguiente movimiento de su rival, los extremos de su cola bífida tiemblan ligeramente.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまかな　たいもうでくうきの　ながれを　かんじとりあいての　こうどうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "전신의 촘촘한 털로 공기의 흐름을 감지해 상대방의 행동을 예측한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "會用全身細緻的體毛感受空氣的流動，藉以預測對手的行動。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Son fin pelage lui permet de percevoir tout changement dans l’air et ainsi de prédire les mouvements de ses adversaires.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Mit den feinen Haaren, die seinen ganzen Körper bedecken, nimmt es Luftströmungen wahr. Dadurch sagt es gegnerische Attacken voraus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Usa el corto pelaje que cubre su cuerpo para sentir el viento y predecir las acciones enemigas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il pelo sottile che ricopre il suo corpo gli permette di percepire le correnti d’aria e prevedere le mosse del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It uses the fine hair that covers its body to sense air currents and predict its enemy’s actions.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "全身の　細かな　体毛で空気の　流れを　感じとり相手の　行動を　予測する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "会用全身纤细的体毛来感受空气的流动，以此来预测对手的行动。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Usa el corto pelaje que cubre su cuerpo para sentir el viento y predecir las acciones enemigas.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "ぜんしんの　こまやかな　たいもうでくうきの　ながれを　かんじて　てきのかんがえや　てんこうを　よそくする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "전신의 세밀한 털로 공기의 흐름을 알아차려 상대의 생각이나 날씨를 예측한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "會用全身上下的細毛來感受空氣的流動，預測敵人的想法和天氣。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Sa fourrure délicate détecte les vibrations de l’air. Il peut ainsi prédire la météo ou lire les pensées de ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Sein ganzer Körper ist mit feinen Haaren bedeckt, durch die es Luftströme spüren und so das Wetter und die Gedanken von Feinden voraussagen kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que percibe los cambios en el aire y predice así el tiempo atmosférico y los pensamientos de sus enemigos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Percepisce gli spostamenti d’aria grazie ai peli delicati che ricoprono il suo corpo, riuscendo così a prevedere il tempo e le intenzioni del nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "It uses the fine fur on its body to sense movement in the air and predict the weather...as well as its foes’ thoughts.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "全身の　細やかな　体毛で空気の　流れを　感じて　敵の考えや　天候を　予測する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "会通过全身细细的体毛来感受空气的流动，预测敌人的想法和天气。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Su pelaje es tan sensible que percibe los cambios en el aire, y predice las condiciones atmosféricas y los pensamientos de sus enemigos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

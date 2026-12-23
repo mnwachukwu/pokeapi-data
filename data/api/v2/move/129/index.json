@@ -242,7 +242,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/1847/"
+        "url": "/api/v2/machine/1930/"
       },
       "version_group": {
         "name": "scarlet-violet",
@@ -251,7 +251,7 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2239/"
+        "url": "/api/v2/machine/2322/"
       },
       "version_group": {
         "name": "legends-za",
@@ -261,6 +261,72 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "ぜったいに　よけられない　ほしがたのこうせんを　むすうに　はっしゃする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "절대 피할 수 없는 별 모양의 광선을 무수히 발사한다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Attaque qui ne rate jamais.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Attacke mit Treffergarantie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Ataque que no falla nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Un attacco che non va mai a vuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "An attack that\nnever misses.",
       "language": {
         "name": "en",
@@ -269,6 +335,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "ぜったいに　よけられない　ほしがたのこうせんを　むすうに　はっしゃする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Attaque qui ne rate jamais.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Attacke mit Treffergarantie.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Ataque que no falla nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Un attacco che non va mai a vuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -283,6 +404,61 @@
       }
     },
     {
+      "flavor_text": "ぜったいに　よけられない　ほしがたのこうせんを　むすうに　はっしゃする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Envoie des rayons en forme d'étoile. Touche toujours.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen. Treffergarantie!",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Raggi a forma di stella: infallibili.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "Sprays star-shaped rays\nthat never miss.",
       "language": {
         "name": "en",
@@ -291,6 +467,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "ぜったいに　よけられない　ほしがたのこうせんを　むすうに　はっしゃする",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Envoie des rayons en forme d'étoile. Touche toujours.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen. Treffergarantie!",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Raggi a forma di stella: infallibili.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -305,6 +536,61 @@
       }
     },
     {
+      "flavor_text": "ほしがたの　ひかりを　あいてに　はっしゃしてこうげきする。こうげきは　かならずめいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Envoie des rayons en forme d'étoile. Touche toujours la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen auf alle Gegner, die stets treffen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Raggi a forma di stella colpiscono tutti i nemici in campo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "Star-shaped rays\nthat never miss are\nfired at all foes in\nbattle.",
       "language": {
         "name": "en",
@@ -313,6 +599,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃして　あいてをこうげきする。こうげきは　かならずめいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d'étoiles. Touche toujours l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf alle Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Colpisce il nemico con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -327,6 +679,72 @@
       }
     },
     {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃして　あいてをこうげきする。こうげきは　かならずめいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d'étoiles. Touche toujours l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf alle Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Colpisce il nemico con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "Star-shaped rays are\nshot at the foe.\nThis attack never\nmisses.\n",
       "language": {
         "name": "en",
@@ -335,6 +753,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃして　あいてをこうげきする。こうげきは　かならずめいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d'étoiles. Touche toujours l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf alle Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Colpisce i nemici con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -349,10 +833,65 @@
       }
     },
     {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃしてあいてを　こうげきする。こうげきは　かならず　めいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Le lanceur envoie des rayons d’étoiles.\nTouche toujours l’ennemi.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf Gegner in der Umgebung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Colpisce i nemici con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -368,6 +907,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃしてあいてを　こうげきする。こうげきは　かならず　めいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf Gegner in der Umgebung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Colpisce i nemici con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -1064,6 +1658,204 @@
       }
     },
     {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃしてあいてを　こうげきする。こうげきは　かならず　めいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "發射星型光線攻擊對手。 攻擊必定會命中。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d’étoiles. Touche toujours l’ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf gegnerische Pokémon.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa colpisce i nemici intorno con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Star-shaped rays are shot at opposing Pokémon. This attack never misses.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "星型の　光を　発射して相手を　攻撃する。攻撃は　必ず　命中する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "发射星形的光攻击对手。 攻击必定会命中。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      }
+    },
+    {
+      "flavor_text": "ほしがたの　ひかりを　はっしゃしてあいてを　こうげきする。こうげきは　かならず　めいちゅう　する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "發射星型光線攻擊對手。 攻擊必定會命中。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d’étoiles. Touche toujours l’ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die das Ziel stets treffen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa colpisce i nemici intorno con raggi a forma di stella. Questo attacco è infallibile.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
       "flavor_text": "Star-shaped rays are shot at the target. This attack never misses.",
       "language": {
         "name": "en",
@@ -1075,6 +1867,116 @@
       }
     },
     {
+      "flavor_text": "星型の光を発射して相手を攻撃する。攻撃は必ず命中する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "发射星形的光攻击对手。 攻击必定会命中。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      }
+    },
+    {
+      "flavor_text": "星型の　光を　発射して相手を　攻撃する。攻撃は　必ず　命中する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다. 공격은 반드시 명중한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "發射星型光線攻擊對手。 攻擊必定會命中。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d’étoiles qui touchent toujours la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Verschießt sternförmige Strahlen, die stets treffen, auf gegnerische Pokémon.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio con raggi a forma di stella. Questo attacco va sempre a segno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
       "flavor_text": "Star-shaped rays are shot at opposing Pokémon. This attack never misses.",
       "language": {
         "name": "en",
@@ -1083,6 +1985,160 @@
       "version_group": {
         "name": "scarlet-violet",
         "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "星型の　光を　発射して相手を　攻撃する。攻撃は　必ず　命中する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "发射星形的光攻击对手。 攻击必定会命中。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "Lanza rayos en forma de estrella que no fallan nunca.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      }
+    },
+    {
+      "flavor_text": "星型の光を発射して相手を攻撃する。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "별 모양의 빛을 발사해서 상대를 공격한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "發射星型光線攻擊對手。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des rayons d’étoiles sur la cible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender feuert sternförmiges Licht auf das Ziel.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Ataca al objetivo con rayos en forma de estrella.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio con raggi a forma di stella.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks by firing star-shaped rays at targets.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "星型の光を発射して相手を攻撃する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "发射星形的光攻击对手。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Ataca al objetivo con rayos en forma de estrella.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       }
     }
   ],
@@ -2272,12 +3328,40 @@
       "url": "/api/v2/pokemon/503/"
     },
     {
+      "name": "watchog",
+      "url": "/api/v2/pokemon/505/"
+    },
+    {
       "name": "purrloin",
       "url": "/api/v2/pokemon/509/"
     },
     {
       "name": "liepard",
       "url": "/api/v2/pokemon/510/"
+    },
+    {
+      "name": "pansage",
+      "url": "/api/v2/pokemon/511/"
+    },
+    {
+      "name": "simisage",
+      "url": "/api/v2/pokemon/512/"
+    },
+    {
+      "name": "pansear",
+      "url": "/api/v2/pokemon/513/"
+    },
+    {
+      "name": "simisear",
+      "url": "/api/v2/pokemon/514/"
+    },
+    {
+      "name": "panpour",
+      "url": "/api/v2/pokemon/515/"
+    },
+    {
+      "name": "simipour",
+      "url": "/api/v2/pokemon/516/"
     },
     {
       "name": "munna",
@@ -2864,6 +3948,14 @@
       "url": "/api/v2/pokemon/862/"
     },
     {
+      "name": "perrserker",
+      "url": "/api/v2/pokemon/863/"
+    },
+    {
+      "name": "sirfetchd",
+      "url": "/api/v2/pokemon/865/"
+    },
+    {
       "name": "pincurchin",
       "url": "/api/v2/pokemon/871/"
     },
@@ -2936,8 +4028,16 @@
       "url": "/api/v2/pokemon/901/"
     },
     {
+      "name": "basculegion-male",
+      "url": "/api/v2/pokemon/902/"
+    },
+    {
       "name": "sneasler",
       "url": "/api/v2/pokemon/903/"
+    },
+    {
+      "name": "overqwil",
+      "url": "/api/v2/pokemon/904/"
     },
     {
       "name": "sprigatito",
@@ -3164,6 +4264,22 @@
       "url": "/api/v2/pokemon/10025/"
     },
     {
+      "name": "charizard-mega-x",
+      "url": "/api/v2/pokemon/10034/"
+    },
+    {
+      "name": "charizard-mega-y",
+      "url": "/api/v2/pokemon/10035/"
+    },
+    {
+      "name": "alakazam-mega",
+      "url": "/api/v2/pokemon/10037/"
+    },
+    {
+      "name": "aerodactyl-mega",
+      "url": "/api/v2/pokemon/10042/"
+    },
+    {
       "name": "mewtwo-mega-x",
       "url": "/api/v2/pokemon/10043/"
     },
@@ -3172,8 +4288,100 @@
       "url": "/api/v2/pokemon/10044/"
     },
     {
+      "name": "ampharos-mega",
+      "url": "/api/v2/pokemon/10045/"
+    },
+    {
+      "name": "scizor-mega",
+      "url": "/api/v2/pokemon/10046/"
+    },
+    {
+      "name": "blaziken-mega",
+      "url": "/api/v2/pokemon/10050/"
+    },
+    {
+      "name": "gardevoir-mega",
+      "url": "/api/v2/pokemon/10051/"
+    },
+    {
+      "name": "medicham-mega",
+      "url": "/api/v2/pokemon/10054/"
+    },
+    {
+      "name": "manectric-mega",
+      "url": "/api/v2/pokemon/10055/"
+    },
+    {
+      "name": "absol-mega",
+      "url": "/api/v2/pokemon/10057/"
+    },
+    {
+      "name": "garchomp-mega",
+      "url": "/api/v2/pokemon/10058/"
+    },
+    {
+      "name": "lucario-mega",
+      "url": "/api/v2/pokemon/10059/"
+    },
+    {
+      "name": "floette-eternal",
+      "url": "/api/v2/pokemon/10061/"
+    },
+    {
+      "name": "latias-mega",
+      "url": "/api/v2/pokemon/10062/"
+    },
+    {
+      "name": "latios-mega",
+      "url": "/api/v2/pokemon/10063/"
+    },
+    {
+      "name": "sceptile-mega",
+      "url": "/api/v2/pokemon/10065/"
+    },
+    {
+      "name": "altaria-mega",
+      "url": "/api/v2/pokemon/10067/"
+    },
+    {
+      "name": "gallade-mega",
+      "url": "/api/v2/pokemon/10068/"
+    },
+    {
+      "name": "sharpedo-mega",
+      "url": "/api/v2/pokemon/10070/"
+    },
+    {
+      "name": "slowbro-mega",
+      "url": "/api/v2/pokemon/10071/"
+    },
+    {
+      "name": "diancie-mega",
+      "url": "/api/v2/pokemon/10075/"
+    },
+    {
+      "name": "metagross-mega",
+      "url": "/api/v2/pokemon/10076/"
+    },
+    {
+      "name": "kyogre-primal",
+      "url": "/api/v2/pokemon/10077/"
+    },
+    {
+      "name": "rayquaza-mega",
+      "url": "/api/v2/pokemon/10079/"
+    },
+    {
       "name": "hoopa-unbound",
       "url": "/api/v2/pokemon/10086/"
+    },
+    {
+      "name": "lopunny-mega",
+      "url": "/api/v2/pokemon/10088/"
+    },
+    {
+      "name": "salamence-mega",
+      "url": "/api/v2/pokemon/10089/"
     },
     {
       "name": "pikachu-original-cap",
@@ -3238,6 +4446,10 @@
     {
       "name": "marowak-alola",
       "url": "/api/v2/pokemon/10115/"
+    },
+    {
+      "name": "greninja-battle-bond",
+      "url": "/api/v2/pokemon/10116/"
     },
     {
       "name": "greninja-ash",
@@ -3344,6 +4556,10 @@
       "url": "/api/v2/pokemon/10160/"
     },
     {
+      "name": "meowth-galar",
+      "url": "/api/v2/pokemon/10161/"
+    },
+    {
       "name": "ponyta-galar",
       "url": "/api/v2/pokemon/10162/"
     },
@@ -3358,6 +4574,10 @@
     {
       "name": "slowbro-galar",
       "url": "/api/v2/pokemon/10165/"
+    },
+    {
+      "name": "farfetchd-galar",
+      "url": "/api/v2/pokemon/10166/"
     },
     {
       "name": "articuno-galar",
@@ -3484,6 +4704,10 @@
       "url": "/api/v2/pokemon/10247/"
     },
     {
+      "name": "basculegion-female",
+      "url": "/api/v2/pokemon/10248/"
+    },
+    {
       "name": "palafin-hero",
       "url": "/api/v2/pokemon/10256/"
     },
@@ -3494,6 +4718,114 @@
     {
       "name": "ursaluna-bloodmoon",
       "url": "/api/v2/pokemon/10272/"
+    },
+    {
+      "name": "clefable-mega",
+      "url": "/api/v2/pokemon/10278/"
+    },
+    {
+      "name": "starmie-mega",
+      "url": "/api/v2/pokemon/10280/"
+    },
+    {
+      "name": "dragonite-mega",
+      "url": "/api/v2/pokemon/10281/"
+    },
+    {
+      "name": "skarmory-mega",
+      "url": "/api/v2/pokemon/10284/"
+    },
+    {
+      "name": "chesnaught-mega",
+      "url": "/api/v2/pokemon/10292/"
+    },
+    {
+      "name": "delphox-mega",
+      "url": "/api/v2/pokemon/10293/"
+    },
+    {
+      "name": "greninja-mega",
+      "url": "/api/v2/pokemon/10294/"
+    },
+    {
+      "name": "pyroar-mega",
+      "url": "/api/v2/pokemon/10295/"
+    },
+    {
+      "name": "floette-mega",
+      "url": "/api/v2/pokemon/10296/"
+    },
+    {
+      "name": "hawlucha-mega",
+      "url": "/api/v2/pokemon/10300/"
+    },
+    {
+      "name": "zygarde-mega",
+      "url": "/api/v2/pokemon/10301/"
+    },
+    {
+      "name": "drampa-mega",
+      "url": "/api/v2/pokemon/10302/"
+    },
+    {
+      "name": "raichu-mega-x",
+      "url": "/api/v2/pokemon/10304/"
+    },
+    {
+      "name": "raichu-mega-y",
+      "url": "/api/v2/pokemon/10305/"
+    },
+    {
+      "name": "chimecho-mega",
+      "url": "/api/v2/pokemon/10306/"
+    },
+    {
+      "name": "absol-mega-z",
+      "url": "/api/v2/pokemon/10307/"
+    },
+    {
+      "name": "staraptor-mega",
+      "url": "/api/v2/pokemon/10308/"
+    },
+    {
+      "name": "garchomp-mega-z",
+      "url": "/api/v2/pokemon/10309/"
+    },
+    {
+      "name": "lucario-mega-z",
+      "url": "/api/v2/pokemon/10310/"
+    },
+    {
+      "name": "darkrai-mega",
+      "url": "/api/v2/pokemon/10312/"
+    },
+    {
+      "name": "meowstic-male-mega",
+      "url": "/api/v2/pokemon/10314/"
+    },
+    {
+      "name": "crabominable-mega",
+      "url": "/api/v2/pokemon/10315/"
+    },
+    {
+      "name": "golisopod-mega",
+      "url": "/api/v2/pokemon/10316/"
+    },
+    {
+      "name": "magearna-mega",
+      "url": "/api/v2/pokemon/10317/"
+    },
+    {
+      "name": "magearna-original-mega",
+      "url": "/api/v2/pokemon/10318/"
+    },
+    {
+      "name": "zeraora-mega",
+      "url": "/api/v2/pokemon/10319/"
+    },
+    {
+      "name": "meowstic-female-mega",
+      "url": "/api/v2/pokemon/10326/"
     }
   ]
 }

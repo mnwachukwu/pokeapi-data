@@ -173,10 +173,65 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "くものような　エネルギーたいにかはんしんが　つつまれている。じそく３００キロで　そらを　とぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "구름처럼 생긴 에너지체에 하반신이 둘러싸여 있다. 시속 300km로 하늘을 난다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Le bas de son corps est entouré d’une\nmasse d’énergie semblable à un nuage.\nIl vole dans le ciel à 300 km/h.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Sein Unterkörper ist in eine wolkenartige Energieschicht gehüllt. Es jagt mit bis zu 300 km/h durch die Lüfte.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "La parte inferior de su cuerpo, similar a una nube, está recubierta de un campo de energía. Vuela a 300 km/h.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ha la parte inferiore del corpo avvolta in una nuvola di energia. Sfreccia nei cieli a 300 km/h.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -195,10 +250,65 @@
       }
     },
     {
+      "flavor_text": "トルネロスの　しっぽから　ふきだしたエネルギーが　おおあらしを　おこす。みんかを　ふきとばす　パワー。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "토네로스의 꼬리에서 뿜어져 나온 에너지가 큰 폭풍을 일으킨다. 민가를 날려버릴 정도의 힘이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "L’énergie dégagée par sa queue provoque\nd’énormes tempêtes dont la force peut\nrenverser des maisons.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Mit der Energie aus seiner Rute erzeugt es wilde Stürme, die stark genug sind, um ganze Wohnhäuser davonzuwehen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "La energía que desprende de su cola genera violentas tempestades capaces de echar abajo casas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "L'energia sprigionata dalla coda di Tornadus provoca una violenta tempesta in grado di spazzare via le case.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -217,6 +327,61 @@
       }
     },
     {
+      "flavor_text": "しほうはっぽうを　とびまわる。このときに　だす　かぜは　つよすぎてどんなものでも　ふきとばしてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "사방팔방 날아다닌다. 이때 내는 바람은 너무 강해서 어떤 것이라도 날려버리고 만다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt den gesamten Globus ab. Der Wind, den es dabei erzeugt, ist so stark, dass er alles aus den Angeln hebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Le gusta ir volando de un lado a otro, generando tempestades tan potentes que pueden echar abajo una casa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Vola nei cieli in perenne girovagare e produce un vento così forte da spazzare via ogni cosa incontri.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
       "flavor_text": "In every direction it flies,\ncreating winds so powerful,\nthey blow everything away.",
       "language": {
         "name": "en",
@@ -225,6 +390,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "しほうはっぽうを　とびまわる。このときに　だす　かぜは　つよすぎてどんなものでも　ふきとばしてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "사방팔방 날아다닌다. 이때 내는 바람은 너무 강해서 어떤 것이라도 날려버리고 만다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es fliegt den gesamten Globus ab. Der Wind, den es dabei erzeugt, ist so stark, dass er alles aus den Angeln hebt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Le gusta ir volando de un lado a otro, generando tempestades tan potentes que pueden echar abajo una casa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Vola nei cieli in perenne girovagare e produce un vento così forte da spazzare via ogni cosa incontri.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -635,10 +855,120 @@
       }
     },
     {
-      "flavor_text": "This storm-stirring Pokémon is said to cause the seasons to\nturn by whipping up the air. I suspect its humanlike form to be\na false one.",
+      "flavor_text": "嵐を　巻き起こし　ポケモン。　大気を撹拌し　季節を　巡らせると　伝わる。人に似たる姿こそ　仮の姿と　考察す。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "폭풍을 일으키는 포켓몬. 대기를 순환시켜서 계절을 바꾼다고 전해진다. 사람을 닮은 것은 진짜 모습이 아닌 것으로 추측된다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "引發風暴的寶可夢。傳說由於牠攪拌大氣，季節因此得以循環不息。據吾人考察，近似人類的形態才是假象而非真身。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon, connu pour causer des tempêtes, provoquerait aussi le changement des saisons en agitant l’air. Je suspecte son apparence humaine de ne pas être sa forme véritable.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Es entfacht Stürme und soll Jahreszeitenwechsel herbeiführen, indem es die Atmosphäre aufwirbelt. Meiner Meinung nach ist diese menschenähnliche Erscheinung nicht seine wahre Gestalt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Pokémon capaz de agitar el aire y generar tempestades. Se dice que altera la atmósfera y propicia el cambio de las estaciones. Tengo sospechas de que su forma antropomórfica no es la real.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Cagionatore di tempeste, si tramanda scuota l’atmosfera per innescare la successione delle stagioni. Sospetto che il suo sembiante antropomorfo non sia reale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "This storm-stirring Pokémon is said to cause the seasons to turn by whipping up the air. I suspect its humanlike form to be a false one.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "嵐を　巻き起こし　ポケモン。　大気を撹拌し　季節を　巡らせると　伝わる。人に似たる姿こそ　仮の姿と　考察す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "可引发风暴的宝可梦。传说由于它搅拌大气，季节因此得以循环不息。据本人考察，近似人类的形态才是假象而非真身。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Pokémon capaz de agitar el aire y generar tempestades. Se dice que altera la atmósfera y propicia el cambio de las estaciones. Tengo sospechas de que su forma antropomórfica no es la real.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
       },
       "version": {
         "name": "legends-arceus",

@@ -184,6 +184,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "おしりの　トゲで　きの　かわを　はがしてしみだした　じゅえきを　しょくりょうに　する。きゅうばんの　あしは　ガラスでも　すべらない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "A l'aide des pointes derrière sa tête, CHENIPOTTE déchire l'écorce des arbres et mange la sève qui coule dessus. Les pattes de ce POKéMON sont dotées de coussinets à ventouses pour adhérer aux parois en verre sans en glisser.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "WAUMPEL kann mit den Stacheln an seinem Hinterteil die Rinde von Bäumen entfernen und ernährt sich von dem austretenden Saft. An den Füßen dieses POKéMON befinden sich Saugnäpfe, mit denen es auch an Glas nicht abrutscht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "WURMPLE usa las púas del lomo para raspar los troncos de los árboles, quitarles la corteza y beber la savia que emanan. Este POKéMON tiene unas ventosas rematándole los pies, con las que se adhiere al cristal sin resbalarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Grazie agli aculei sulla parte posteriore del corpo, WURMPLE scorteccia i tronchi degli alberi e si nutre della loro linfa. Le sue zampe sono dotate di ventose che gli consentono di attaccarsi ai vetri senza scivolare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "Using the spikes on its rear end,\nWURMPLE peels the bark off trees and\nfeeds on the sap that oozes out.\fThis POKéMON’s feet are tipped with\nsuction pads that allow it to cling to\nglass without slipping.",
       "language": {
         "name": "en",
@@ -192,6 +247,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "エサにしようと　つかまえにきた　オオスバメにおしりの　トゲを　むけて　ていこうする。しみだした　どくで　あいてを　よわらせるぞ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "CHENIPOTTE est la proie de HELEDELLE. Ce POKéMON essaye de résister en dirigeant les pointes de son dos vers le prédateur. Il affaiblit son ennemi en lui injectant du poison.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "WAUMPEL wird von SCHWALBOSS als Beute angesehen. Dieses POKéMON wehrt sich gegen angreifende Räuber, indem es die Stacheln an seinem Hinterteil auf sie richtet. Es schwächt seine Gegner mit dem Gift, das aus den Stacheln austritt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "WURMPLE es la presa preferida de SWELLOW. La forma que tiene de intentar defenderse es apuntar con las púas del lomo al amenazante enemigo y debilitarlo inyectándole veneno.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "WURMPLE è la preda favorita di SWELLOW. Questo POKéMON cerca di resistere puntando gli aculei irti sulla schiena contro il predatore che attacca. Poi indebolisce il nemico emettendo veleno da questi aculei.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -206,6 +316,61 @@
       }
     },
     {
+      "flavor_text": "きの　えだに　くっついて　はっぱを　たべる。くちから　だす　いとは　くうきに　ふれるとネバネバになり　てきの　うごきを　にぶらせる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il s'accroche aux branches des arbres et mange leurs feuilles. Le fil qu'il sécrète devient gluant au contact de l'air et sert à ralentir ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es haftet an Ästen und frisst die Blätter. Der Faden, den es ausspuckt, wird an der Luft klebrig und schränkt den Bewegungsfreiraum des Gegners ein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se encarama a las ramas de los árboles y come hojas. El hilo que escupe por la boca se solidifica al contacto con el aire y ralentiza los movimientos del enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "WURMPLE si aggrappa ai rami degli alberi e ne mangia le foglie. Il filamento che secerne diventa appiccicoso a contatto con l'aria e serve a rallentare il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "It sticks to tree branches and eats\nleaves. The thread it spits from its mouth,\nwhich becomes gooey when it touches\nair, slows the movement of its foes.",
       "language": {
         "name": "en",
@@ -214,6 +379,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "くさむらや　もりに　せいそく。てきに　おそわれた　ときは　どくのトゲを　むけて　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les hautes herbes et les forêts. S'il est attaqué, il résiste en dirigeant ses pointes vénéneuses vers son ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es lebt im hohen Gras und im Wald. Wird es angegriffen, richtet es seine Giftstacheln auf den Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Vive en las zonas de maleza alta de los bosques. Cuando le atacan, apunta a su rival con las venenosas púas que tiene.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Vive nelle foreste e tra l'erba alta. Se è attaccato, resiste puntando gli aculei velenosi verso il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -228,6 +448,61 @@
       }
     },
     {
+      "flavor_text": "くさむらや　もりに　せいそく。てきに　おそわれた　ときは　どくのトゲを　むけて　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les hautes herbes et les forêts. S'il est attaqué, il résiste en dirigeant ses pointes vénéneuses vers son ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es lebt im hohen Gras und im Wald. Wird es angegriffen, richtet es seine Giftstacheln auf den Gegner.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Vive en las zonas de maleza alta de los bosques. Cuando le atacan, apunta a su rival con las venenosas púas que tiene.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Vive nelle foreste e tra l'erba alta. Se è attaccato, resiste puntando gli aculei velenosi verso il nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It lives amidst tall grass and in forests.\nWhen attacked, it resists by pointing its\nvenomous spikes at the foe.",
       "language": {
         "name": "en",
@@ -236,6 +511,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "はっぱが　だいこうぶつ。ムックルに　おそわれたときはおしりの　トゲで　げきたいする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "잎사귀를 매우 좋아한다. 찌르꼬에 습격당했을 때는 엉덩이의 가시로 물리친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il adore manger des feuilles. Si un ETOURMI l'attaque, il riposte avec les piquants de son postérieur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es isst am liebsten Blätter. Wird es von einem STARALILI angegriffen, verteidigt es sich mit Stacheln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta comer hojas. Si le ataca un STARLY, se defenderá con sus púas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Ama mangiare le foglie. Se STARLY lo attacca, si difende con gli aculei che ha sulla parte posteriore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -250,6 +591,72 @@
       }
     },
     {
+      "flavor_text": "くちから　だす　しろい　いとはくうきに　ふれると　ネバネバになってあいての　うごきを　ふうじる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "입에서 내는 하얀 실은 공기에 닿으면 끈적끈적해져서 상대의 움직임을 봉쇄한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il sécrète une soie blanche qui colle au contact de l'air. Il s'en sert pour immobiliser ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es spuckt weiße Seide, die an der Luft fest wird. Damit macht es Gegner bewegungsunfähig.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Para inmovilizar a sus enemigos, escupe una seda blanca que se vuelve pegajosa al tocar el aire.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Sputa un filo di seta bianco che diventa appiccicoso a contatto con l'aria. Con esso immobilizza i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It spits a white silk that turns\nsticky when it contacts air. It is\nused to immobilize foes.",
       "language": {
         "name": "en",
@@ -258,6 +665,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "はっぱが　だいこうぶつ。ムックルに　おそわれたときはおしりの　トゲで　げきたいする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "잎사귀를 매우 좋아한다. 찌르꼬에 습격당했을 때는 엉덩이의 가시로 물리친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il adore manger des feuilles. Si un ETOURMI l'attaque, il riposte avec les piquants de son postérieur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es isst am liebsten Blätter. Wird es von einem STARALILI angegriffen, verteidigt es sich mit Stacheln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta comer hojas. Si le ataca un STARLY, se defenderá con sus púas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Ama mangiare le foglie. Se STARLY lo attacca, si difende con gli aculei che ha sulla parte posteriore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -272,6 +745,72 @@
       }
     },
     {
+      "flavor_text": "もりや　くさむらに　せいそく。てきに　おそわれた　ときは　おしりのどくの　トゲで　たいこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "숲과 수풀에 서식한다. 적에게 습격당했을 때는 엉덩이의 독가시로 대항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il habite les forêts et les hautes herbes. Attaqué, il riposte avec les piquants de son postérieur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es haust in Wäldern und auf Wiesen. Bei Angriffen wehrt es sich mit den Giftstacheln auf seinem Hinterteil.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Vive en bosques y zonas de hierba alta. Si le atacan, se defiende con las púas venenosas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Vive nelle foreste e tra l'erba alta. Se è attaccato, usa gli aculei velenosi che ha sulla parte posteriore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It lives among the tall grass and in\nforests. It repels attacks by\nraising up the spikes on its rear.",
       "language": {
         "name": "en",
@@ -280,6 +819,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "もりや　くさむらに　せいそく。てきに　おそわれた　ときは　おしりのどくの　トゲで　たいこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "숲과 수풀에 서식한다. 적에게 습격당했을 때는 엉덩이의 독가시로 대항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il habite les forêts et les hautes herbes. Attaqué, il riposte avec les piquants de son postérieur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es haust in Wäldern und auf Wiesen. Bei Angriffen wehrt es sich mit den Giftstacheln auf seinem Hinterteil.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Vive en bosques y zonas de hierba alta. Si le atacan, se defiende con las púas venenosas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Vive nelle foreste e tra l'erba alta. Se è attaccato, usa gli aculei velenosi che ha sulla parte posteriore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -294,10 +899,65 @@
       }
     },
     {
+      "flavor_text": "とりポケモンに　よく　ねらわれるがおしりの　トゲから　どくをだしひっしになって　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "새 포켓몬에게 자주 표적이 되지만 엉덩이의 가시에서 독을 내서 필사적으로 저항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Cible favorite des Pokémon Oiseaux,\nil tente de se protéger avec ses\népines venimeuses.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es wird oft von Vogel-Pokémon angegriffen, wehrt sich aber mit Gift aus seinen Schwanzspitzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es el blanco favorito de muchos Pokémon pájaro. Se defiende con el veneno de las púas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Viene spesso attaccato dai Pokémon uccello. Si difende emettendo veleno dagli aculei che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -316,10 +976,65 @@
       }
     },
     {
+      "flavor_text": "とりポケモンに　よく　ねらわれるがおしりの　トゲから　どくをだしひっしになって　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "새 포켓몬에게 자주 표적이 되지만 엉덩이의 가시에서 독을 내서 필사적으로 저항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Cible favorite des Pokémon Oiseaux,\nil tente de se protéger avec ses\népines venimeuses.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es wird oft von Vogel-Pokémon angegriffen, wehrt sich aber mit Gift aus seinen Schwanzspitzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es el blanco favorito de muchos Pokémon pájaro. Se defiende con el veneno de las púas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Viene spesso attaccato dai Pokémon uccello. Si difende emettendo veleno dagli aculei che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -335,6 +1050,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "とりポケモンに　よく　ねらわれるがおしりの　トゲから　どくをだしひっしになって　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "새 포켓몬에게 자주 표적이 되지만 엉덩이의 가시에서 독을 내서 필사적으로 저항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es wird oft von Vogel-Pokémon angegriffen, wehrt sich aber mit Gift aus seinen Schweifspitzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es el blanco favorito de muchos Pokémon pájaro. Se defiende con el veneno de las púas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Viene spesso attaccato dai Pokémon uccello. Si difende emettendo veleno dagli aculei che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -346,6 +1116,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "とりポケモンに　よく　ねらわれるがおしりの　トゲから　どくをだしひっしになって　ていこうする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "새 포켓몬에게 자주 표적이 되지만 엉덩이의 가시에서 독을 내서 필사적으로 저항한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es wird oft von Vogel-Pokémon angegriffen, wehrt sich aber mit Gift aus seinen Schweifspitzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es el blanco favorito de muchos Pokémon pájaro. Se defiende con el veneno de las púas de su cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Viene spesso attaccato dai Pokémon uccello. Si difende emettendo veleno dagli aculei che ha sulla coda.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -756,10 +1581,362 @@
       }
     },
     {
-      "flavor_text": "Likes sap and is abundant in the wild. Why it evolves into\nvarious different forms is unknown. One cannot tell from a\nWurmple's appearance which form it will take when it evolves.",
+      "flavor_text": "はっぱが　だいこうぶつ。ムックルに　おそわれたときはおしりの　トゲで　げきたいする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "잎사귀를 매우 좋아한다. 찌르꼬에게 습격당했을 때는 엉덩이의 가시로 물리친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "最喜歡吃葉子。受到姆克兒的襲擊時，會用尾部的刺擊退對方。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il adore manger des feuilles. Si un Étourmi l’attaque, il riposte avec ses pointes arrière.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Am liebsten frisst es Blätter. Wird es von einem Staralili angegriffen, schlägt es dieses mit den Stacheln an seinem Hinterteil zurück.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta comer hojas. Si le ataca un Starly, se defenderá con las púas de la cola.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ama mangiare le foglie. Se uno Starly lo attacca, lo respinge con gli aculei che ha sulla parte posteriore.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It loves to eat leaves. If it is attacked by a Starly, it will defend itself with its spiked rear.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "葉っぱが　大好物。ムックルに　襲われたときはお尻の　トゲで　撃退する。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "非常喜欢吃叶子。受到姆克儿的袭击时，会用尾部的刺击退对方。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta comer hojas. Si le ataca un Starly, se defenderá con las púas de la cola.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "くちから　だす　しろい　いとはくうきに　ふれると　ネバネバになってあいての　うごきを　ふうじる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "입에서 내는 하얀 실은 공기에 닿으면 끈적끈적해져서 상대의 움직임을 봉쇄한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "從嘴裡吐出的白絲，只要接觸到空氣就會變得黏答答，以此來封住對手的行動。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Le fil blanc qu’il sécrète par la bouche devient collant au contact de l’air. Il s’en sert pour immobiliser ses ennemis.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Waumpel spuckt weiße Seide aus seinem Mund, die an der Luft klebrig wird, und macht so seine Gegner bewegungsunfähig.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Inmoviliza a sus enemigos escupiendo una seda blanca que se vuelve pegajosa al contacto con el aire.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Emette dalla bocca un filo di seta bianco che diventa appiccicoso a contatto con l’aria e con il quale immobilizza i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It spits a white silk thread that turns sticky when coming into contact with air. The silk is used to immobilize foes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "口から　出す　白い　糸は空気に　触れると　ネバネバになって相手の　動きを　封じる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "从嘴里吐出的白丝只要接触到空气就会变得黏糊糊的，以此来封住对手的行动。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Inmoviliza a sus enemigos escupiendo una seda blanca que se vuelve pegajosa al contacto con el aire.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "樹液　好み　野山に　数多　生息す。異なる姿に　進化するも　理由不明。外見にて　判別すること　叶わず。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "수액을 좋아하여 야산에 다수 서식한다. 다른 모습으로 진화하는 이유는 불명이다. 외관으로 판별할 수도 없었다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "嗜食樹液，大量生息於山野之中。進化成不同形態的理由不明，且無法從外觀判斷其進化方式。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon friand de sève gîte dans les plaines et montagnes. On ignore pourquoi il a deux évolutions possibles, et son aspect ne permet guère d’entrevoir quelle forme il revêtira.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Waumpel mag Baumsaft und ist oft in den Ebenen und Bergen zu finden. Es ist unklar, warum es zwei Entwicklungsformen hat, und man kann ihm nicht ansehen, welche es annehmen wird.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Adoran la savia y es común encontrarlos por el campo. Se desconoce por qué adoptan formas diferentes al evolucionar, y su aspecto no sirve para determinar cuál de ellas adoptarán.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ama la linfa e si trova facilmente in piane e monti. La sua evoluzione è, per qualche oscura ragione, biforme e non è prevedibile dal suo aspetto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Likes sap and is abundant in the wild. Why it evolves into various different forms is unknown. One cannot tell from a Wurmple’s appearance which form it will take when it evolves.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "樹液　好み　野山に　数多　生息す。異なる姿に　進化するも　理由不明。外見にて　判別すること　叶わず。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "嗜食树液，大量生息于山野之中。进化成不同形态的理由不明，且无法从外观判断其进化方式。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Adoran la savia y es común encontrarlos por el campo. Se desconoce por qué adoptan formas diferentes al evolucionar, y su aspecto no sirve para determinar cuál de ellas adoptarán.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
       },
       "version": {
         "name": "legends-arceus",

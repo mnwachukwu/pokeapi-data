@@ -205,7 +205,16 @@
     },
     {
       "machine": {
-        "url": "/api/v2/machine/2357/"
+        "url": "/api/v2/machine/2440/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "machine": {
+        "url": "/api/v2/machine/2493/"
       },
       "version_group": {
         "name": "mega-dimension",
@@ -215,6 +224,72 @@
   ],
   "flavor_text_entries": [
     {
+      "flavor_text": "１ターンめで　かぜのやいばを　つくりつぎのターンで　てきを　こうげき",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "1턴째에서 바람의 칼날을 만들어 다음 턴에서 적을 공격",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "Tour 1: Prépare Tour 2: Attaque",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "1. Vorbereitung 2. Angriff",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "1er turno: Prepara 2º turno: Ataca",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "1º turno: Prepara 2º turno: Attacca",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "gold-silver",
+        "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
       "flavor_text": "1st turn: Prepare\n2nd turn: Attack",
       "language": {
         "name": "en",
@@ -223,6 +298,61 @@
       "version_group": {
         "name": "gold-silver",
         "url": "/api/v2/version-group/3/"
+      }
+    },
+    {
+      "flavor_text": "１ターンめで　かぜのやいばを　つくりつぎのターンで　てきを　こうげき",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "Tour 1: Prépare Tour 2: Attaque",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "1. Vorbereitung 2. Angriff",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "1er turno: Prepara 2º turno: Ataca",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
+      }
+    },
+    {
+      "flavor_text": "1ºturno: Prepara 2ºturno: Attacca",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "crystal",
+        "url": "/api/v2/version-group/4/"
       }
     },
     {
@@ -237,6 +367,61 @@
       }
     },
     {
+      "flavor_text": "１ターンめで　かぜのやいばを　つくりつぎのターンで　てきを　こうげき",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Une attaque en 2 tours qui frappe au 2ᵉ tour.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf 2 Runden basiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "1.ᵉʳ turno: prepara. 2.º: ataca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "Mossa in due tempi, che colpisce al secondo turno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
       "flavor_text": "A 2-turn move that strikes\nthe foe on the 2nd turn.",
       "language": {
         "name": "en",
@@ -245,6 +430,61 @@
       "version_group": {
         "name": "ruby-sapphire",
         "url": "/api/v2/version-group/5/"
+      }
+    },
+    {
+      "flavor_text": "１ターンめで　かぜのやいばを　つくりつぎのターンで　てきを　こうげき",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Une attaque en 2 tours qui frappe au 2ᵉ tour.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf 2 Runden basiert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "1.ᵉʳ turno: prepara. 2.º: ataca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      }
+    },
+    {
+      "flavor_text": "Mossa in due tempi, che colpisce al secondo turno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
       }
     },
     {
@@ -259,6 +499,61 @@
       }
     },
     {
+      "flavor_text": "つくりだした　かぜのやいばで　２ターンめにこうげきする。きゅうしょに　あたるかくりつが　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Une attaque en 2 tours qui frappe au 2ᵉ tour.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf 2 Runden basiert. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "1.ᵉʳ turno: prepara. 2.º: ataca.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "Mossa in due tempi, che colpisce al 2º turno. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
       "flavor_text": "Blades of wind hit\nthe foe on the 2nd\nturn. It has a high\ncritical-hit ratio.",
       "language": {
         "name": "en",
@@ -267,6 +562,72 @@
       "version_group": {
         "name": "firered-leafgreen",
         "url": "/api/v2/version-group/7/"
+      }
+    },
+    {
+      "flavor_text": "かぜの　やいばをつくり　２ターンめにこうげきする。きゅうしょに　あたるかくりつが　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "바람의 칼날을 만들어 2턴째에 공격한다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Attaque en 2 tours. Des lames de vent frappent l'ennemi au 2⒅ tour. Taux de critiques élevé.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf zwei Runden basiert. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Primer turno: prepara. Segundo turno: ataca. Suele ser crítico.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera un turbine al primo turno e attacca al secondo. Probabile brutto colpo",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
       }
     },
     {
@@ -281,6 +642,72 @@
       }
     },
     {
+      "flavor_text": "かぜの　やいばをつくり　２ターンめにこうげきする。きゅうしょに　あたるかくりつが　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "바람의 칼날을 만들어 2턴째에 공격한다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Attaque en 2 tours. Des lames de vent frappent l'ennemi au 2⒅ tour. Taux de critiques élevé.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf zwei Runden basiert. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Primer turno: prepara. Segundo turno: ataca. Suele ser crítico.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera un turbine al primo turno e attacca al secondo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
       "flavor_text": "A two-turn attack.\nBlades of wind hit the\nfoe on the second\nturn. It has a high\ncritical-hit ratio.",
       "language": {
         "name": "en",
@@ -289,6 +716,72 @@
       "version_group": {
         "name": "platinum",
         "url": "/api/v2/version-group/9/"
+      }
+    },
+    {
+      "flavor_text": "かぜの　やいばをつくり　２ターンめにこうげきする。きゅうしょに　あたるかくりつが　たかい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "바람의 칼날을 만들어 2턴째에 공격한다. 급소에 맞을 확률이 높다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Attaque en 2 tours. Des lames de vent frappent l'ennemi au 2⒅ tour. Taux de critiques élevé.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die auf zwei Runden basiert. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Primer turno: prepara. Segundo turno: ataca. Suele ser crítico.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera un turbine al primo turno e attacca al secondo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
       }
     },
     {
@@ -303,10 +796,65 @@
       }
     },
     {
+      "flavor_text": "かぜの　やいばを　つくり２ターンめに　あいてを　こうげきする。きゅうしょに　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "바람의 칼날을 만들어 2턴째에 상대를 공격한다. 급소에 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
       "flavor_text": "Attaque en 2 tours.\nDes lames de vent frappent l’ennemi au\n2è tour. Taux de critiques élevé.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die über zwei Runden geht. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Primero se prepara y en el segundo turno ataca al oponente con ráfagas de viento cortante. Alta probabilidad de ser crítico.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera un turbine al primo turno e attacca al secondo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version_group": {
         "name": "black-white",
@@ -322,6 +870,61 @@
       "version_group": {
         "name": "black-white",
         "url": "/api/v2/version-group/11/"
+      }
+    },
+    {
+      "flavor_text": "かぜの　やいばを　つくり２ターンめに　あいてを　こうげきする。きゅうしょに　あたりやすい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "바람의 칼날을 만들어 2턴째에 상대를 공격한다. 급소에 맞기 쉽다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Eine Attacke, die über zwei Runden geht. Hohe Volltrefferquote.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Primero se prepara y en el segundo turno ataca al oponente con ráfagas de viento cortante. Alta probabilidad de ser crítico.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      }
+    },
+    {
+      "flavor_text": "Chi la usa genera un turbine al primo turno e attacca al secondo. Probabile brutto colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
       }
     },
     {
@@ -1016,6 +1619,127 @@
         "name": "sword-shield",
         "url": "/api/v2/version-group/20/"
       }
+    },
+    {
+      "flavor_text": "たくさんの風の刃をつくり相手を攻撃。急所に当たりやすい。攻撃するまで時間がかかる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "무수한 바람의 칼날을 만들어 상대를 공격한다. 급소에 맞기 쉽다. 공격하기까지 시간이 걸린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "製造出大量的風之刃攻擊對手。 容易擊中要害。 需要一些時間發動攻擊。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Le lanceur envoie des lames de vent qui frappent la cible. L’attaque prend un certain temps à se déclencher. Taux de critiques élevé.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Der Anwender greift das Ziel mit zahlreichen Klingen aus Wind an. Hohe Volltrefferquote. Der Angriff geschieht mit Verzögerung.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Ataca al objetivo con numerosas ráfagas de viento cortante. Este movimiento suele asestar un golpe crítico, pero requiere tiempo para ejecutarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Il Pokémon attacca il bersaglio generando molti turbini. Probabile brutto colpo. L’attacco richiede tempo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "The user attacks with numerous blades made of wind. This move has a heightened chance of landing a critical hit, but it takes some time to carry out.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "たくさんの風の刃をつくり相手を攻撃。急所に当たりやすい。攻撃するまで時間がかかる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "制造出大量风之刃攻击对手。 容易击中要害。 需要一定时间发动攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
+    },
+    {
+      "flavor_text": "Ataca al objetivo con numerosas ráfagas de viento cortante. Este movimiento suele resultar en un golpe crítico, pero requiere tiempo para ejecutarse.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      }
     }
   ],
   "learned_by_pokemon": [
@@ -1104,6 +1828,18 @@
       "url": "/api/v2/pokemon/158/"
     },
     {
+      "name": "feraligatr",
+      "url": "/api/v2/pokemon/160/"
+    },
+    {
+      "name": "crobat",
+      "url": "/api/v2/pokemon/169/"
+    },
+    {
+      "name": "umbreon",
+      "url": "/api/v2/pokemon/197/"
+    },
+    {
       "name": "girafarig",
       "url": "/api/v2/pokemon/203/"
     },
@@ -1116,8 +1852,20 @@
       "url": "/api/v2/pokemon/212/"
     },
     {
+      "name": "delibird",
+      "url": "/api/v2/pokemon/225/"
+    },
+    {
+      "name": "skarmory",
+      "url": "/api/v2/pokemon/227/"
+    },
+    {
       "name": "treecko",
       "url": "/api/v2/pokemon/252/"
+    },
+    {
+      "name": "sceptile",
+      "url": "/api/v2/pokemon/254/"
     },
     {
       "name": "seedot",
@@ -1128,8 +1876,16 @@
       "url": "/api/v2/pokemon/274/"
     },
     {
+      "name": "manectric",
+      "url": "/api/v2/pokemon/310/"
+    },
+    {
       "name": "zangoose",
       "url": "/api/v2/pokemon/335/"
+    },
+    {
+      "name": "banette",
+      "url": "/api/v2/pokemon/354/"
     },
     {
       "name": "tropius",
@@ -1140,12 +1896,40 @@
       "url": "/api/v2/pokemon/359/"
     },
     {
+      "name": "latias",
+      "url": "/api/v2/pokemon/380/"
+    },
+    {
+      "name": "latios",
+      "url": "/api/v2/pokemon/381/"
+    },
+    {
+      "name": "staraptor",
+      "url": "/api/v2/pokemon/398/"
+    },
+    {
+      "name": "roserade",
+      "url": "/api/v2/pokemon/407/"
+    },
+    {
       "name": "buizel",
       "url": "/api/v2/pokemon/418/"
     },
     {
       "name": "floatzel",
       "url": "/api/v2/pokemon/419/"
+    },
+    {
+      "name": "garchomp",
+      "url": "/api/v2/pokemon/445/"
+    },
+    {
+      "name": "gallade",
+      "url": "/api/v2/pokemon/475/"
+    },
+    {
+      "name": "darkrai",
+      "url": "/api/v2/pokemon/491/"
     },
     {
       "name": "pidove",
@@ -1164,8 +1948,20 @@
       "url": "/api/v2/pokemon/540/"
     },
     {
+      "name": "emolga",
+      "url": "/api/v2/pokemon/587/"
+    },
+    {
       "name": "axew",
       "url": "/api/v2/pokemon/610/"
+    },
+    {
+      "name": "delphox",
+      "url": "/api/v2/pokemon/655/"
+    },
+    {
+      "name": "greninja",
+      "url": "/api/v2/pokemon/658/"
     },
     {
       "name": "fletchling",
@@ -1178,6 +1974,14 @@
     {
       "name": "talonflame",
       "url": "/api/v2/pokemon/663/"
+    },
+    {
+      "name": "doublade",
+      "url": "/api/v2/pokemon/680/"
+    },
+    {
+      "name": "aegislash-shield",
+      "url": "/api/v2/pokemon/681/"
     },
     {
       "name": "helioptile",
@@ -1212,16 +2016,168 @@
       "url": "/api/v2/pokemon/780/"
     },
     {
+      "name": "zeraora",
+      "url": "/api/v2/pokemon/807/"
+    },
+    {
+      "name": "rookidee",
+      "url": "/api/v2/pokemon/821/"
+    },
+    {
+      "name": "corvisquire",
+      "url": "/api/v2/pokemon/822/"
+    },
+    {
+      "name": "corviknight",
+      "url": "/api/v2/pokemon/823/"
+    },
+    {
+      "name": "nickit",
+      "url": "/api/v2/pokemon/827/"
+    },
+    {
+      "name": "thievul",
+      "url": "/api/v2/pokemon/828/"
+    },
+    {
+      "name": "sirfetchd",
+      "url": "/api/v2/pokemon/865/"
+    },
+    {
+      "name": "indeedee-male",
+      "url": "/api/v2/pokemon/876/"
+    },
+    {
+      "name": "kleavor",
+      "url": "/api/v2/pokemon/900/"
+    },
+    {
+      "name": "ceruledge",
+      "url": "/api/v2/pokemon/937/"
+    },
+    {
+      "name": "grafaiai",
+      "url": "/api/v2/pokemon/945/"
+    },
+    {
+      "name": "tatsugiri-curly",
+      "url": "/api/v2/pokemon/978/"
+    },
+    {
+      "name": "aegislash-blade",
+      "url": "/api/v2/pokemon/10026/"
+    },
+    {
       "name": "scizor-mega",
       "url": "/api/v2/pokemon/10046/"
+    },
+    {
+      "name": "manectric-mega",
+      "url": "/api/v2/pokemon/10055/"
+    },
+    {
+      "name": "banette-mega",
+      "url": "/api/v2/pokemon/10056/"
     },
     {
       "name": "absol-mega",
       "url": "/api/v2/pokemon/10057/"
     },
     {
+      "name": "garchomp-mega",
+      "url": "/api/v2/pokemon/10058/"
+    },
+    {
+      "name": "latias-mega",
+      "url": "/api/v2/pokemon/10062/"
+    },
+    {
+      "name": "latios-mega",
+      "url": "/api/v2/pokemon/10063/"
+    },
+    {
+      "name": "sceptile-mega",
+      "url": "/api/v2/pokemon/10065/"
+    },
+    {
+      "name": "gallade-mega",
+      "url": "/api/v2/pokemon/10068/"
+    },
+    {
       "name": "pidgeot-mega",
       "url": "/api/v2/pokemon/10073/"
+    },
+    {
+      "name": "greninja-battle-bond",
+      "url": "/api/v2/pokemon/10116/"
+    },
+    {
+      "name": "farfetchd-galar",
+      "url": "/api/v2/pokemon/10166/"
+    },
+    {
+      "name": "tatsugiri-droopy",
+      "url": "/api/v2/pokemon/10258/"
+    },
+    {
+      "name": "tatsugiri-stretchy",
+      "url": "/api/v2/pokemon/10259/"
+    },
+    {
+      "name": "dragonite-mega",
+      "url": "/api/v2/pokemon/10281/"
+    },
+    {
+      "name": "feraligatr-mega",
+      "url": "/api/v2/pokemon/10283/"
+    },
+    {
+      "name": "skarmory-mega",
+      "url": "/api/v2/pokemon/10284/"
+    },
+    {
+      "name": "delphox-mega",
+      "url": "/api/v2/pokemon/10293/"
+    },
+    {
+      "name": "greninja-mega",
+      "url": "/api/v2/pokemon/10294/"
+    },
+    {
+      "name": "drampa-mega",
+      "url": "/api/v2/pokemon/10302/"
+    },
+    {
+      "name": "absol-mega-z",
+      "url": "/api/v2/pokemon/10307/"
+    },
+    {
+      "name": "staraptor-mega",
+      "url": "/api/v2/pokemon/10308/"
+    },
+    {
+      "name": "garchomp-mega-z",
+      "url": "/api/v2/pokemon/10309/"
+    },
+    {
+      "name": "darkrai-mega",
+      "url": "/api/v2/pokemon/10312/"
+    },
+    {
+      "name": "zeraora-mega",
+      "url": "/api/v2/pokemon/10319/"
+    },
+    {
+      "name": "tatsugiri-curly-mega",
+      "url": "/api/v2/pokemon/10322/"
+    },
+    {
+      "name": "tatsugiri-droopy-mega",
+      "url": "/api/v2/pokemon/10323/"
+    },
+    {
+      "name": "tatsugiri-stretchy-mega",
+      "url": "/api/v2/pokemon/10324/"
     }
   ]
 }

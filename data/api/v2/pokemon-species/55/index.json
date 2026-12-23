@@ -317,6 +317,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "てのひらが　みずかきに　なっていておよぐのが　とくい。みずうみなどでゆうがな　すがたが　みかけられる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Il nage avec élégance le long des côtes. Il est souvent confondu avec le monstre japonais: Kappa.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Man findet dieses POKéMON meist in Küstengewässern. Viele verwechseln es mit Kappa, einem Monster.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser visto nadando elegante por los lagos. Es confundido con el monstruo japonés, Kappa",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Visto spesso nuo- tare nei laghi elegantemente, è a volte confuso con Kappa, mostro giapponese.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "Often seen swim­\nming elegantly by\nlake shores. It\fis often mistaken\nfor the Japanese\nmonster, Kappa.",
       "language": {
         "name": "en",
@@ -325,6 +380,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "ゆうがた　みずうみの　ほとりをかれいに　およぐ　すがたをカッパと　まちがえる　ひとがいる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Il nage avec élégance le long des côtes. Il est souvent confondu avec le monstre japonais: Kappa.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Man findet dieses POKéMON meist in Küstengewässern. Viele verwechseln es mit Kappa, einem Monster.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser visto nadando elegante por los lagos. Es confundido con el monstruo japonés, Kappa",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Visto spesso nuo- tare nei laghi elegantemente, è a volte confuso con Kappa, mostro giapponese.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -339,6 +449,61 @@
       }
     },
     {
+      "flavor_text": "すらりとした　ながい　てあしとはったつした　おおきな　みずかきでみずうみを　ゆうがに　およぐ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Ses membres fins et longs sont terminés par des nageoires qui lui permettent de nager élégamment.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Dank seiner großen Schwimmflossen ist dieses in Seen lebende POKéMON ein hervorragender Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Sus delgados y largos miembros acaban en anchas aletas. Las usan para nadar en los lagos",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "I suoi arti lunghi e sottili terminano in zampe palmate. Nuota elegante nei laghi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "Its slim and long\nlimbs end in broad\nflippers. They\fare used for swim­\nming gracefully\nin lakes.",
       "language": {
         "name": "en",
@@ -347,6 +512,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "みずかきのついた　ながい　てあしをつかい　ぜんりょくで　およぎだすとなぜか　ひたいがひかりかがやく",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "물갈퀴가 있는 긴 손발을 사용하여 전력으로 헤엄치면 어떤 이유인지 이마에서 빛이 난다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Quand il nage à vitesse maximale grâce à ses pattespalmées, son front émet une lueur étrange.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es mit seinen Flossen schnell durch dasWasser schwimmt, beginnt seine Stirn zu glühen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Cuando nada a toda velocidad usando sus palmeadasextremidades, su frente comienza a brillar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Quando nuota a tutta velocità con i suoi lunghi artipalmati, la fronte gli diventa incandescente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -361,6 +592,72 @@
       }
     },
     {
+      "flavor_text": "ゆうぐれ　みずべにすがたをみせる。ひたいがあやしく　ひかるときじんつうりきをつかいこなすという",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "해질 무렵 강가에 모습을 나타낸다 이마가 이상하게 빛날 때 신통력을 발휘한다고 전해진다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il apparaît dans les étendues d'eau au crépuscule. Sison front brille, il se sert de sa télékinésie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es taucht bei Son- nenuntergang am Wasser auf. Leuch-tet seine Stirn, setzt es telekine- tische Kräfte ein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Aparece en ríos al anochecer. Puede usar poderestelekinéticos si su frente brilla misteriosamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Appare presso i corsi d'acqua col buio. Acquistapoteri cinetici se la sua fronte è incandescente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "It appears by\nwaterways at dusk.\nIt may use tele­\fkinetic powers if\nits forehead glows\nmysteriously.",
       "language": {
         "name": "en",
@@ -369,6 +666,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "ながれのしずかな　かわやみずうみをこのんでいる。およぐ　すがたはとても　ゆうが",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Il nage avec une grande grâce le long des lacs oudes rivières calmes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Es schwimmt ele- gant durch stille, langsame Flüsseund Seen, weil es sich dort gerne aufhält.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Nada con elegancia por las tranquilas aguas de ríos ylagos, donde se siente como pez en el agua.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "La sua passione è nuotare con grazia nelle placide,lente acque dei laghi e dei corsi d'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -383,6 +735,61 @@
       }
     },
     {
+      "flavor_text": "てあしの　みずかきと　りゅうせんけいの　からだがすいちゅうで　おそるべき　スピードを　うみだす。きんメダリスト　よりも　だんぜん　はやいぞ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Les pattes avant et arrière palmées et le corps aérodynamique d'AKWAKWAK lui donnent une vitesse effrayante. Ce POKéMON est bien plus rapide que les plus grands champions de natation.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Die schwimmhäutigen Flossen an seinen Vorder- und Hinterbeinen und der stromlinienförmige Körper machen ENTORON unheimlich schnell. Dieses POKéMON ist auf jeden Fall schneller als die meisten Hochleistungsschwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "GOLDUCK alcanza una velocidad de vértigo gracias a las aletas palmípedas de las extremidades y a la forma aerodinámica de su cuerpo. Realmente, la velocidad de este POKéMON supera la de cualquier nadador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Le zampe anteriori e posteriori a pinna dotate di membrana interdigitale e il corpo longilineo di GOLDUCK gli conferiscono una velocità incre- dibile. Infatti è molto più veloce dei più esperti nuotatori umani.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "The webbed flippers on its forelegs and\nhind legs and the streamlined body of\nGOLDUCK give it frightening speed.\fThis POKéMON is definitely much faster\nthan even the most athletic swimmer.",
       "language": {
         "name": "en",
@@ -391,6 +798,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "およぐ　スピードは　ポケモンじゅうで　いちばん。あらしで　おおあれの　うみでも　へっちゃら。なんぱせんから　ひとを　たすける　ことも　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "AKWAKWAK est le POKéMON qui nage le plus vite. Il nage sans se fatiguer, même lorsque la mer est agitée. Il sauve parfois des gens coincés dans les navires bloqués en haute mer.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "ENTORON ist der schnellste Schwimmer von allen POKéMON. Es schwimmt mit Leichtigkeit auch durch eine raue, stürmische See. Manchmal rettet es Menschen, die in Seenot geraten sind und auf dem Meer treiben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "GOLDUCK es el nadador más rápido de los POKéMON. Además nada sin esfuerzo hasta en aguas turbulentas en plena tormenta. En ocasiones, ha rescatado a náufragos en alta mar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "GOLDUCK è il più veloce nuotatore tra tutti i POKéMON. Nuota senza fatica anche nel mare agitato e tempestoso. Talvolta salva naufraghi dai relitti affondati in alto mare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -405,6 +867,61 @@
       }
     },
     {
+      "flavor_text": "およぎが　とくいな　ゴルダックは　すいえいせんしゅの　とっくんに　つきあう　ことも　ある。ひたいが　かがやくとき　じんつうりきを　つかう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il nage si bien qu'il rejoint souvent des nageurs professionnels à l'entraînement. Il utilise ses pouvoirs psychiques quand la lumière sur son front s'allume.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "ENTORON ist ein exzellenter Schwimmer. Es trainiert gelegentlich mit Profischwimmern. Seine Stirn glüht, wenn es Psykräfte einsetzt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es un experto nadador. A veces, se entrena con nadadores profesionales. Cuando le brilla la frente, utiliza poderes psíquicos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "GOLDUCK è un nuotatore provetto e a volte si allena con altri professionisti. Se la fronte si illumina, significa che sta usando i suoi poteri psichici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "A GOLDUCK is an adept swimmer.\nIt sometimes joins competitive swimmers\nin training. It uses psychic powers when\nits forehead shimmers with light.",
       "language": {
         "name": "en",
@@ -413,6 +930,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "てのひらが　みずかきに　なっていておよぐのが　とくい。みずうみなどでゆうがな　すがたが　みかけられる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ses pattes arrières palmées font de ce POKéMON un excellent nageur. On peut souvent le voir nager élégamment dans les lacs.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Seine Vorderbeine besitzen Schwimm- häute, um es perfekt ans Wasser an- zupassen. Daher schwimmt es elegant in Flüssen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Las patas traseras palmípedas le permiten nadar. Es común verlo chapotear con estilo en lagos y otras zonas acuáticas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Le zampe anteriori palmate ne fanno un elegante nuotatore, che si può incontrare nei laghi e in altri specchi d'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -427,6 +999,61 @@
       }
     },
     {
+      "flavor_text": "ゆうがた　みずうみの　ほとりをかれいに　およぐ　すがたをカッパと　まちがえる　ひとがいる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il nage avec élégance le long des côtes. On le confond souvent avec Kappa, le monstre japonais.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Man findet dieses POKéMON meist in Küstengewässern. Viele verwechseln es mit Kappa, einem Monster.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser visto nadando de forma elegante por los lagos. Es confundido con el monstruo japonés, Kappa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Visto spesso nuotare nei laghi elegantemente, è a volte confuso con Kappa, mostro giapponese.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "Often seen swimming elegantly by\nlakeshores. It is often mistaken for the\nJapanese monster Kappa.",
       "language": {
         "name": "en",
@@ -435,6 +1062,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "みずうみに　すむ　ポケモン。およぐ　スピードは　オリンピックのきんメダリストよりも　はやい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "호수에 사는 포켓몬이다. 헤엄치는 스피드는 올림픽 금메달리스트보다도 빠르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Un habitant des lacs. Il nage plus vite qu'un champion humain de natation.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon lebt in Seen. Es schwimmt schneller als der schnellste menschliche Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon vive en lagos. En el agua es más rápido que cualquier nadador profesional.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Un Pokémon che vive nei laghi. Nuota più velocemente di un campione di nuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -449,6 +1142,72 @@
       }
     },
     {
+      "flavor_text": "はったつした　てあしの　みずかきがおそるべき　スピードを　うみだす。ポケモンいち　およぎが　とくい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "발달한 손발의 물갈퀴가 무서울만큼의 스피드를 낸다. 포켓몬 중 헤엄을 제일 잘 친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Fend les eaux grâce aux nageoires de ses membres très développés. Le meilleur nageur parmi les Pokémon.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Dank seiner Flossen kann es in atemberaubender Geschwindigkeit schwimmen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a las aletas de sus extremidades, es el mejor nadador de todos los Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Nuota a velocità incredibile grazie alle poderose zampe palmate. È il miglior nuotatore fra i Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "The flippers of its well-developed\nlimbs give it shocking speed. It is\nthe best swimmer among Pokémon.",
       "language": {
         "name": "en",
@@ -457,6 +1216,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "みずうみに　すむ　ポケモン。およぐ　スピードは　オリンピックのきんメダリストよりも　はやい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "호수에 사는 포켓몬이다. 헤엄치는 스피드는 올림픽 금메달리스트보다도 빠르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Un habitant des lacs. Il nage plus vite qu'un champion humain de natation.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon lebt in Seen. Es schwimmt schneller als der schnellste menschliche Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon vive en lagos. En el agua es más rápido que cualquier nadador profesional.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Un Pokémon che vive nei laghi. Nuota più velocemente di un campione di nuoto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -471,6 +1296,72 @@
       }
     },
     {
+      "flavor_text": "みずかきのついた　ながい　てあしをつかい　ぜんりょくで　およぎだすとなぜか　ひたいが　ひかりかがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "물갈퀴가 달린 긴 손발을 써서 전력으로 헤엄치면 왠지 이마에서 빛이 반짝인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Quand il nage à vitesse maximale grâce à ses pattes palmées, son front émet une lueur étrange.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es mit seinen Flossen schnell durch das Wasser schwimmt, beginnt seine Stirn zu glühen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Cuando nada a toda velocidad usando sus palmeadas extremidades, su frente comienza a brillar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Quando nuota a tutta velocità con i suoi lunghi arti palmati, la fronte gli diventa incandescente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "When it swims at full speed using\nits long, webbed limbs, its forehead\nsomehow begins to glow.",
       "language": {
         "name": "en",
@@ -479,6 +1370,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "ゆうぐれ　みずべに　すがたをみせる。ひたいが　あやしく　ひかるときじんつうりきを　つかいこなすという。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "해질 무렵 강가에 모습을 나타낸다. 이마가 이상하게 빛날 때 신통력을 발휘한다고 전해진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il apparaît dans les étendues d'eau au crépuscule. Si son front brille, il se sert de sa télékinésie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es taucht bei Sonnenuntergang am Wasser auf. Leuchtet seine Stirn, setzt es telekinetische Kräfte ein.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Aparece en ríos al anochecer. Puede usar poderes telequinéticos si su frente brilla misteriosamente.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Appare presso i corsi d'acqua col buio. Acquisisce poteri telecinetici se la sua fronte diventa incandescente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -493,10 +1450,65 @@
       }
     },
     {
+      "flavor_text": "てのひらの　はったつした　みずかきをつかって　ダイナミックに　そしてゆうがに　およぐ　すがたをみかける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "손바닥의 발달한 물갈퀴를 써서 다이내믹하게, 그리고 품위있게 헤엄치는 모습을 볼 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Die gut ausgeprägten Flossen ermöglichen einen sowohl eleganten als auch dynamischen Schwimmstil.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Sus desarrolladas extremidades y aletas le permiten nadar de forma elegante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Grazie alle sue poderose zampe palmate, nuota velocemente e con eleganza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -515,10 +1527,65 @@
       }
     },
     {
+      "flavor_text": "てのひらの　はったつした　みずかきをつかって　ダイナミックに　そしてゆうがに　およぐ　すがたをみかける。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "손바닥의 발달한 물갈퀴를 써서 다이내믹하게, 그리고 품위있게 헤엄치는 모습을 볼 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Ses membres palmés et son corps\nparfaitement adapté font de lui\nun nageur exceptionnel.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Die gut ausgeprägten Flossen ermöglichen einen sowohl eleganten als auch dynamischen Schwimmstil.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Sus desarrolladas extremidades y aletas le permiten nadar de forma elegante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Grazie alle sue poderose zampe palmate, nuota velocemente e con eleganza.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -534,6 +1601,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ひたいが　あやしく　かがやくときゴルダックは　もてる　ちからを１００パーセント　はっき　できる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "이마가 수상하게 빛날 때 골덕은 가지고 있는 힘을 100퍼센트 발휘할 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Beginnt seine Stirn unheilvoll zu leuchten, bedeutet dies, dass es nun seine volle Macht entfesseln kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Cuando su frente emite un brillo misterioso, es capaz de utilizar su poder al máximo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Quando la fronte emette una strana luce, può usare i suoi poteri al cento per cento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -545,6 +1667,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ひたいが　あやしく　かがやくときゴルダックは　もてる　ちからを１００パーセント　はっき　できる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "이마가 수상하게 빛날 때 골덕은 가지고 있는 힘을 100퍼센트 발휘할 수 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Beginnt seine Stirn unheilvoll zu leuchten, bedeutet dies, dass es nun seine volle Macht entfesseln kann.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Cuando su frente emite un brillo misterioso, es capaz de utilizar su poder al máximo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Quando la fronte emette una strana luce, può usare i suoi poteri al cento per cento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1923,7 +3100,326 @@
       }
     },
     {
-      "flavor_text": "Its body is strong, and it has webbing on its hands and feet.\nGolduck can swim easily through rough seas, clawing its way\nthrough the high waves.",
+      "flavor_text": "みずうみに　すむ　ポケモン。およぐ　スピードは　せかいレベルのすいえいせんしゅよりも　はやい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "호수에 사는 포켓몬이다. 헤엄치는 스피드는 내로라하는 수영 선수보다도 빠르다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "棲息在湖裡的寶可夢。游泳的速度比世界級的游泳選手還要快。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon vit dans des lacs. Il nage plus vite qu’un champion du monde de natation.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon lebt in Seen. Im Wasser kann es sich schneller fortbewegen als ein Weltklasseschwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon vive en lagos. Ni el más destacado campeón de natación puede igualar su velocidad de nado.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Un Pokémon che vive nei laghi. Nuota più velocemente di un atleta di livello internazionale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "This Pokémon lives in lakes. It swims faster than any world-class swimmer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "湖に　住む　ポケモン。泳ぐ　スピードは　世界レベルの水泳選手よりも　速い。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "栖息在湖里的宝可梦。游泳速度快过世界级的游泳运动员。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon vive en lagos. Ni el más destacado campeón de natación puede igualar su velocidad de nado.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "はったつした　てあしの　みずかきがおそるべき　スピードを　うみだす。ポケモンいち　およぎが　とくい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "발달한 손발의 물갈퀴가 무서울 만큼의 스피드를 낸다. 포켓몬 중 헤엄을 제일 잘 친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "手腳上的水蹼功能發達，讓牠在游泳時能發揮出驚人的速度。是最擅長游泳的寶可夢。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ses nageoires très développées lui permettent d’atteindre une vitesse incroyable. C’est le Pokémon qui nage le mieux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Dank der Schwimmhäute an seinen ausgeprägten Extremitäten erreicht es ein rasantes Tempo. Es gilt als bester Schwimmer unter den Pokémon.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "La membrana interdigital de sus extremidades le confiere una velocidad increíble que lo convierte en el mejor nadador entre los Pokémon.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Nuota a velocità incredibile grazie alle poderose zampe palmate. È il miglior nuotatore fra tutti i Pokémon.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "The flippers of its well-developed limbs give it shocking speed. It is the best swimmer among Pokémon.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "発達した　手足の　水かきが恐るべき　スピードを　生みだす。ポケモンいち　泳ぎが　得意。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "手脚上发达的蹼赐予了它惊人的速度。是最擅长游泳的宝可梦。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "La membrana interdigital de sus extremidades le confiere una velocidad increíble que lo convierte en el mejor nadador entre los Pokémon.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "肉体　頑健なりて　両手足に　水掻き有す。　荒れすさぶ海を　物ともせず高波を　掻き分け　悠々と　泳ぎたり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "강건한 육체에 양 손발에 물갈퀴가 있다. 거친 바다에도 아랑곳하지 않고 높은 파도를 가르며 유유히 헤엄친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "軀體強健，且手腳皆生有蹼，因此得以不懼洶湧波濤，在海中破浪悠游。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "De constitution robuste, il use de ses membres palmés pour sillonner les mers tumultueuses, fendant les hautes vagues sans la moindre difficulté.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Es hat einen robusten Körper mit Schwimmhäuten an den Vorder- und Hinterbeinen. Dadurch kann es problemlos in stürmischer See schwimmen und selbst hohem Wellengang trotzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Su excelente condición física y las aletas de las extremidades le permiten abrirse paso a través de olas gigantescas y nadar por mares embravecidos sin esfuerzo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il corpo vigoroso e le membrane degli arti fanno di lui un magistrale natatore capace di avanzare imperturbato tra i cavalloni dei mari in burrasca.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Its body is strong, and it has webbing on its hands and feet. Golduck can swim easily through rough seas, clawing its way through the high waves.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1931,6 +3427,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "肉体　頑健なりて　両手足に　水掻き有す。　荒れすさぶ海を　物ともせず高波を　掻き分け　悠々と　泳ぎたり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "躯体强健，且手脚皆生有蹼，因此得以不惧汹涌波涛，在海中破浪悠游。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Su excelente condición física y las aletas de las extremidades le permiten abrirse paso a través de olas gigantescas y nadar por mares embravecidos sin esfuerzo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "みずかきのついた　ながい　てあしをつかい　ぜんりょくで　およぎだすとなぜか　ひたいが　ひかりかがやく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "물갈퀴가 달린 긴 손발을 써서 전력으로 헤엄치면 왠지 이마에서 빛이 반짝인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "當牠用帶有水蹼的修長手腳全力游泳時，不知為何額頭會閃閃發光。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Quand il nage à vitesse maximale grâce à ses pattes palmées, son front se met à luire pour une raison inconnue.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es mit den Schwimmflossen an seinen langen Gliedmaßen schnell durchs Wasser schwimmt, beginnt seine Stirn zu glühen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Cuando nada a toda velocidad usando sus largas extremidades palmeadas, su frente comienza a brillar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Quando nuota a tutta velocità con i suoi lunghi arti palmati, la fronte gli si illumina.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "When it swims at full speed using its long, webbed limbs, its forehead somehow begins to glow.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "水かきのついた　長い　手足を使い　全力で　泳ぎだすとなぜか　額が　光り輝く。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "当它靠着带有蹼的修长手脚全力游泳时，不知为何额头会闪闪发光。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Cuando nada a toda velocidad usando sus largas extremidades palmeadas, su frente comienza a brillar.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ながれの　しずかな　かわやみずうみを　このんでいる。およぐ　すがたは　とても　ゆうが。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "잔잔하게 흐르는 강이나 호수를 좋아한다. 헤엄치는 모습이 아주 우아하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "喜歡水流平穩的河川和湖泊。泳姿相當地優雅。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il nage avec une grande grâce dans les eaux des lacs ou des rivières calmes, qu’il apprécie tout particulièrement.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Entoron mag stille, langsam fließende Flüsse und Seen. Es ist ein sehr anmutiger Schwimmer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Nada con elegancia por las tranquilas aguas de ríos y lagos, donde se siente como pez en el agua.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Predilige i laghi e i corsi d’acqua dalla corrente placida. Quando nuota è molto aggraziato.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It swims gracefully along on the quiet, slow- moving rivers and lakes of which it is so fond.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "流れの　静かな　川や湖を　好んでいる。泳ぐ　姿は　とても　優雅。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "喜欢水流平稳的河川与湖泊。它游泳的姿态非常优雅。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Nada con elegancia por las tranquilas aguas de ríos y lagos, donde se siente como pez en el agua.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

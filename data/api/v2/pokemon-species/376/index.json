@@ -236,6 +236,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "４つの　のうみそは　スーパーコンピュータよりもはやく　むずかしい　けいさんの　こたえを　だす。４ほんあしを　おりたたみ　くうちゅうに　うかぶ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "METALOSSE dispose de quatre cerveaux. Combinés, ces cerveaux peuvent effectuer des calculs très complexes plus vite qu'un ordinateur. Ce POKéMON peut flotter dans l'air en repliant ses jambes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS hat insgesamt vier Gehirne. Diese können schwierige Berechnungen schneller lösen als ein Supercomputer. Dieses POKéMON kann durch die Lüfte schweben, indem es seine vier Beine einklappt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS tiene cuatro cerebros en total que, combinados, son capaces de resolver cálculos complicados más rápido que el mejor ordenador que haya. METAGROSS puede flotar en el aire si mete las patas hacia adentro.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS è dotato in tutto di quattro cervelli, che combinati assieme riescono a risolvere difficili calcoli più rapidamente di un supercomputer. Riesce a fluttuare nell'aria facendo rientrare le quattro zampe.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "METAGROSS has four brains in total.\nCombined, the four brains can breeze\nthrough difficult calculations faster\fthan a supercomputer.\nThis POKéMON can float in the air by\ntucking in its four legs.",
       "language": {
         "name": "en",
@@ -244,6 +299,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "２ひきの　メタングが　がったいした　すがた。きょたいで　えものを　おさえつけながらおなかに　ある　おおきな　くちで　たべるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "METALOSSE est le résultat de la fusion de deux METANG. Lorsqu'il chasse, ce POKéMON bloque sa proie au sol, sous son corps massif. Il mange ensuite la victime impuissante avec son énorme bouche, ouverte sur son estomac.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS ist aus der Verschmelzung zweier METANG hervorgegangen. Auf der Jagd drückt es seine Beute mit seinem massigen Körper zu Boden. Dann frisst es sein hilfloses Opfer auf.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS es el resultado de la fusión de dos METANG. Cuando caza, acorrala a su presa, sujetándola contra el suelo con el cuerpo. Después, devora a la víctima indefensa con la gran boca del estómago.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS è il risultato della fusione di due METANG. In caccia questo POKéMON blocca la preda al suolo con il proprio corpo massiccio. Poi divora la vittima indifesa con la grande bocca dello stomaco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -258,6 +368,61 @@
       }
     },
     {
+      "flavor_text": "ふくざつな　しんけい　ネットワークで　むすばれた４つの　のうみそを　もつ　メタグロスはスーパーコンピュータよりも　あたまが　いい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Les quatre cerveaux de METALOSSE sont reliés par un réseau neuronal complexe. Ce POKéMON est plus intelligent qu'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS hat vier Gehirne, die über ein neurales Netzwerk miteinander verbunden sind. Das Ergebnis der Integrierung ist, dass es schlauer als ein Superrechner ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS tiene cuatro cerebros unidos por una compleja red neuronal. Esta integración hace que sea más inteligente que un ordenador de última generación.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "METAGROSS possiede quattro cervelli collegati fra di loro da una complessa rete neurale. Il risultato è un POKéMON più intelligente di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "METAGROSS has four brains that are joined\nby a complex neural network. As a result of\nintegration, this POKéMON is smarter than\na supercomputer.",
       "language": {
         "name": "en",
@@ -266,6 +431,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "２ひきの　メタングが　がったい。４つの　のうは　スーパーコンピュータよりも　すぐれていると　いわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il résulte de la fusion de deux METANG. On raconte que ses quatre cerveaux sont plus performants qu'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es entsteht, wenn zwei METANG verschmelzen. Man sagt, dass es mit seinen vier Gehirnen sogar einem Supercomputer überlegen wäre.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Está compuesto por dos METANG fusionados. Tiene cuatro cerebros que superan en capacidad al mejor de los ordenadores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due METANG. Si stima che i suoi quattro cervelli siano più potenti di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -280,6 +500,61 @@
       }
     },
     {
+      "flavor_text": "２ひきの　メタングが　がったい。４つの　のうは　スーパーコンピュータよりも　すぐれていると　いわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il résulte de la fusion de deux METANG. On raconte que ses quatre cerveaux sont plus performants qu'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es entsteht, wenn zwei METANG verschmelzen. Man sagt, dass es mit seinen vier Gehirnen sogar einem Supercomputer überlegen wäre.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Está compuesto por dos METANG fusionados. Tiene cuatro cerebros que superan en capacidad al mejor de los ordenadores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due METANG. Si stima che i suoi quattro cervelli siano più potenti di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "It is formed by two METANG fusing.\nIts four brains are said to be superior\nto a supercomputer.",
       "language": {
         "name": "en",
@@ -288,6 +563,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs METANG. Ses quatre cerveaux en font l'égal d'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Mehrere METANG bilden dieses PKMN. Mit seinen 4 Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios METANG. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due METANG. Ha quattro cervelli e l'intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -302,6 +643,72 @@
       }
     },
     {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs METANG. Ses quatre cerveaux en font l'égal d'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Mehrere METANG bilden dieses PKMN. Mit seinen 4 Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios METANG. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due METANG. Ha quattro cervelli e l'intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "METANG combined to form it.\nWith four brains, it has the\nintelligence of a supercomputer.",
       "language": {
         "name": "en",
@@ -310,6 +717,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs METANG. Ses quatre cerveaux en font l'égal d'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Mehrere METANG bilden dieses PKMN. Mit seinen 4 Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios METANG. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due METANG. Ha quattro cervelli e l'intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -324,6 +797,72 @@
       }
     },
     {
+      "flavor_text": "４ほん　あしを　おりたたんで　とぶ。４つの　のうは　スーパーコンピュータよりも　すぐれていると　いわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "4개의 다리를 접어서 난다. 4개의 뇌는 슈퍼컴퓨터 보다 우수하다고 전해진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il vole en repliant ses 4 pattes. Ses 4 cerveaux sont plus performants qu'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Klappt es seine vier Beine ein, kann es fliegen. Seine vier Gehirne über- treffen sogar einen Supercomputer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Dicen que sus cuatro cerebros superan a cualquier ordenador. Flota plegando sus cuatro patas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Vola ripiegando i quattro arti. I suoi quattro cervelli eclissano anche le prestazioni di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It folds its four legs when flying.\nIts four brains are said to be\nsuperior to a supercomputer.",
       "language": {
         "name": "en",
@@ -332,6 +871,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "４ほん　あしを　おりたたんで　とぶ。４つの　のうは　スーパーコンピュータよりも　すぐれていると　いわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "4개의 다리를 접어서 난다. 4개의 뇌는 슈퍼컴퓨터 보다 우수하다고 전해진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il vole en repliant ses 4 pattes. Ses 4 cerveaux sont plus performants qu'un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Klappt es seine vier Beine ein, kann es fliegen. Seine vier Gehirne über- treffen sogar einen Supercomputer.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Dicen que sus cuatro cerebros superan a cualquier ordenador. Flota plegando sus cuatro patas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Vola ripiegando i quattro arti. I suoi quattro cervelli eclissano anche le prestazioni di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -346,10 +951,65 @@
       }
     },
     {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il est né de la fusion de plusieurs\nMétang. Ses quatre cerveaux en\nfont l’égal d’un superordinateur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Mehrere Metang bilden dieses Pokémon. Mit seinen vier Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due Metang. Ha quattro cervelli e l'intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -368,10 +1028,65 @@
       }
     },
     {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il est né de la fusion de plusieurs\nMétang. Ses quatre cerveaux en\nfont l’égal d’un superordinateur.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Mehrere Metang bilden dieses Pokémon. Mit seinen vier Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "È formato dalla fusione di due Metang. Ha quattro cervelli e l'intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -387,6 +1102,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "４つの　のうみそが　つらなりスーパーコンピューターより　すごいけいさんで　あいてを　ぶんせきする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "4개의 뇌가 연결되어 슈퍼컴퓨터보다 대단한 계산으로 상대를 분석한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Dank seiner vier vernetzten Hirne kann es Gegner besser als ein Supercomputer mit komplizierten Formeln analysieren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a sus cuatro cerebros, es más inteligente que un superordenador y analiza con precisión al enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Con l'incredibile velocità di calcolo dei suoi quattro cervelli analizza il nemico più rapidamente di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -398,6 +1168,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "４つの　のうみそが　つらなりスーパーコンピューターより　すごいけいさんで　あいてを　ぶんせきする。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "4개의 뇌가 연결되어 슈퍼컴퓨터보다 대단한 계산으로 상대를 분석한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Dank seiner vier vernetzten Hirne kann es Gegner besser als ein Supercomputer mit komplizierten Formeln analysieren.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a sus cuatro cerebros, es más inteligente que un superordenador y analiza con precisión al enemigo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Con l'incredibile velocità di calcolo dei suoi quattro cervelli analizza il nemico più rapidamente di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1531,6 +2356,611 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs Métang. Grâce à ses quatre cerveaux, son intelligence est équivalente à celle d’un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon hat sich aus mehreren Metang gebildet. Mit seinen vier Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Si è formato dalla fusione di più Metang. Ha quattro cervelli e l’intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Metang combined to form it. With four brains, it has the intelligence of a supercomputer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　合体して　生まれた。４つの　脳を　持つ　メタグロスはスーパーコンピュータ並みの　知能。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs Métang. Grâce à ses quatre cerveaux, son intelligence est équivalente à celle d’un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon hat sich aus mehreren Metang gebildet. Mit seinen vier Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Si è formato dalla fusione di più Metang. Ha quattro cervelli e l’intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Metang combined to form it. With four brains, it has the intelligence of a supercomputer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　合体して　生まれた。４つの　脳を　持つ　メタグロスはスーパーコンピュータ並みの　知能。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "４ほんあしを　おりたたんで　とぶ。４つの　のうは　スーパーコンピュータよりも　すぐれていると　いわれる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "4개의 다리를 접어서 난다. 4개의 뇌는 슈퍼컴퓨터보다 우수하다고 전해진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會收起４隻腳飛行。據說４個大腦比超級電腦更優秀。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il vole en repliant ses quatre pattes. On raconte que ses quatre cerveaux sont plus performants qu’un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es fliegt, sind seine vier Beine eingeklappt. Es heißt, seine vier Gehirne seien sogar einem Supercomputer überlegen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Dicen que sus cuatro cerebros superan a un superordenador. Vuela plegando las cuatro patas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Ripiega i quattro arti e si libra in volo. I suoi quattro cervelli sono più potenti persino di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It folds its four legs when flying. Its four brains are said to be superior to a supercomputer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "４本脚を　折りたたんで　飛ぶ。４つの　脳は　スーパーコンピュータよりも　優れていると　いわれる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "能收起４条腿飞行。它的４个头脑据说比超级计算机还优秀。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Dicen que sus cuatro cerebros superan a un superordenador. Vuela plegando las cuatro patas.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "４つの　ツメと　おおきな　からだでえものを　しっかり　おさえつけるとおなかの　はで　バリバリ　かじる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "4개의 발톱과 큰 몸집으로 먹이를 확실하게 누른 후 배의 이빨로 으드득 씹는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "用４隻爪子和龐大的身體牢牢地按住獵物後，用腹部的牙齒嚼食。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Grâce à ses quatre pattes griffues et son corps imposant, il immobilise ses victimes pour ensuite les broyer avec les dents situées sur son ventre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen vier Beinkrallen und dem massigen Körper drückt es seine Beute zu Boden und zerkaut sie dann mit seinen Zähnen am Bauch.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Con sus cuatro garras y su descomunal cuerpo aprisiona a sus presas para luego triturarlas con los dientes de la boca en su vientre.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Blocca la preda al suolo con le quattro zampe artigliate e il corpo massiccio, poi la divora con i denti sulla pancia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It firmly pins its prey using its four claws and large body. Then Metagross uses the mouth on its stomach to chew its prey to bits.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "４つの　ツメと　大きな　体で獲物を　しっかり　押さえつけるとお腹の　歯で　バリバリ　かじる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "用４只爪子和庞大的身体牢牢地按住猎物后，用腹部的牙齿嘎嘣嘎嘣地啃咬。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Con sus cuatro garras y su descomunal cuerpo aprisiona a sus presas para luego triturarlas con los dientes de la boca en su vientre.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　がったいして　うまれた。４つの　のうを　もつ　メタグロスはスーパーコンピュータなみの　ちのう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "메탕구가 합체해서 생겨났다. 4개의 뇌를 가진 메타그로스는 슈퍼컴퓨터 수준의 지능을 가졌다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Il est né de la fusion de plusieurs Métang. Grâce à ses quatre cerveaux, son intelligence est équivalente à celle d’un superordinateur.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon hat sich aus mehreren Metang gebildet. Mit seinen vier Gehirnen besitzt es die Intelligenz eines Supercomputers.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de un superordenador.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Si è formato dalla fusione di più Metang. Ha quattro cervelli e l’intelligenza di un supercomputer.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Metang combined to form it. With four brains, it has the intelligence of a supercomputer.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "メタングが　合体して　生まれた。４つの　脳を　持つ　メタグロスはスーパーコンピュータ並みの　知能。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Está formado por varios Metang. Con cuatro cerebros, tiene la inteligencia de una supercomputadora.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],

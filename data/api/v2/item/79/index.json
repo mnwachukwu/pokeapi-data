@@ -28,6 +28,61 @@
   ],
   "flavor_text_entries": [
     {
+      "text": "１００ぽ　すすむ　あいだよわい　ポケモンとそうぐう　しなくなる",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Repousse les [PKMN] sauvages faibles durant 100 pas.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde POKéMON ab.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele POKéMON salvajes débiles 100 pasos.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Allontana i POKéMON selvatici deboli per 100 passi.",
+      "version_group": {
+        "name": "ruby-sapphire",
+        "url": "/api/v2/version-group/5/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "Repels weak wild\nPOKéMON for 100\nsteps.",
       "version_group": {
         "name": "ruby-sapphire",
@@ -36,6 +91,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "１００ぽ　すすむ　あいだよわい　ポケモンとそうぐう　しなくなる",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Repousse les [PKMN] sauvages faibles durant 100 pas.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde POKéMON ab.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele POKéMON salvajes débiles 100 pasos.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Allontana i POKéMON selvatici deboli per 100 passi.",
+      "version_group": {
+        "name": "emerald",
+        "url": "/api/v2/version-group/6/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -50,6 +160,61 @@
       }
     },
     {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "Repousse les POKéMON sauvages faibles pendant 100 pas.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde POKéMON ab.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele POKéMON salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Allontana i POKéMON selvatici deboli per 100 passi.",
+      "version_group": {
+        "name": "firered-leafgreen",
+        "url": "/api/v2/version-group/7/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "Prevents weak wild POKéMON from\nappearing for 100 steps.",
       "version_group": {
         "name": "firered-leafgreen",
@@ -58,6 +223,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant 100 pas.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l'incontro con Pokémon selvatici deboli per 100 passi dopo l'utilizzo.",
+      "version_group": {
+        "name": "diamond-pearl",
+        "url": "/api/v2/version-group/8/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -72,6 +303,72 @@
       }
     },
     {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant 100 pas.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l'incontro con Pokémon selvatici deboli per 100 passi dopo l'utilizzo.",
+      "version_group": {
+        "name": "platinum",
+        "url": "/api/v2/version-group/9/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "An item that prevents weak wild\nPokémon from appearing for 100 steps\nafter its use.",
       "version_group": {
         "name": "platinum",
@@ -80,6 +377,72 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant 100 pas.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde Pokémon ab.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l'incontro con Pokémon selvatici deboli per 100 passi dopo l'utilizzo.",
+      "version_group": {
+        "name": "heartgold-soulsilver",
+        "url": "/api/v2/version-group/10/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -94,6 +457,28 @@
       }
     },
     {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
       "text": "Repousse les Pokémon sauvages\nfaibles pendant 100 pas.",
       "version_group": {
         "name": "black-white",
@@ -105,6 +490,39 @@
       }
     },
     {
+      "text": "Hält 100 Schritte lang schwache, wilde Pokémon ab.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l'incontro con i Pokémon selvatici deboli per 100 passi dopo l'utilizzo.",
+      "version_group": {
+        "name": "black-white",
+        "url": "/api/v2/version-group/11/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
       "text": "An item that prevents weak wild\nPokémon from appearing for 100 steps\nafter its use.",
       "version_group": {
         "name": "black-white",
@@ -113,6 +531,61 @@
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde Pokémon ab.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l'incontro con i Pokémon selvatici deboli per 100 passi dopo l'utilizzo.",
+      "version_group": {
+        "name": "black-2-white-2",
+        "url": "/api/v2/version-group/14/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       }
     },
     {
@@ -219,6 +692,105 @@
       "version_group": {
         "name": "x-y",
         "url": "/api/v2/version-group/15/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "１００ぽ　すすむ　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "100보 걸어가는 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant 100 pas.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält 100 Schritte lang schwache, wilde Pokémon ab.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita l’incontro con i Pokémon selvatici deboli per 100 passi dopo l’utilizzo.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "An item that prevents any low-level wild Pokémon from jumping out at you for 100 steps after its use.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "１００歩　進む　あいだ弱い　野生の　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos.",
+      "version_group": {
+        "name": "omega-ruby-alpha-sapphire",
+        "url": "/api/v2/version-group/16/"
       },
       "language": {
         "name": "es-419",
@@ -703,6 +1275,490 @@
       "version_group": {
         "name": "sword-shield",
         "url": "/api/v2/version-group/20/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "つかうと　すこしの　あいだ よわい　やせいの　ポケモンが まったく　でて　こなくなる。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "사용하면 잠시 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "使用後的短暫期間， 弱小的野生寶可夢變得 完全不會出現。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant un court moment.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält für kurze Zeit schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes débiles durante un corto período de tiempo.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita a chi lo usa di incontrare Pokémon selvatici deboli per un po’ di tempo.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "An item that prevents any low-level wild Pokémon from jumping out at you for a while.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "使うと　少しの　あいだ 弱い　野生の　ポケモンが まったく　でて　こなくなる。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "使用后，在较短的一段时间内， 弱小的野生宝可梦将完全不会出现。",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes débiles durante un corto período de tiempo.",
+      "version_group": {
+        "name": "brilliant-diamond-shining-pearl",
+        "url": "/api/v2/version-group/23/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "つかうと　すこしの　あいだよわい　やせいの　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "사용하면 잠시 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "使用後的短暫期間，弱小的野生寶可夢變得完全不會出現。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant un court moment.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält für kurze Zeit schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes débiles durante un corto período de tiempo.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita a chi lo usa di incontrare Pokémon selvatici deboli per un po’ di tempo.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "An item that prevents any low-level wild Pokémon from jumping out at you for a while.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "使うと　少しの　あいだ弱い　野生の　ポケモンがまったく　でて　こなくなる。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "使用后，在较短的一段时间内，弱小的野生宝可梦将完全不会出现。",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes débiles durante un corto período de tiempo.",
+      "version_group": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version-group/24/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "使うと　少しのあいだ弱い　野生のポケモンがまったく　出てこなくなる。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "사용하면 잠시 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "使用後的短暫期間，弱小的野生寶可夢變得完全不會出現。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant un court moment.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält für kurze Zeit schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes de nivel bajo durante un corto período de tiempo.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita a chi lo usa di incontrare Pokémon selvatici deboli per un po’ di tempo.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "An item that prevents low-level wild Pokémon from jumping out at you for a short time.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "使うと　少しのあいだ弱い　野生のポケモンがまったく　出てこなくなる。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "使用后，在较短的一段时间内，弱小的野生宝可梦将完全不会出现。",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes de nivel bajo durante un corto período de tiempo.",
+      "version_group": {
+        "name": "scarlet-violet",
+        "url": "/api/v2/version-group/25/"
+      },
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      }
+    },
+    {
+      "text": "使うと　少しのあいだ弱い　野生のポケモンがまったく　出てこなくなる。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      }
+    },
+    {
+      "text": "사용하면 잠시 동안 약한 야생 포켓몬이 전혀 나오지 않게 된다.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      }
+    },
+    {
+      "text": "使用後的短暫期間，弱小的野生寶可夢變得完全不會出現。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
+      "text": "Repousse les Pokémon sauvages faibles pendant un court moment.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      }
+    },
+    {
+      "text": "Hält für kurze Zeit schwache wilde Pokémon ab.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes de nivel bajo durante un corto período de tiempo.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      }
+    },
+    {
+      "text": "Strumento che evita a chi lo usa di incontrare Pokémon selvatici deboli per un po’ di tempo.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      }
+    },
+    {
+      "text": "An item that prevents low-level wild Pokémon from jumping out at you for a short time.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      }
+    },
+    {
+      "text": "使うと　少しのあいだ弱い　野生のポケモンがまったく　出てこなくなる。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "text": "使用后，在较短的一段时间内，弱小的野生宝可梦将完全不会出现。",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
+      },
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      }
+    },
+    {
+      "text": "Evita encuentros con Pokémon salvajes de nivel bajo durante un corto periodo.",
+      "version_group": {
+        "name": "legends-za",
+        "url": "/api/v2/version-group/30/"
       },
       "language": {
         "name": "es-419",

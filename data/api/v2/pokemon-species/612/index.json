@@ -193,10 +193,65 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "やさしい　せいかくだが　なわばりをあらす　ものには　ようしゃしない。てつを　きる　キバで　いどみかかる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "상냥한 성격이지만 영역을 어지럽히는 자는 용서하지 않는다. 철을 자르는 이빨로 덤벼든다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il est doux, mais ne pardonne pas à ceux\nqui viennent saccager son territoire.\nSes crocs peuvent découper de l’acier.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Hat eine eher sanfte Natur, doch bei Ein- dringlingen kennt es keine Gnade. Seine Stoßzähne durchbohren sogar Eisen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es gentil, pero no perdona a todo el que ose invadir su territorio. Su mayor baza son sus colmillos, que cortan el acero.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ha un carattere gentile, ma non perdona chi devasta il suo territorio. Le sue zanne possono tagliare l'acciaio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -215,10 +270,65 @@
       }
     },
     {
+      "flavor_text": "てっこつを　きりつけても　はこぼれしない　がんじょうな　キバを　もつ。かたい　よろいに　おおわれている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "철골을 두 동강 내도 상처 하나 안 나는 튼튼한 이빨을 가지고 있다. 단단한 갑옷에 덮여 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Ses crocs sont tellement puissants\nqu’ils peuvent découper l’acier sans\ns’émousser. Son armure est très solide.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es mit seinen robusten Hauern Stahl durchbohrt, bleiben diese unversehrt. Es ist von einem festen Panzer umgeben.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Sus colmillos no se quiebran ni aunque los hinque en un armazón de acero. Está protegido por una resistente armadura.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Ha forti zanne che non si spezzano neanche quando trancia travi d'acciaio. È protetto da una resistente armatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -237,6 +347,61 @@
       }
     },
     {
+      "flavor_text": "キバの　はかいりょくは　ばつぐん。ふとくかたい　こうてつの　はしらもいとも　かんたんに　きりさけるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "이빨의 파괴력은 훌륭하다. 굵고 단단한 강철의 기둥도 매우 간단히 베어 가른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Seine zerstörerischen Hauer durchbohren ohne Weiteres dicke Pfeiler aus hartem Stahl.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Sus colmillos poseen una increíble fuerza destructiva, capaz de desgarrar incluso una dura y espesa columna de acero.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "La forza distruttiva delle sue zanne non ha paragoni. Trancia con estrema facilità anche spesse travi d'acciaio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
       "flavor_text": "Its tusks are incredibly destructive.\nThey can easily slice through a thick,\nsturdy steel column every time.",
       "language": {
         "name": "en",
@@ -245,6 +410,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "キバの　はかいりょくは　ばつぐん。ふとくかたい　こうてつの　はしらもいとも　かんたんに　きりさけるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "이빨의 파괴력은 훌륭하다. 굵고 단단한 강철의 기둥도 매우 간단히 베어 가른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Seine zerstörerischen Hauer durchbohren ohne Weiteres dicke Pfeiler aus hartem Stahl.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Sus colmillos poseen una increíble fuerza destructiva, capaz de desgarrar incluso una dura y espesa columna de acero.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "La forza distruttiva delle sue zanne non ha paragoni. Trancia con estrema facilità anche spesse travi d'acciaio.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -894,6 +1114,248 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "どうくつや　はいこうざんが　ねぐら。おとなしいが　キバに　ふれられるとはげしく　おこるので　ようちゅうい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "동굴이나 폐광산을 거처로 쓴다. 온순하지만 어금니를 건드리면 크게 화를 내기 때문에 주의가 필요하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會把洞窟或廢礦山當成睡床。平時個性溫順，但牙齒一旦被摸到就會暴怒，千萬要小心。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les cavernes et dans les mines à l’abandon. Bien qu’il soit plutôt calme, il entre dans une colère noire si on touche ses crocs.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es schläft in Höhlen und stillgelegten Bergwerken. Vorsicht: Normalerweise ist es sanftmütig, doch fasst man seine Stoßzähne an, wird es wütend.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Anida en cuevas y en minas abandonadas. Es dócil, pero conviene tener cuidado, ya que monta en cólera si le tocan los colmillos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Nidifica in grotte e miniere abbandonate. È pacifico ma bisogna fare attenzione, perché si arrabbia se le zanne gli vengono toccate.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "This Pokémon nests in caves and abandoned mines. It is docile, but it will become incredibly angry if its tusks are touched, so beware.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "洞窟や　廃鉱山が　ねぐら。おとなしいが　キバに　触れられると激しく　怒るので　要注意。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "会把洞窟或废矿山当成睡床。平时很温顺，可一旦被摸到牙齿就会暴怒，千万要小心。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Anida en cuevas y en minas abandonadas. Es dócil, pero conviene tener cuidado, ya que monta en cólera si le tocan los colmillos.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "じまんの　キバで　てきを　あっとう。てっとうを　いっとうのもとにきりすてる　きれあじを　ほこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "자랑스러운 어금니로 상대를 압도한다. 철탑을 단칼에 베어 버리는 예리함을 자랑한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "會以自傲的牙齒壓制敵人。牙齒的鋒利程度無與倫比，就連鐵塔都能夠一斬而斷。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il terrasse ses ennemis grâce à ses crocs, dont il est fier. Ceux-si sont si tranchants qu’ils peuvent découper un pylône en métal d’un seul coup.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Die Stoßzähne, mit denen es Feinde überwältigt, sind so scharf, dass sie Hochspannungsmasten mit einem Streich zerteilen. Sie sind sein ganzer Stolz.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Abruma al enemigo con sus preciados colmillos, tan afilados que pueden cortar de un tajo una torre metálica.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Soggioga il nemico con le zanne, di cui va fiero. Queste sono così affilate da poter tagliare un traliccio d’acciaio con un solo colpo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It overwhelms enemies with its prized tusks, which are sharp enough to cut through a metal transmission tower in one strike.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "自慢の　キバで　敵を　圧倒。鉄塔を　一刀のもとに切り捨てる　切れ味を　誇る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "会以自傲的牙齿来压制敌人。獠牙的锋利程度无与伦比，就连铁塔都能一斩而断。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Abruma al enemigo con sus preciados colmillos, tan afilados que pueden cortar de un tajo una torre metálica.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

@@ -230,6 +230,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "つまさきから　あぶらが　にじみでて　いるのでみずの　うえを　すべる　ように　あるけるのだ。いけや　みずうみの　びせいぶつを　たべている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Du bout de ses pattes, ARAKDO sécrète une huile lui permettant de marcher sur l'eau, comme s'il glissait. Ce POKéMON se nourrit des organismes microscopiques présents dans les lacs et les étangs.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "GEHWEIHER scheidet aus seinen Zehen ein Öl aus, das es ihm ermöglicht, über Wasser zu gleiten. Dieses POKéMON ernährt sich von Mikroorganismen aus Teichen und Seen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SURSKIT segrega un aceite por la punta de las patas que le permite caminar sobre el agua como si fuera patinando. Este POKéMON se alimenta de microorganismos en charcas y lagos.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Dalla punta delle zampe SURSKIT secerne un olio che gli consente di camminare sul pelo dell'acqua come se stesse pattinando. Si ciba di organismi microscopici in stagni e laghi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "From the tips of its feet, SURSKIT\nsecretes an oil that enables it to walk\non water as if it were skating.\fThis POKéMON feeds on microscopic\norganisms in ponds and lakes.",
       "language": {
         "name": "en",
@@ -238,6 +293,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "きけんを　かんじると　あたまの　さきっぽからみずあめのような　あまい　えきたいを　だす。これが　こうぶつの　ポケモンも　いるよ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Lorsqu'ARAKDO se sent en danger, le haut de sa tête sécrète un sirop épais et sucré. Certains POKéMON adorent boire de ce sirop.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Wenn GEHWEIHER Gefahr wittert, scheidet es einen dickflüssigen Sirup aus seinem Kopf aus. Es gibt einige POKéMON, die ganz wild auf diesen Sirup sind.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Cuando SURSKIT siente que hay peligro, segrega un néctar espeso y dulce por la cabeza. Hay POKéMON a los que les encanta bebérselo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "In caso di pericolo SURSKIT secerne un fluido denso e zuccheroso dall'aculeo posto sulla sommità del capo. Esistono POKéMON che adorano cibarsi di questo fluido.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -252,6 +362,61 @@
       }
     },
     {
+      "flavor_text": "ゆうだちの　あと　みずたまりに　あつまってくる。みずの　ひょうめんを　すべる　ように　あるきあたまから　あまい　においの　みつを　だす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Ils se réunissent sur les mares les lendemains d'averses pour y glisser comme s'ils patinaient. La tête d'ARAKDO sécrète un miel à l'arôme agréable.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "GEHWEIHER trifft sich mit Artgenossen nach heftigen Regenfällen in Pfützen, um über die Oberfläche zu gleiten. Es sondert einen Honig von seinem Kopf ab.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se agrupan en charcos después de la lluvia de la tarde, moviéndose por la superficie del agua como si se deslizaran. Segregan una miel de dulce aroma por la cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Dopo un acquazzone serale, è facile vedere i SURSKIT scivolare a pelo d'acqua sulle pozzanghere. Dal capo secernono un fluido dal dolce aroma.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "They gather on puddles after evening\ndownpours, gliding across the surface\nof water as if sliding. It secretes honey\nwith a sweet aroma from its head.",
       "language": {
         "name": "en",
@@ -260,6 +425,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "ふだんは　いけに　すんでいるがゆうだちの　あとには　まちなかのみずたまりに　すがたを　あらわす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ils vivent généralement dans les étangs mais après des averses passagères, on peut en trouver dans des flaques au milieu des villes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Normalerweise leben sie in Teichen, aber nach einem Schauer am Abend kann man sie auch in Pfützen in den Städten finden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Vive en estanques, pero cuando se desata una tormenta puede aparecer en los charcos que se forman en las ciudades.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Normalmente vivono negli stagni, ma dopo un acquazzone è possibile trovarli anche in città, nelle pozzanghere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -274,6 +494,61 @@
       }
     },
     {
+      "flavor_text": "ふだんは　いけに　すんでいるがゆうだちの　あとには　まちなかのみずたまりに　すがたを　あらわす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Ils vivent généralement dans les étangs mais après des averses passagères, on peut en trouver dans des flaques au milieu des villes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Normalerweise leben sie in Teichen, aber nach einem Schauer am Abend kann man sie auch in Pfützen in den Städten finden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Vive en estanques, pero cuando se desata una tormenta puede aparecer en los charcos que se forman en las ciudades.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Normalmente vivono negli stagni, ma dopo un acquazzone è possibile trovarli anche in città, nelle pozzanghere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "They usually live on ponds, but after an\nevening shower, they may appear on\npuddles in towns.",
       "language": {
         "name": "en",
@@ -282,6 +557,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il semble patiner sur l'eau. Le parfum diffusé par le sommet de sa tête sert à attirer ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -296,6 +637,72 @@
       }
     },
     {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il semble patiner sur l'eau. Le parfum diffusé par le sommet de sa tête sert à attirer ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It appears as if it is skating on\nwater. It draws prey with a sweet\nscent from the tip of its head.",
       "language": {
         "name": "en",
@@ -304,6 +711,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il semble patiner sur l'eau. Le parfum diffusé par le sommet de sa tête sert à attirer ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -318,6 +791,72 @@
       }
     },
     {
+      "flavor_text": "あたまの　さきから　みずあめに　にたあまい　においの　えきたいを　だす。みずくさの　おおい　いけに　すむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "머리 앞쪽에서 물엿과 비슷한 달콤한 냄새의 액체를 낸다. 수초가 많은 연못에 산다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "La goutte au sommet de sa tête diffuse un parfum sucré. Il vit dans des étangs herbus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Sein Kopf sondert eine süße, sirup- artige Flüssigkeit ab. Am liebsten wohnt es in krautigen Tümpeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Del extremo de su cabeza mana un líquido de aroma almibarado. Vive en estanques repletos de plantas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il suo capo secerne un liquido sciropposo e profumato. Vive negli stagni tra le piante acquatiche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "It secretes a thick, sweet-scented\nsyrup from the tip of its head.\nIt lives on weed-choked ponds.",
       "language": {
         "name": "en",
@@ -326,6 +865,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "あたまの　さきから　みずあめに　にたあまい　においの　えきたいを　だす。みずくさの　おおい　いけに　すむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "머리 앞쪽에서 물엿과 비슷한 달콤한 냄새의 액체를 낸다. 수초가 많은 연못에 산다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "La goutte au sommet de sa tête diffuse un parfum sucré. Il vit dans des étangs herbus.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Sein Kopf sondert eine süße, sirup- artige Flüssigkeit ab. Am liebsten wohnt es in krautigen Tümpeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Del extremo de su cabeza mana un líquido de aroma almibarado. Vive en estanques repletos de plantas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il suo capo secerne un liquido sciropposo e profumato. Vive negli stagni tra le piante acquatiche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -340,10 +945,65 @@
       }
     },
     {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il semble patiner sur l’eau. Le parfum\ndiffusé par le sommet de sa tête sert\nà attirer ses proies.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -362,10 +1022,65 @@
       }
     },
     {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il semble patiner sur l’eau. Le parfum\ndiffusé par le sommet de sa tête sert\nà attirer ses proies.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -381,6 +1096,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -392,6 +1162,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 끌어들인다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Scheinbar reitet es auf dem Wasser. Es lockt seine Beute mit einem süßen Duft an.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Parece que patina sobre el agua. Atrae a las presas con el suave aroma de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Cammina a pelo d'acqua. Dall'aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1283,6 +2108,490 @@
       "version": {
         "name": "ultra-moon",
         "url": "/api/v2/version/30/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 유인한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon se déplace à la surface de l’eau comme s’il patinait. Le sommet de sa tête diffuse un parfum pour attirer ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon, das auf dem Wasser zu gleiten scheint, lockt seine Beute mit dem süßen Duft an, der aus dem Fortsatz auf seinem Kopf strömt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se mueve como si patinara sobre el agua. Atrae a las presas con el aroma dulzón que desprende por el extremo de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Quando cammina, sembra che scivoli sulla superficie dell’acqua. Dall’aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It appears as if it is skating on water. It draws prey in with a sweet scent released from the tip of its head.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "水面を　滑るように　歩く。頭の　先から　甘い　においを出して　獲物を　誘う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Se mueve como si patinara sobre el agua. Atrae a las presas con el aroma dulzón que desprende por el extremo de su cabeza.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "すいめんを　すべるように　あるく。あたまの　さきから　あまい　においをだして　えものを　さそう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "수면을 미끄러지듯이 걷는다. 머리끝에서 달콤한 냄새를 내어 먹이를 유인한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon se déplace à la surface de l’eau comme s’il patinait. Le sommet de sa tête diffuse un parfum pour attirer ses proies.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon, das auf dem Wasser zu gleiten scheint, lockt seine Beute mit dem süßen Duft an, der aus dem Fortsatz auf seinem Kopf strömt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se mueve como si patinara sobre el agua. Atrae a las presas con el aroma dulzón que desprende por el extremo de su cabeza.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Quando cammina, sembra che scivoli sulla superficie dell’acqua. Dall’aculeo sulla testa emana un dolce aroma con cui attira le prede.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It appears as if it is skating on water. It draws prey in with a sweet scent released from the tip of its head.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "水面を　滑るように　歩く。頭の　先から　甘い　においを出して　獲物を　誘う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se mueve como si patinara sobre el agua. Atrae a las presas con el aroma dulzón que desprende por el extremo de su cabeza.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "ふだんは　いけに　すんでいるがゆうだちの　あとには　まちなかのみずたまりに　すがたを　あらわす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "보통은 연못에서 살고 있지만 소나기가 온 뒤에는 마을 안의 물웅덩이에 모습을 드러낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "平時住在池塘裡，午後下過雷陣雨時，會出現在街上的小水窪中。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Ils vivent généralement dans les étangs, mais on peut en trouver dans les flaques d’eau en ville, après les averses.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Normalerweise leben sie in Teichen, aber nach einem Schauer am Abend kann man sie auch in Pfützen in den Städten finden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Vive en estanques, pero, cuando se desata una tormenta, puede aparecer en los charcos que se forman en las ciudades.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Normalmente vivono negli stagni, ma dopo un acquazzone possono comparire persino nelle pozzanghere delle città.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "They usually live on ponds, but after an evening shower, they may appear on puddles in towns.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "普段は　池に　棲んでいるが夕立の　後には　街中の水たまりに　姿を　現す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "平时住在池塘里，但傍晚下过雨后，就会出现在街上的小水塘中。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Vive en estanques, pero, cuando se desata una tormenta, puede aparecer en los charcos que se forman en las ciudades.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "あたまの　さきから　みずあめに　にたあまい　においの　えきたいを　だす。みずくさの　おおい　いけに　すむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "머리 앞쪽에서 물엿과 비슷한 달콤한 냄새의 액체를 내보낸다. 수초가 많은 연못에 산다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "從頭頂分泌出的液體有著如同麥芽糖般的甜味。住在有大量水草的池塘裡。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon vit dans les étangs où prospèrent les plantes hydrophiles. Le sommet de sa tête sécrète un liquide au parfum sucré.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Aus dem Fortsatz an seinem Kopf sondert es eine süß duftende, sirupartige Flüssigkeit ab. Es lebt in Tümpeln, die reich an Wasserpflanzen sind.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Del extremo de su cabeza mana un líquido de aroma almibarado. Vive en estanques repletos de plantas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il suo capo secerne un liquido dal dolce profumo simile a sciroppo. Vive negli stagni ricchi di piante acquatiche.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "It secretes a thick, sweet-scented syrup from the tip of its head. It lives on weed-choked ponds.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "頭の　先から　水飴に　似た甘い　匂いの　液体を　出す。水草の　多い　池に　棲む。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "从头顶分泌出的液体有着如同麦芽糖浆的甜味。住在有大量水草的池塘里。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Del extremo de su cabeza mana un líquido de aroma almibarado. Vive en estanques repletos de plantas.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

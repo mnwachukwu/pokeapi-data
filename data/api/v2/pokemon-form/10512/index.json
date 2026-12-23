@@ -93,12 +93,12 @@
         },
         "black-white": {
           "animated": {
-            "back_shiny": null,
+            "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/shiny/10287.gif",
             "back_female": null,
-            "front_shiny": null,
-            "back_default": null,
+            "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10287.gif",
+            "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/back/10287.gif",
             "front_female": null,
-            "front_default": null,
+            "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10287.gif",
             "back_shiny_female": null,
             "front_shiny_female": null
           },
@@ -399,6 +399,13 @@
       }
     },
     {
+      "name": "超級龍頭地鼠",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      }
+    },
+    {
       "name": "Méga-Minotaupe",
       "language": {
         "name": "fr",
@@ -417,6 +424,13 @@
       "language": {
         "name": "ja",
         "url": "/api/v2/language/11/"
+      }
+    },
+    {
+      "name": "超级龙头地鼠",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
       }
     }
   ],

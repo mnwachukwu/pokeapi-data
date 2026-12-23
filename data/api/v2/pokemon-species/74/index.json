@@ -261,6 +261,61 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "まるくて　もちやすいので　つかんであいてに　なげて　ぶつけるイシツブテ　がっせんが　できる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les plaines ou les montagnes. On le confond souvent avec un petit caillou.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Wanderer stolpern in den Bergen häufig über dieses POKéMON, da es wie ein Stein aussieht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Aparece en llanos y montañas. Semejantes a las rocas, la gente se tropieza con ellos o los pisa",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "Trovato nei campi e in montagna. Se confuso con una roccia, può succedere di inciamparvi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "red",
+        "url": "/api/v2/version/1/"
+      }
+    },
+    {
       "flavor_text": "Found in fields\nand mountains.\nMistaking them\ffor boulders,\npeople often step\nor trip on them.",
       "language": {
         "name": "en",
@@ -269,6 +324,61 @@
       "version": {
         "name": "red",
         "url": "/api/v2/version/1/"
+      }
+    },
+    {
+      "flavor_text": "そうげんや　やまに　せいそくする。いしころに　にていて　きがつかずにふんだり　つまずいたり　してしまう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les plaines ou les montagnes. On le confond souvent avec un petit caillou.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Wanderer stolpern in den Bergen häufig über dieses POKéMON, da es wie ein Stein aussieht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Aparece en llanos y montañas. Semejantes a las rocas, la gente se tropieza con ellos o los pisa",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
+      }
+    },
+    {
+      "flavor_text": "Trovato nei campi e in montagna. Se confuso con una roccia, può succedere di inciamparvi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "blue",
+        "url": "/api/v2/version/2/"
       }
     },
     {
@@ -283,6 +393,61 @@
       }
     },
     {
+      "flavor_text": "やまみち　などに　おおく　せいそく。きづかずに　ふみつけるとおこりだすので　ようちゅういだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "On en trouve près des sentiers de montagne. Si vous marchez dessus, ils s'énervent et attaquent.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "KLEINSTEIN sonnt sich gerne auf Gebirgspfaden. Tritt man auf KLEINSTEIN, wird es sehr wütend.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Se encuentran normalmente en los caminos de montaña. Si te cruzas con uno, se enfadará",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "Di solito si trova vicino ai sentieri di montagna. Se per sbaglio viene urtato diventa furioso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "yellow",
+        "url": "/api/v2/version/3/"
+      }
+    },
+    {
       "flavor_text": "Commonly found\nnear mountain\ntrails, etc.\fIf you step on\none by accident,\nit gets angry.",
       "language": {
         "name": "en",
@@ -291,6 +456,72 @@
       "version": {
         "name": "yellow",
         "url": "/api/v2/version/3/"
+      }
+    },
+    {
+      "flavor_text": "おおくのひとはきづかないだけ。あたりをよく　みてみればイシツブテはたくさん　いる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "많은 사람들이 알아차리지 못할뿐 주변 근처를 잘 살펴본다면 꼬마돌이 많이 있다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "On ne les remarque généralement pas, mais nous sommesen fait entourés par des colonies de RACAILLOU.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Viele Leute wissen das nicht, aber bei näherer Be-trachtung erkennt man, dass es viele KLEINSTEINS gibt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Puede que mucha gente no se dé cuenta, pero si lomiras de cerca, descubrirás muchos GEODUDE alrededor.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Possono passare inosservati, ma se si guarda conattenzione si possono notare parecchi GEODUDE.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
       }
     },
     {
@@ -305,6 +536,72 @@
       }
     },
     {
+      "flavor_text": "りょうてをつかい　どんな　けわしいやまみちも　どんどん　のぼっていく。おこると　げんこつをふりまわす",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "양손을 사용하여 아무리 험난한 산길이라도 헤쳐 올라간다 화가나면 주먹을 휘두른다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il se sert de ses bras pour es- calader. Encolère, il virevolte avec ses poings.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es setzt seine Ar- me ein, um steile Berge zu erklim-men. Ist es ver- ärgert, wirbelt es mit den Fäusten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Usa sus brazos para escalar montañasescarpadas. Si se enfada, balancea sus puños.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Scala di continuo ripide montagne con le braccia.Se è arrabbiato inizia ad agitare i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
       "flavor_text": "It uses its arms\nto steadily climb\nsteep mountain\fpaths. It swings\nits fists around\nif angered.",
       "language": {
         "name": "en",
@@ -313,6 +610,61 @@
       "version": {
         "name": "silver",
         "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "がんじょうな　からだがじまん。がんがん　ぶつかりあっておたがいのかたさをきそいあう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Fiers de leur corps résistant, ils se jettent lesuns contre les autres pour être les plus forts.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Da sie stolz auf ihre harten Körper sind, tragen sieWettbewerbe aus, um den Härtesten zu ermitteln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Está orgulloso del cuerpo robusto que tiene. De hecho,se bate con los de su grupo para ver quién resiste más.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Fieri dei loro corpi robusti, si divertono ascontrarsi per vedere chi ha il fisico più forte.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
       }
     },
     {
@@ -327,6 +679,61 @@
       }
     },
     {
+      "flavor_text": "ながいきの　イシツブテほど　からだの　かどはけずれ　まるくなっていくが　きもちは　いつまでもごつごつ　とがって　あらあらしいのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Lorsqu'un RACAILLOU prend de l'âge, ses bords s'ébrèchent et s'usent, ce qui lui donne une apparence plus ronde. Cependant, le cœur de ce POKéMON reste dur, rocailleux et rugueux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Je länger ein KLEINSTEIN lebt, desto mehr wird seine raue Oberfläche ab- geschliffen, so dass es runder wird. Das Herz dieses POKéMON bleibt aber für immer versteinert, hart und rau.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Cuanto más larga es la vida de GEODUDE, mayor es el desgaste y la erosión que sufre, y más redondeada la forma que va adquiriendo. Sin embargo, el corazón permanece siempre duro, rocoso y tosco.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "Col passare del tempo, i profili di GEODUDE diventano sempre più levigati, rendendolo più tondeggiante. Tuttavia il cuore di questo POKéMON rimane sempre duro, ruvido e roccioso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
       "flavor_text": "The longer a GEODUDE lives, the more\nits edges are chipped and worn away,\nmaking it more rounded in appearance.\fHowever, this POKéMON’s heart will\nremain hard, craggy, and rough always.",
       "language": {
         "name": "en",
@@ -335,6 +742,61 @@
       "version": {
         "name": "ruby",
         "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "じめんに　はんぶん　うまり　ぐっすり　ねむる。とざんしゃに　ふまれても　まったく　おきないよ。あさ　エサを　さがして　さかを　ころがりおちる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Pour dormir profondément, RACAILLOU s'enterre à moitié dans le sol. Il ne se réveille pas, même si des randonneurs lui marchent dessus. Au petit matin, ce POKéMON roule en contrebas en quête de nourriture.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Wenn KLEINSTEIN tief und fest schläft, gräbt es sich selbst zur Hälfte im Boden ein. Selbst wenn Wanderer versehentlich auf KLEINSTEIN treten, wacht es nicht auf. Am Morgen rollt es auf der Suche nach Nahrung den Berg herunter.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Cuando GEODUDE duerme profundamente, se entierra a medias en el suelo y no se despierta ni aunque lo pisen sin querer. Por la mañana, se dedica a buscar comida rodando ladera abajo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "Quando GEODUDE dorme profondamente si nasconde parzialmente nel terreno. Non si sveglia neanche se i passanti lo calpestano involontariamente. La mattina questo POKéMON rotola a valle in cerca di cibo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
       }
     },
     {
@@ -349,6 +811,61 @@
       }
     },
     {
+      "flavor_text": "りょううでの　ちからだけで　やまみちを　のぼる。みちばたの　いしと　そっくりなので　とざんしゃがきづかずに　ふみつけてしまう　ことが　ある。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il grimpe les chemins de montagne à la seule force de ses bras. Il se fait souvent piétiner par les promeneurs qui le prennent pour un vulgaire rocher.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es erklimmt Berge und setzt dabei nur seine Arme ein. Da es Felsen, die am Weges- rand liegen, sehr ähnlich sieht, treten Wanderer oft darauf, ohne es zu bemerken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Sube caminos de montaña usando sólo la fuerza de los brazos. Como parece un canto rodado que delimita el camino, algunos montañeros se llegan a tropezar con él.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "GEODUDE è in grado di arrampicarsi su strade di montagna con la sola forza delle braccia. Poiché è simile ad una roccia, può accadere di inciamparvi involontariamente.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
       "flavor_text": "It climbs mountain paths using only the\npower of its arms. Because they look just\nlike boulders lining paths, hikers may step\non them without noticing.",
       "language": {
         "name": "en",
@@ -357,6 +874,61 @@
       "version": {
         "name": "emerald",
         "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "まるくて　もちやすいので　つかんであいてに　なげて　ぶつけるイシツブテ　がっせんが　できる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Sa forme ronde le rend facile à ramasser. Certaines personnes les utilisent dans les combats de boules de neige.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Aufgrund seiner runden Form kann man es leicht aufheben. Manche Menschen haben es auf andere in einer Schneeballschlacht geworfen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es fácil atraparlo por la forma redonda que tiene. Cuando hay batallas de bolas de nieve, la gente lo usa para lanzarlo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "La forma arrotondata lo rende facilmente afferrabile, come una palla di neve da lanciare contro gli amici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
       }
     },
     {
@@ -371,6 +943,61 @@
       }
     },
     {
+      "flavor_text": "そうげんや　やまに　せいそくする。いしころに　にていて　きがつかずにふんだり　つまずいたり　してしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il vit dans les plaines ou les montagnes. On le confond souvent avec un petit caillou.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Wanderer stolpern in den Bergen häufig über dieses POKéMON, da es wie ein Stein aussieht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Aparecen en llanos y montañas. Como parecen rocas, la gente se tropieza con ellos o los pisa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Si trova nei campi e in montagna. Se confuso con una roccia, può succedere di inciamparvi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
       "flavor_text": "Found in fields and mountains. Mistaking\nthem for boulders, people often step or\ntrip on them.",
       "language": {
         "name": "en",
@@ -379,6 +1006,72 @@
       "version": {
         "name": "leafgreen",
         "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "やまみちに　おおく　せいそくする。からだの　はんぶんを　じめんに　うめとざんしゃの　ようすを　みている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "산길에 많이 서식한다. 몸의 절반을 땅에 묻고 등산하는 사람들의 상황을 바라본다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Nombre d'entre eux vivent sur des chemins montagneux où ils restent enfouis à épier les alpinistes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Viele von ihnen leben auf Bergpfaden, halb vergraben und Bergsteiger beobachtend.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Muchos viven en zonas montañosas y permanecen semienterrados mientras miran a los escaladores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Molti vivono sui sentieri montani e se ne stanno mezzi infossati nel terreno ad osservare gli scalatori.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
       }
     },
     {
@@ -393,6 +1086,72 @@
       }
     },
     {
+      "flavor_text": "いしころと　みわけが　つかない。がんじょうな　からだを　なかまとぶつけあい　かたさを　きそいあう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "돌멩이와 구별되지 않는다. 튼튼한 몸을 동료와 서로 부딪혀서 단단함을 겨룬다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Son corps se fond dans la roche. Ces Pokémon se bousculent au cours d'épreuves de force.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Man kann es nicht von Felsbrocken unterscheiden. Es rempelt andere an, um sich zu beweisen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es imposible distinguirlos de las rocas. Para probar su dureza, chocan entre sí en duelo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "È impossibile distinguerlo dalle rocce. Si scaglia contro gli altri per vedere chi è più duro.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
       "flavor_text": "It is impossible to distinguish from\nrocks. It slams against others in\ncontests of hardness.",
       "language": {
         "name": "en",
@@ -401,6 +1160,72 @@
       "version": {
         "name": "pearl",
         "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "やまみちに　おおく　せいそくする。からだの　はんぶんを　じめんに　うめとざんしゃの　ようすを　みている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "산길에 많이 서식한다. 몸의 절반을 땅에 묻고 등산하는 사람들의 상황을 바라본다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Nombre d'entre eux vivent sur des chemins montagneux où ils restent enfouis à épier les alpinistes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Viele von ihnen leben auf Bergpfaden, halb vergraben und Bergsteiger beobachtend.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Muchos viven en zonas montañosas y permanecen semienterrados mientras miran a los escaladores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Molti vivono sui sentieri montani e se ne stanno mezzi infossati nel terreno ad osservare gli scalatori.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
       }
     },
     {
@@ -415,6 +1240,72 @@
       }
     },
     {
+      "flavor_text": "おおくの　ひとは　きづかないだけ。あたりを　よく　みてみればイシツブテは　たくさん　いる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "많은 사람들이 눈치채지 못할 뿐. 주위를 잘 살펴보면 꼬마돌이 많이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "On ne les remarque généralement pas, mais nous sommes en fait entourés par des colonies de RACAILLOU.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Viele Leute wissen das nicht, aber bei näherer Betrachtung erkennt man, dass es viele KLEINSTEIN gibt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Puede que mucha gente no se dé cuenta, pero si miras con detenimiento, verás muchos GEODUDE alrededor.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Possono passare inosservati, ma se si guarda con attenzione si possono notare parecchi GEODUDE.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
       "flavor_text": "Most people may not notice,\nbut a closer look should reveal that\nthere are many GEODUDE around.",
       "language": {
         "name": "en",
@@ -423,6 +1314,72 @@
       "version": {
         "name": "heartgold",
         "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "りょうてを　つかい　どんな　けわしいやまみちも　どんどん　のぼっていく。おこると　げんこつを　ふりまわす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "양손을 사용하여 아무리 험난한 산길이라도 헤쳐 올라간다. 화가 나면 주먹을 휘두른다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il se sert de ses bras pour escalader. En colère, il virevolte avec ses poings.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es setzt seine Arme ein, um steile Berge zu erklimmen. Ist es ver- ärgert, wirbelt es mit den Fäusten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Usa sus brazos para escalar montañas escarpadas. Si se enfada, balancea sus puños.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Scala di continuo ripide montagne con le braccia. Se è arrabbiato inizia ad agitare i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
       }
     },
     {
@@ -437,10 +1394,65 @@
       }
     },
     {
+      "flavor_text": "じっとしていると　いしころ　にしかみえないので　つい　ふみつけるとげんこつを　ふりまわして　おこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "움직이지 않고 있으면 돌멩이로 착각하여 무심코 밟게 되는데 그러면 주먹을 휘두르며 화를 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ruhend sieht es fast wie ein Felsen aus. Tritt man auf Kleinstein, wird es wütend mit den Fäusten wirbeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Quando riposa sembra un sasso. Se viene calpestato, si infuria e agita i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -459,10 +1471,65 @@
       }
     },
     {
+      "flavor_text": "じっとしていると　いしころ　にしかみえないので　つい　ふみつけるとげんこつを　ふりまわして　おこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "움직이지 않고 있으면 돌멩이로 착각하여 무심코 밟게 되는데 그러면 주먹을 휘두르며 화를 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Au repos, rien ne le distingue d’un\nvulgaire caillou. Malheur à ceux qui\nlui marchent dessus par mégarde!",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Ruhend sieht es fast wie ein Felsen aus. Tritt man auf Kleinstein, wird es wütend mit den Fäusten wirbeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Quando riposa sembra un sasso. Se viene calpestato, si infuria e agita i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -478,6 +1545,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "じっとしていると　いしころ　にしかみえないので　つい　ふみつけるとげんこつを　ふりまわして　おこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "움직이지 않고 있으면 돌멩이로 착각하여 무심코 밟게 되는데 그러면 주먹을 휘두르며 화를 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Ruhend sieht es fast wie ein Felsen aus. Tritt man auf Kleinstein, wird es wütend mit den Fäusten wirbeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Quando riposa sembra un sasso. Se viene calpestato, si infuria e agita i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -489,6 +1611,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "じっとしていると　いしころ　にしかみえないので　つい　ふみつけるとげんこつを　ふりまわして　おこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "움직이지 않고 있으면 돌멩이로 착각하여 무심코 밟게 되는데 그러면 주먹을 휘두르며 화를 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Ruhend sieht es fast wie ein Felsen aus. Tritt man auf Kleinstein, wird es wütend mit den Fäusten wirbeln.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Quando riposa sembra un sasso. Se viene calpestato, si infuria e agita i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1625,7 +2802,326 @@
       }
     },
     {
-      "flavor_text": "Makes its home in mountainous regions, using its arms to climb\nalong harsh mountain roads. Can be troublesome—carelessly\nkicking one will cause it to fly into a rage and chase after you.",
+      "flavor_text": "やまみちに　おおく　せいそくする。からだの　はんぶんを　じめんに　うめとざんしゃの　ようすを　みている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "산길에 많이 서식한다. 몸의 절반을 땅에 묻고 등산하는 사람들의 모습을 바라본다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "大多棲息在山路上。會把一半的身體埋入地下，觀察登山客的樣子。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "De nombreux Racaillou vivent sur les sentiers de montagne. Ils s’enfouissent à moitié dans le sol pour épier les alpinistes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Viele von ihnen leben auf Bergpfaden, wo sie halb vergraben in der Erde verweilen und Bergsteiger beobachten.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Muchos viven en zonas montañosas y permanecen semienterrados mientras miran a los escaladores.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Molti vivono sui sentieri montani e rimangono parzialmente sepolti nel terreno a osservare gli scalatori.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Many live on mountain trails and remain half-buried while keeping an eye on climbers.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "山道に　多く　生息する。体の　半分を　地面に　埋め登山者の　様子を　見ている。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "多数栖息在山路上。会把一半身体埋入地下，观察过往登山者的样子。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Muchos viven en zonas montañosas y permanecen semienterrados mientras miran a los escaladores.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "いしころと　みわけが　つかない。がんじょうな　からだを　なかまとぶつけあい　かたさを　きそいあう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "돌멩이와 구별되지 않는다. 튼튼한 몸을 동료와 서로 부딪쳐서 단단함을 겨룬다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "看起來和小石頭毫無分別。會用結實的身體和夥伴互撞，比較哪一方更堅硬。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ces Pokémon se fondent dans les rochers. Ils se cognent les uns aux autres pour déterminer qui est le plus solide.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Sie sind kaum von Felsbrocken zu unterscheiden. Mit ihren robusten Körpern stoßen sie einander, um darum zu wetteifern, wer am härtesten ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es imposible distinguirlos de las rocas. Compiten chocándose entre sí para ver quién es más duro.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "È impossibile distinguerlo dalle rocce. Si scaglia contro i suoi simili per vedere chi è più duro.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It is impossible to distinguish from rocks. It slams against others in contests of toughness.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "石ころと　見分けが　つかない。頑丈な　体を　仲間と　ぶつけ合い硬さを　競い合う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "无法区分它和小石头有什么不同。会用结实的身体和伙伴互撞，以此来比比谁更坚硬。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es imposible distinguirlos de las rocas. Compiten chocándose entre sí para ver quién es más duro.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "山岳地帯に棲み　両腕にて　険しき山道　登る。　不用意に　足蹴にすれば怒り　追い立てられるゆえ　厄介なり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "산악 지대에 살며 양팔로 험한 산길을 오른다. 무심코 발에 채기라도 하면 화를 내며 쫓아오기 때문에 성가시다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "棲息在山區，用雙手攀登險峻的山路。若是不小心踢到小拳石可是會惹上大麻煩，被發怒的牠窮追不捨。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il gîte en montagne et use de ses bras pour gravir les chemins escarpés. Si par mégarde quelqu’un lui donne un coup de pied, il enrage et poursuit l’importun sans relâche.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Dieser Bergbewohner nutzt seine Arme, um steile Pfade zu erklimmen. Er kann eine wahrhafte Plage sein, da er einen zornig verfolgt, wenn man versehentlich auf ihn tritt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Se vale de los brazos para escalar las montañas escarpadas en donde vive. Si alguien lo patea sin querer, se enfada y persigue a su agresor, por lo que puede resultar molesto.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Dimora tra le alture e usa le braccia per inerpicarsi su per ripidi sentieri. Insegue con astio chi incautamente lo calpesta e può pertanto risultare molesto.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Makes its home in mountainous regions, using its arms to climb along harsh mountain roads. Can be troublesome—carelessly kicking one will cause it to fly into a rage and chase after you.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1633,6 +3129,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "山岳地帯に棲み　両腕にて　険しき山道　登る。　不用意に　足蹴にすれば怒り　追い立てられるゆえ　厄介なり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "栖息在山区，用双手攀登险峻的山路。若是不小心踢到小拳石可是会惹上大麻烦，被发怒的它穷追不舍。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Se vale de los brazos para escalar las montañas escarpadas en donde vive. Si alguien lo patea sin querer, se enfada y persigue a su agresor, por lo que puede resultar molesto.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "ジッとしていると　いしころ　にしかみえないので　つい　ふみつけるとゲンコツを　ふりまわして　おこる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "움직이지 않고 있으면 돌멩이로 착각하여 무심코 밟게 되는데 그러면 주먹을 휘두르며 화를 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "不動的時候怎麼看都是個小石頭。要是因此不小心一腳踩上去，牠是會猛揮拳頭大發雷霆的。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Au repos, rien ne le distingue d’un caillou, mais si on lui marche dessus par mégarde, il s’énerve et agite ses poings.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Ruhend sieht es fast wie ein Felsen aus, doch tritt man auf ein Kleinstein, schwingt es wütend die Fäuste.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Quando sta fermo sembra un sasso. Se viene calpestato, si infuria e agita i pugni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "At rest, it looks just like a rock. Carelessly stepping on it will make it swing its fists angrily.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ジッとしていると　石ころ　にしか見えないので　つい　踏みつけるとゲンコツを　振りまわして　怒る。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "En reposo parece una roca normal, pero responde agitando los puños con agresividad si se pisa por error.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "おおくのひとは　きづかないだけ。あたりを　よく　みてみればイシツブテは　たくさん　いる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "많은 사람들이 눈치채지 못할 뿐. 주위를 잘 살펴보면 꼬마돌이 많이 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "大多數人只是沒注意到，但只要仔細觀察四周，就會發現許多小拳石。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Peu de gens remarquent que de nombreux Racaillou nous entourent, mais il suffit de bien observer les environs pour s’en rendre compte.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Viele Leute bemerken dieses Pokémon nicht. Sieht man sich die Umgebung jedoch genauer an, kann man dort viele Kleinstein entdecken.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Mucha gente no se percata, pero, si mirasen a su alrededor, verían que hay Geodude por todas partes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "All’occhio dei più passano inosservati, ma se ci si guarda intorno con attenzione si possono notare parecchi Geodude.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Most people may not notice, but a closer look should reveal that there are many Geodude around.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "多くの人は　気づかないだけ。あたりを　よく　見てみればイシツブテは　たくさん　いる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "很多人只是没注意到，其实只要细心观察周围，就能发现有很多小拳石。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Mucha gente no se percata, pero, si mirasen a su alrededor, verían que hay Geodude por todas partes.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

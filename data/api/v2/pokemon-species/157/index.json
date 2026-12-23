@@ -187,6 +187,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "いかりがさいこうちょうのときさわったものすべて　いっしゅんでもえあがらせるほどにあつい",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "분노가 최고조에 달할 때 건드린 자는 모두 일순간에 불태워버릴 정도로 뜨겁다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Quand il est fu- rieux, il devient si chaud que toutce qui le touche s'enflamme instantanément.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Wenn sein Zorn den Zenit übersteigt, wird es so heiß,dass alles, was es berührt, in Flam- men aufgeht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Si su furia crece, se calienta tanto que cualquier cosaque toque se prenderá al instante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Quando è davvero arrabbiato diventa così caldo chequalsiasi cosa tocchi va subito a fuoco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "If its rage peaks,\nit becomes so hot\nthat anything that\ftouches it will\ninstantly go\nup in flames.",
       "language": {
         "name": "en",
@@ -195,6 +261,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "もえさかる　たいもうをこすりあわせばくふうをおこして　こうげきするおおわざをかくしもっている",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "한창 타오르는 털을 문질러 폭풍을 일으켜서 공격한다 큰 기술을 감추어 놓고 있다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il a un coup secret dévasta- teur. En frottantsa fourrure ar- dente il crée une forte explosion.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es verfügt über eine verheerende Geheimattacke. Esreibt sein Fell, um Explosionen zu erzeugen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una habilidad secreta y devastadora. Causa explosiones al frotar su pelaje.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Ha una devastante mossa segreta. Può sfregare lapelliccia infuoca- ta causando forti esplosioni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -209,6 +341,61 @@
       }
     },
     {
+      "flavor_text": "バクフーンのまわりで　かげろうがゆらめき　はじめるのはたたかうじゅんびができた　サインなのだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Quand la chaleur de son corps fait miroiter l'air,c'est qu'il est prêt à combattre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Wenn es kampfbe- reit ist, strahlt sein Körper einederartige Hitze aus, dass die Luft um ihn flimmert.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Cuando el calor que libera supera los límites, creauna nube a su alrededor: está listo para luchar.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Quando il calore del suo corpo è così forte da farscintillare l'aria intorno, è pronto per lottare.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "When heat from its\nbody causes the\nair around it to\fshimmer, this is a\nsign that it is\nready to battle.",
       "language": {
         "name": "en",
@@ -217,6 +404,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "しゃくねつの　ほのおで　まわりに　かげろうをつくりだして　すがたを　かくす　ことが　できる。もえあがる　ばくふうは　すべてを　やきつくすぞ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION se cache derrière un chatoyant nuage de chaleur qu'il crée en attisant ses flammes intenses. Ce POKéMON peut générer des rafales explosives qui réduisent tout en cendres.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TORNUPTO versteckt sich hinter einem flimmernden Hitzeschild, den es mit Hilfe seiner heißen Flammen erzeugt. Dieses POKéMON erzeugt Explosionen, die alles in Schutt und Asche legen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION se oculta tras un trémulo haz de calor que crea mediante sus intensas y sofocantes llamaradas. Este POKéMON causa explosiones de fuego que reducen todo a cenizas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION si nasconde avvolto da una lucente nube di calore creata dalle sue fiamme roventi. Questo POKéMON crea esplosioni spettacolari che riducono in cenere ogni cosa.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -231,6 +473,61 @@
       }
     },
     {
+      "flavor_text": "しゃくねつの　ほのおで　まわりに　かげろうをつくりだして　すがたを　かくす　ことが　できる。もえあがる　ばくふうは　すべてを　やきつくすぞ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION se cache derrière un chatoyant nuage de chaleur qu'il crée en attisant ses flammes intenses. Ce POKéMON peut générer des rafales explosives qui réduisent tout en cendres.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TORNUPTO versteckt sich hinter einem flimmernden Hitzeschild, den es mit Hilfe seiner heißen Flammen erzeugt. Dieses POKéMON erzeugt Explosionen, die alles in Schutt und Asche legen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION se oculta tras un trémulo haz de calor que crea mediante sus intensas y sofocantes llamaradas. Este POKéMON causa explosiones de fuego que reducen todo a cenizas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION si nasconde avvolto da una lucente nube di calore creata dalle sue fiamme roventi. Questo POKéMON crea esplosioni spettacolari che riducono in cenere ogni cosa.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "TYPHLOSION obscures itself behind a\nshimmering heat haze that it creates\nusing its intensely hot flames.\fThis POKéMON creates blazing explosive\nblasts that burn everything to cinders.",
       "language": {
         "name": "en",
@@ -239,6 +536,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "しゃくねつの　ほのおで　まわりに　かげろうをつくりだして　すがたを　かくす　ことが　できる。もえあがる　ばくふうは　すべてを　やきつくすぞ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il se cache derrière un chatoyant nuage de chaleur qu'il crée en attisant ses flammes intenses. Il peut générer des rafales explosives qui réduisent tout en cendres.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "TORNUPTO versteckt sich hinter einem Hitzeschild, den es mit Hilfe seiner Flammen erzeugt. Es erzeugt Explosionen, die alles in Schutt und Asche legen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se oculta tras un trémulo haz de calor que crea mediante intensas y sofocantes llamaradas. Provoca explosiones abrasadoras que reducen todo a cenizas.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "TYPHLOSION si nasconde avvolto da una lucente nube di calore creata dalle sue fiamme roventi. Crea esplosioni spetta- colari che riducono in cenere ogni cosa.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -253,6 +605,61 @@
       }
     },
     {
+      "flavor_text": "もえさかる　たいもうを　こすりあわせばくふうを　おこして　こうげきするおおわざを　かくしもっている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il a une technique secrète dévastatrice. En frottant sa fourrure ardente, il crée une forte explosion.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es verfügt über eine verheerende Geheimattacke. Es reibt sein Fell, um Explosionen zu erzeugen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una habilidad secreta y devastadora. Causa explosiones al frotar el pelaje.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Ha una devastante mossa segreta. Può sfregare la pelliccia infuocata causando forti esplosioni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "It has a secret, devastating move. It\nrubs its blazing fur together to cause\nhuge explosions.",
       "language": {
         "name": "en",
@@ -261,6 +668,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "いかりが　さいこうちょうのときさわったもの　すべて　いっしゅんでもえあがらせるほどに　あつい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Quand il est furieux, il devient si chaud que tout ce qui le touche s'enflamme instantanément.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Wenn sein Zorn den Zenit übersteigt, wird es so heiß, dass alles, was es berührt, in Flammen aufgeht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Si su furia crece, se calienta tanto que cualquier cosa que toque arderá al instante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Quando è davvero arrabbiato diventa così caldo che qualsiasi cosa tocchi va subito a fuoco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -275,6 +737,72 @@
       }
     },
     {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il attaque en projetant des flammes. Il se dissimule derrière les vagues de chaleur qu'il produit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitze- flimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It attacks using blasts of fire.\nIt creates heat shimmers with\nintense fire to hide itself.",
       "language": {
         "name": "en",
@@ -283,6 +811,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il attaque en projetant des flammes. Il se dissimule derrière les vagues de chaleur qu'il produit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitze- flimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -297,6 +891,72 @@
       }
     },
     {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il attaque en projetant des flammes. Il se dissimule derrière les vagues de chaleur qu'il produit.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitze- flimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It attacks using blasts of fire.\nIt creates heat shimmers with\nintense fire to hide itself.",
       "language": {
         "name": "en",
@@ -305,6 +965,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "いかりが　さいこうちょうのときさわったもの　すべて　いっしゅんでもえあがらせるほどに　あつい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "분노가 정점에 달했을 때 건드린 자를 모두 순식간에 불태워버릴 정도로 뜨겁다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Quand il est furieux, il devient si chaud que tout ce qu'il touche s'enflamme instantanément.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Wenn sein Zorn den Zenit über- steigt, wird es so heiß, dass alles, was es berührt, in Flammen aufgeht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Si su furia crece, se calienta tanto que cualquier cosa que toque se prenderá al instante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Quando è davvero arrabbiato diventa così caldo che qualsiasi cosa tocchi va subito a fuoco.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -319,6 +1045,72 @@
       }
     },
     {
+      "flavor_text": "もえさかる　たいもうを　こすりあわせばくふうを　おこして　こうげきするおおわざを　かくしもっている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "한창 타오르는 털을 문질러 폭풍을 일으켜서 공격하는 큰 기술을 감추어 놓고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il a un coup secret dévastateur. En frottant sa fourrure ardente, il crée une forte explosion.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es verfügt über eine verheerende Geheimattacke. Es reibt sein Fell, um Explosionen zu erzeugen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una habilidad secreta y devastadora. Causa explosiones al frotar su pelaje.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Ha una devastante mossa segreta. Può sfregare la pelliccia infuocata e causare forti esplosioni.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It has a secret, devastating move.\nIt rubs its blazing fur together\nto cause huge explosions.",
       "language": {
         "name": "en",
@@ -330,10 +1122,65 @@
       }
     },
     {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il attaque en projetant des flammes.\nIl se dissimule derrière les vagues\nde chaleur qu’il produit.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitzeflimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -352,10 +1199,65 @@
       }
     },
     {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il attaque en projetant des flammes.\nIl se dissimule derrière les vagues\nde chaleur qu’il produit.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitzeflimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -371,6 +1273,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitzeflimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -382,6 +1339,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es greift seine Gegner mit Feuer an. Dabei entsteht ein Hitzeflimmern, in dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con llamaradas. Con ellas crea reflejos de calor para ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si cela in una scintillante nube di calore creata dalle fiamme roventi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -792,7 +1804,326 @@
       }
     },
     {
-      "flavor_text": "Said to purify lost, forsaken souls with its flames and guide them\nto the afterlife. I believe its form has been influenced by the\nenergy of the sacred mountain towering at Hisui's center.",
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "使用火焰的爆炸氣浪來攻擊。會用灼熱的火焰製造出熱浪隱藏身影。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon attaque à l’aide de flammes explosives. Il se dissimule derrière la brume produite par la chaleur intense de ses flammes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Es greift Gegner mit Explosionen an und erzeugt mithilfe heißer Flammen einen flimmernden Hitzeschild, hinter dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con explosiones de fuego y utiliza sus intensas y sofocantes llamaradas para crear un haz de calor tras el que ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si nasconde nella foschia creata con vampate ad altissima temperatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "炎の　爆風で　攻撃。しゃく熱の　炎で　陽炎を作り出し　姿を　隠す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "用火焰的爆炸气浪进行攻击。它会用灼热的火焰制造出热浪以隐藏身姿。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con explosiones de fuego y utiliza sus intensas y sofocantes llamaradas para crear un haz de calor tras el que ocultarse.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "ほのおの　ばくふうで　こうげき。しゃくねつの　ほのおで　かげろうをつくりだし　すがたを　かくす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "불꽃 폭풍으로 공격한다. 작열하는 불꽃으로 아지랑이를 만들어 내어 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "使用火焰的爆炸氣浪來攻擊。會用灼熱的火焰製造出熱浪隱藏身影。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon attaque à l’aide de flammes explosives. Il se dissimule derrière la brume produite par la chaleur intense de ses flammes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es greift Gegner mit Explosionen an und erzeugt mithilfe heißer Flammen einen flimmernden Hitzeschild, hinter dem es sich versteckt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con explosiones de fuego y utiliza sus intensas y sofocantes llamaradas para crear un haz de calor tras el que ocultarse.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Attacca usando fiamme esplosive. Si nasconde nella foschia creata con vampate ad altissima temperatura.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It attacks using blasts of fire. It creates heat shimmers with intense fire to hide itself.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "炎の　爆風で　攻撃。しゃく熱の　炎で　陽炎を作り出し　姿を　隠す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "用火焰的爆炸气浪进行攻击。它会用灼热的火焰制造出热浪以隐藏身姿。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ataca con explosiones de fuego y utiliza sus intensas y sofocantes llamaradas para crear un haz de calor tras el que ocultarse.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "ヒスイの中心にそびえし　霊山の気が影響した姿と　考察。　行き場　失いし霊魂を　己の炎で浄化し　送ると言う。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "히스이 중심에 우뚝 선 영산의 기운에 영향을 받은 모습으로 보인다. 갈 곳 없는 영혼을 자신의 불꽃으로 정화하여 저승으로 인도한다고 한다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "據考察，牠是受到聳立於洗翠中心的靈山所發之氣的影響，才形成了現在的模樣。據說會用自己的火焰淨化並超渡無處可去的靈魂。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "On dit qu’il purifie les âmes perdues à l’aide de ses flammes avant de les envoyer dans l’au-delà. Je pense que sa forme est influencée par la montagne sacrée située au cœur de Hisui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Ich vermute, dass die Energie des heiligen Berges im Zentrum Hisuis sein Äußeres beeinflusst hat. Es heißt, es reinige verlorene Seelen in seinen Flammen, um sie sodann ins Jenseits zu führen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Mi teoría es que la montaña sagrada que se yergue en el centro de Hisui ha influido en su apariencia. Se dice que purifica con sus llamas a las almas errantes y las conduce al otro mundo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Reputo l’atmosfera del monte sacro che si erge nel cuore di Hisui causa del suo mutato aspetto. Si dice mondi le anime smarrite con le proprie vampe per condurle verso l’aldilà.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Said to purify lost, forsaken souls with its flames and guide them to the afterlife. I believe its form has been influenced by the energy of the sacred mountain towering at Hisui’s center.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -800,6 +2131,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "ヒスイの中心にそびえし　霊山の気が影響した姿と　考察。　行き場　失いし霊魂を　己の炎で浄化し　送ると言う。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "据考察，它是受到耸立于洗翠中心的灵山之气影响，才形成了现在的模样。据说会用自己的火焰净化并超渡无处可去的灵魂。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Mi teoría es que la montaña sagrada que se yergue en el centro de Hisui ha influido en su apariencia. Se dice que purifica con sus llamas a las almas errantes y las conduce al otro mundo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "もえさかる　たいもうを　こすりあわせばくふうを　おこして　こうげきするおおわざを　かくしもっている。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "활활 타오르는 털을 문질러 폭풍을 일으켜서 공격하는 큰 기술을 감추어 놓고 있다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會摩擦熊熊燃燒著的體毛，掀起爆炸氣浪進行攻擊。擁有深藏不露的大絕招。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il maîtrise un coup secret dévastateur : il crée des rafales explosives en frottant sa fourrure ardente.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es verfügt über eine verheerende Geheimattacke, bei der es sein flammendes Fell reibt, um so Explosionen zu erzeugen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Posee una técnica secreta y devastadora que consiste en atacar frotando su pelaje ardiente para provocar explosiones.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Ha una devastante mossa segreta: causa forti esplosioni sfregando la pelliccia infuocata.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It has a secret, devastating move. It rubs its blazing fur to cause huge explosions.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "燃えさかる　体毛を　こすり合わせ爆風を　起こして　攻撃する大技を　隠し持っている。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "该宝可梦藏有大绝招。会摩擦熊熊燃烧着的体毛，掀起爆炸气浪进行攻击。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Posee una técnica secreta y devastadora que consiste en atacar frotando su pelaje ardiente para provocar explosiones.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "いかりが　！\u0003\u0007最高潮さいこうちょう最高潮のときさわったもの　すべて　いっしゅんでもえあがらせるほどに　あつい。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "분노가 정점에 달했을 때 건드린 자를 모두 순식간에 불태워 버릴 정도로 뜨겁다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "當牠憤怒到極點時，會熱到能將碰到的所有東西瞬間點燃。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Quand sa colère atteint son paroxysme, son corps devient si chaud que tout ce qu’il touche s’enflamme instantanément.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Wenn sein Zorn das Maximum erreicht, wird es so heiß, dass alles, was es berührt, augenblicklich in Flammen aufgeht.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Cuando su furia alcanza su apogeo, se calienta tanto que cualquier cosa que toque prenderá al instante.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Quando la sua rabbia raggiunge l’apice, diventa così caldo da incendiare in un istante qualsiasi cosa tocchi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "怒りが　！\u0003\u0007最高潮さいこうちょう最高潮のとき触ったもの　すべて　一瞬で燃え上がらせるほどに　熱い。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "愤怒到极点时，它热得能将碰到的所有东西瞬间点燃。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Cuando su furia alcanza su apogeo, se calienta tanto que cualquier cosa que toque prenderá al instante.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

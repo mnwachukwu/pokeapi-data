@@ -177,6 +177,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "いつでも　げんきいっぱい。つよくなるため　まけても　まけてもあいてにたちむかっていく",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "항상 기운이 넘친다 강해지기 위해 계속 져도 상대에게 덤벼든다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il est plein d'énergie. Il se bat tout le tempspour être plus fort, quitte à perdre un combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Es strotzt vor Energie. Um noch stärker zu werden,kämpft es weiter, auch wenn es ver- loren hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Ataca siempre con mucha energía. Para fortalecersea sí mismo, sigue luchando aunque pierda.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "È sempre traboc- cante di energia. Per rinforzarsicontinua a combat- tere anche dopo aver perso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "It is always\nbursting with en­\nergy. To make it­\fself stronger, it\nkeeps on fighting\neven if it loses.",
       "language": {
         "name": "en",
@@ -185,6 +251,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "てごろな　あいてをみつけるとすぐになぐりかかってくるのでちいさくても　ゆだんならない",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "어울리는 상대를 발견하면 바로 공격해오기 때문에 몸집이 작아도 방심은 할 수 없다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Même petit il ne vaut mieux pas l'ignorer:il frappe fort et souvent sans prévenir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es ist zwar nicht groß, aber dennoch unübersehbar, dennes schlägt jeder Zeit ohne Vorwarnung zu.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Aunque es pequeño, es mejor no ignorarlo porqueatacará cualquier objetivo sin previo aviso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "È piccolo, ma non passa inosservato, perché colpiscesenza preavviso qualsiasi oggetto nelle vicinanze.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -199,6 +331,61 @@
       }
     },
     {
+      "flavor_text": "かくとうセンスをみがくためあらゆる　あいてにたちむかう。まけんきがものすごく　つよい",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Pour augmenter ses capacités, il cherche à se bat-tre contre n'im- porte qui. Il est très courageux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Um seine Kampf- fähigkeiten zu verbessern, trittes gegen jeden an. Es besitzt großen Kampfgeist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Para mejorar sus técnicas de lucha, desafiará acualquiera. Tiene un espíritu muy competitivo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sfida chiunque per mettere alla prova le sua abilitànella lotta. Ha un forte spirito agonistico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "To brush up on its\nfighting skills,\nit will challenge\fanyone. It has a\nvery strong com­\npetitive spirit.",
       "language": {
         "name": "en",
@@ -207,6 +394,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "まいにち　トレーニング　しないと　ストレスがたまってしまうので　トレーナーは　そだてる　ときスケジュールかんりに　くふうが　ひつようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "DEBUGANT devient nerveux s'il ne s'entraîne pas tous les jours. Lorsqu'un DRESSEUR élève ce POKéMON, il doit établir et appliquer un programme d'entraînement très complet.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "RABAUZ muss jeden Tag trainieren, sonst ist es nicht ausgelastet und reagiert gestresst. Wenn man dieses POKéMON trainiert, muss man zahlreiche Trainingsmethoden einsetzen und sie ständig ausbauen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TYROGUE se pone demasiado nervioso si no lo sacan a entrenarse cada día. Su ENTRENADOR debe establecer y mantener ciertos métodos de entrenamiento durante la cría.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "TYROGUE ha bisogno di allenarsi ogni giorno per scaricare la sua energia. Gli ALLENATORI che lo allevano devono stabilire e praticare diverse metodologie di allenamento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -221,6 +463,61 @@
       }
     },
     {
+      "flavor_text": "まいにち　トレーニング　しないと　ストレスがたまってしまうので　トレーナーは　そだてる　ときスケジュールかんりに　くふうが　ひつようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "DEBUGANT devient nerveux s'il ne s'entraîne pas tous les jours. Lorsqu'un DRESSEUR élève ce POKéMON, il doit établir et appliquer un programme d'entraînement très complet.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "RABAUZ muss jeden Tag trainieren, sonst ist es nicht ausgelastet und reagiert gestresst. Wenn man dieses POKéMON trainiert, muss man zahlreiche Trainingsmethoden einsetzen und ausbauen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TYROGUE se pone demasiado nervioso si no lo sacan a entrenarse cada día. Su ENTRENADOR debe establecer y mantener ciertos métodos de entrenamiento durante la cría.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "TYROGUE ha bisogno di allenarsi ogni giorno per scaricare la sua energia. Gli ALLENATORI che lo allevano devono stabilire e praticare diverse metodologie di allenamento.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "TYROGUE becomes stressed out if it\ndoes not get to train every day.\nWhen raising this POKéMON, the TRAINER\fmust establish and uphold various\ntraining methods.",
       "language": {
         "name": "en",
@@ -229,6 +526,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "まいにち　トレーニング　しないと　ストレスがたまってしまうので　トレーナーは　そだてる　ときスケジュールかんりに　くふうが　ひつようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il devient nerveux s'il ne s'entraîne pas tous les jours. Lorsqu'un DRESSEUR élève ce POKéMON, il doit établir et appliquer un programme d'entraînement très complet.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "RABAUZ muss jeden Tag trainieren, sonst ist es nicht ausgelastet. Wenn man es trainiert, muss man zahlreiche Trainingsmethoden einsetzen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se pone demasiado nervioso si no lo sacan a entrenarse cada día. Por esta razón, su ENTRENADOR debe mantener una rutina de entrenamiento regular durante la cría.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "TYROGUE ha bisogno di allenarsi ogni giorno per scaricare la sua energia. Chi lo alleva deve stabilire allenamenti metodici e regolari.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -243,6 +595,61 @@
       }
     },
     {
+      "flavor_text": "てごろな　あいてを　みつけるとすぐに　なぐりかかってくるのでちいさくても　ゆだんならない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Même s'il est petit, il vaut mieux ne pas l'ignorer: il frappe fort et souvent sans prévenir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es ist zwar nicht groß, aber dennoch unübersehbar, denn es schlägt jederzeit ohne Vorwarnung zu.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Aunque es pequeño, es mejor no ignorarlo porque atacará cualquier objetivo sin previo aviso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "È piccolo, ma non passa inosservato, perché colpisce senza preavviso qualsiasi oggetto nelle vicinanze.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "Even though it is small, it can’t be\nignored because it will slug any handy\ntarget without warning.",
       "language": {
         "name": "en",
@@ -251,6 +658,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "いつでも　げんきいっぱい。つよくなるため　まけても　まけてもあいてに　たちむかっていく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il déborde d'énergie. Il se bat tout le temps pour être plus fort, quitte à perdre un combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Es strotzt vor Energie. Um noch stärker zu werden, kämpft es weiter, auch wenn es verloren hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Ataca siempre con mucha energía. Para fortalecerse a sí mismo, sigue luchando aunque pierda.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "È sempre traboccante di energia. Per rinforzarsi continua a combattere anche dopo aver perso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -265,6 +727,72 @@
       }
     },
     {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il est réputé pour sa combativité. Il se blesse toujours en défiant des ennemis plus grands.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbe- gierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Subisce sempre ferite dai nemici più forti di lui che sfida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It is famous for its eagerness to\nfight and always nurses injuries\nfrom challenging larger foes.",
       "language": {
         "name": "en",
@@ -273,6 +801,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il est réputé pour sa combativité. Il se blesse toujours en défiant des ennemis plus grands.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbe- gierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Subisce sempre ferite dai nemici più forti di lui che sfida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -287,6 +881,72 @@
       }
     },
     {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il est réputé pour sa combativité. Il se blesse toujours en défiant des ennemis plus grands.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbe- gierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Subisce sempre ferite dai nemici più forti di lui che sfida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It is famous for its eagerness to\nfight and always nurses injuries\nfrom challenging larger foes.",
       "language": {
         "name": "en",
@@ -295,6 +955,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "いつでも　げんきいっぱい。つよくなるため　まけても　まけてもあいてに　たちむかっていく。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "항상 기운이 넘친다. 강해지기 위해 계속 져도 상대에게 맞선다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il est plein d'énergie. Il se bat tout le temps pour être plus fort, quitte à perdre un combat.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Es strotzt vor Energie. Um noch stärker zu werden, kämpft es weiter, auch wenn es verloren hat.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Ataca siempre con mucha energía. Para fortalecerse a sí mismo, sigue luchando aunque pierda.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Sempre traboccante di energia. Per rinforzarsi continua a combattere anche dopo aver perso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -309,6 +1035,72 @@
       }
     },
     {
+      "flavor_text": "てごろな　あいてを　みつけるとすぐに　なぐりかかってくるのでちいさくても　ゆだんならない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "만만한 상대를 발견하면 바로 공격해오기 때문에 몸집이 작아도 방심은 할 수 없다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Même petit, il ne vaut mieux pas l'ignorer: il frappe fort et souvent sans prévenir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es ist zwar nicht groß, aber dennoch unübersehbar, denn es schlägt jederzeit ohne Vorwarnung zu.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Aunque es pequeño, es mejor no ignorarlo porque atacará cualquier objetivo sin previo aviso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Pur essendo piccolo, non passa inosservato: colpisce senza preavviso qualsiasi oggetto nelle vicinanze.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "Even though it is small, it can’t be\nignored because it will slug any\nhandy target without warning.",
       "language": {
         "name": "en",
@@ -320,10 +1112,65 @@
       }
     },
     {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il est réputé pour sa combativité.\nIl se blesse toujours en défiant\ndes ennemis plus grands.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbegierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Subisce sempre ferite dai nemici più forti di lui che sfida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -342,10 +1189,65 @@
       }
     },
     {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il est réputé pour sa combativité.\nIl se blesse toujours en défiant\ndes ennemis plus grands.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbegierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Subisce sempre ferite dai nemici più forti di lui che sfida.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -361,6 +1263,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbegierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Quando sfida nemici più forti di lui, subisce sempre ferite.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -372,6 +1329,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Es ist bekannt für seine Kampfbegierde. Es erholt sich ständig von Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por luchar con enemigos más grandes.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "È famoso per la sua brama di lotta. Quando sfida nemici più forti di lui, subisce sempre ferite.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1021,6 +2033,490 @@
       "version": {
         "name": "shield",
         "url": "/api/v2/version/34/"
+      }
+    },
+    {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon connu pour son irascibilité est toujours couvert de blessures, car il s’attaque à des ennemis plus grands que lui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Dieses für seine Streitsucht bekannte Pokémon legt sich gerne mit größeren Gegnern an und erleidet dadurch ständig Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por enfrentarse a enemigos de mayor tamaño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ha la fama di vero attaccabrighe. Sfida spesso nemici più grandi di lui e per questo è sempre ricoperto di ferite.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It is famous for its eagerness to fight and always nurses injuries from challenging larger foes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "ケンカっぱやいことで　有名。自分よりも　大きな　相手に挑みかかるので　傷が　絶えない。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por enfrentarse a enemigos de mayor tamaño.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "けんかっぱやいことで　ゆうめい。じぶんよりも　おおきな　あいてにいどみかかるので　きずが　たえない。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "툭하면 싸우려 드는 것으로 유명하다. 자신보다 큰 상대에게 도전하므로 상처가 끊이지 않는다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon connu pour son irascibilité est toujours couvert de blessures, car il s’attaque à des ennemis plus grands que lui.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Dieses für seine Streitsucht bekannte Pokémon legt sich gerne mit größeren Gegnern an und erleidet dadurch ständig Verletzungen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por enfrentarse a enemigos de mayor tamaño.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ha la fama di vero attaccabrighe. Sfida spesso nemici più grandi di lui e per questo è sempre ricoperto di ferite.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It is famous for its eagerness to fight and always nurses injuries from challenging larger foes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "ケンカっぱやいことで　有名。自分よりも　大きな　相手に挑みかかるので　傷が　絶えない。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Famoso por su disposición a la lucha. Siempre tiene heridas por enfrentarse a enemigos de mayor tamaño.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "さまざまな　あいてと　たたかうなかでじぶんに　あった　かくとうスタイルをもさくする　ひたむきな　ポケモン。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "다양한 상대와 싸우면서 자신에게 맞는 격투 스타일을 모색하는 진지한 포켓몬이다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "會透過與各式各樣的對手戰鬥，來摸索出適合自己的格鬥風格。是總是全力以赴的寶可夢。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon déterminé affronte toutes sortes d’adversaires à la recherche du style de combat qui lui convient le mieux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Dieses zielstrebige Pokémon kämpft mit vielen verschiedenen Gegnern, um den Kampfstil zu finden, der am besten zu ihm passt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon tan decidido combate contra todo tipo de rivales en su búsqueda de un estilo de lucha propio.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Questo Pokémon determinato ricerca lo stile di lotta più adatto a sé affrontando avversari di ogni tipo.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "This earnest Pokémon battles all sorts of opponents, searching for the fighting style that suits it best.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "様々な　相手と　戦うなかで自分に　合った　格闘スタイルを模索する　ひたむきな　ポケモン。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "做事一心一意的宝可梦。会在与各种对手战斗的过程中摸索出适合自己的格斗风格。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Este Pokémon tan decidido combate contra todo tipo de rivales en su búsqueda de un estilo de lucha propio.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "もっともっと　つよく　なりたくてがむしゃらに　からだを　きたえてはてあたりしだい　たたかいを　いどむ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "훨씬 더 강해지고자 악착같이 몸을 단련하고 닥치는 대로 싸움을 걸어온다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "想讓自己變得更強更壯，因此一昧地猛鍛鍊身體，逢見任何對手都會發起對戰。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Son désir de devenir toujours plus fort le pousse à entraîner son corps sans relâche et à défier tout ce qui bouge.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Um immer stärker zu werden, stählt es seinen Körper wie besessen und fordert absolut jeden zum Kampf heraus, der ihm über den Weg läuft.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Con el fin de volverse cada vez más fuerte, combate contra todo el que se le ponga por delante para entrenar su cuerpo sin mesura.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Punta a diventare sempre più forte, perciò si allena ossessivamente sfidando chiunque si ritrovi di fronte.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Its intense desire to become stronger and stronger drives it to recklessly train its body and challenge any opponent it can find to battle.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "もっともっと　強く　なりたくてがむしゃらに　体を　鍛えては手当たり次第　戦いを　挑む。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "因为想要变得更强，所以会疯狂锻炼身体，遇到谁都会上前挑战。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Con el fin de volverse cada vez más fuerte, combate contra todo el que se le ponga por delante para entrenar su cuerpo sin mesura.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

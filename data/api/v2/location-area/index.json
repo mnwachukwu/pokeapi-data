@@ -1,5 +1,5 @@
 {
-  "count": 1539,
+  "count": 1541,
   "next": null,
   "previous": null,
   "results": [
@@ -6158,6 +6158,14 @@
     {
       "name": "olivine-city-gym",
       "url": "/api/v2/location-area/1665/"
+    },
+    {
+      "name": "nacrene-city-dyes-house",
+      "url": "/api/v2/location-area/1666/"
+    },
+    {
+      "name": "hoenn-route-107-underwater",
+      "url": "/api/v2/location-area/1667/"
     }
   ]
 }

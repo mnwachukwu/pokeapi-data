@@ -257,6 +257,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "いつも　きのふりをしている。からだのつくりはしょくぶつよりいしや　いわなどにちかいようだ",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "항상 나무행세를 하고 있다 몸의 구성은 식물보다 돌이나 바위쪽에 가깝다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Il fait semblant d'être un arbre. Sa composition esten fait plus proche de la pierre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es vorgibt, ein Baum zu sein, kommt seine Ver-fassung einem Stein näher als einer Pflanze.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Aunque pretende ser un árbol, en su composición separece más a una roca que a una planta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Sebbene finga di essere un albero, la composizionesembra più simile a quella di una roccia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "Although it always\npretends to be a\ntree, its composi­\ftion appears to be\ncloser to a rock\nthan a plant.",
       "language": {
         "name": "en",
@@ -265,6 +331,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "おそわれないようにきのまねをする。みずがにがてで　あめがふりだすといつのまにか　すがたをけす",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "습격당하지 않도록 나무흉내를 낸다 물에 약하기 때문에 비가 내리면 어느 순간에 모습을 감춰버린다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Il se déguise en arbre pour éviter les problèmes.Il déteste l'eau et se cache par temps de pluie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es tarnt sich als Baum, um nicht an- gegriffen zu wer-den. Es hasst Was- ser, darum läuft es bei Regen weg.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Se disfraza de árbol para no ser atacado. Odia elagua, por lo que desaparecerá si empieza a llover.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Si traveste da albero per evitare gli attacchi.Odiando l'acqua, scompare appena inizia a piovere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -279,6 +411,61 @@
       }
     },
     {
+      "flavor_text": "かぜも　ないのにゆれている　きをみかけたら　それがウソッキー。あめのひはすがたをかくすという",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Une branche remue alors qu'il n'y a pas de vent?Vous venez de trouver un SIMULARBRE.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Bewegt ein Baum bei Windstille einen Ast, ist esein MOGELBAUM, das sich vor dem Regen schützt.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Si ves una rama moverse cuando no hay viento, habrásencontrado un SUDOWOODO. Cuando llueve se esconde.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Se si nota un albero ondeggiare anche se non c'èvento, quello non è un albero, ma SUDOWOODO.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "If a tree branch\nshakes when there\nis no wind, it's a\fSUDOWOODO, not a\ntree. It hides\nfrom the rain.",
       "language": {
         "name": "en",
@@ -287,6 +474,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "てきに　おそわれない　ように　きの　ふりをする。りょうては　１ねんじゅう　みどりいろなのでふゆは　にせものだと　すぐに　ばれてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SIMULARBRE se camoufle en arbre pour éviter d'être attaqué par ses ennemis. Mais étant donné que ses pattes restent vertes toute l'année, ce POKéMON est facile à repérer pendant l'hiver.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "MOGELBAUM tarnt sich als Baum, um Angriffen von Feinden aus dem Weg zu gehen. Da seine Vorderbeine aber das ganze Jahr über grün bleiben, fällt seine Tarnung im Winter leicht auf.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SUDOWOODO se camufla adoptando la imagen de un árbol para que no le ataque ningún enemigo. El problema viene en invierno; ya que las patas se le ven verdes y es fácil identificarle.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SUDOWOODO si camuffa da albero per evitare gli attacchi nemici. Tuttavia, poiché le zampe anteriori sono sempreverdi, d'inverno il POKéMON viene spesso scambiato per una pianta artificiale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -301,6 +543,61 @@
       }
     },
     {
+      "flavor_text": "てきに　おそわれない　ように　きの　ふりをする。りょうては　１ねんじゅう　みどりいろなのでふゆは　にせものだと　すぐに　ばれてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SIMULARBRE se camoufle en arbre pour éviter d'être attaqué par ses ennemis. Mais étant donné que ses pattes restent vertes toute l'année, ce POKéMON est facile à repérer pendant l'hiver.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "MOGELBAUM tarnt sich als Baum, um Angriffen von Feinden aus dem Weg zu gehen. Da seine Vorderbeine aber das ganze Jahr über grün bleiben, fällt seine Tarnung im Winter leicht auf.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SUDOWOODO se camufla adoptando la imagen de un árbol para que no le ataque ningún enemigo. El problema viene en invierno; ya que las patas se le ven verdes y es fácil identificarle.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SUDOWOODO si camuffa da albero per evitare gli attacchi nemici. Tuttavia, poiché le zampe anteriori sono sempreverdi, d'inverno il POKéMON viene spesso scambiato per una pianta artificiale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "SUDOWOODO camouflages itself as a tree\nto avoid being attacked by enemies.\nHowever, because the forelegs remain\fgreen throughout the year, the POKéMON\nis easily identified as a fake during\nthe winter.",
       "language": {
         "name": "en",
@@ -309,6 +606,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "てきに　おそわれない　ように　きの　ふりをする。りょうては　１ねんじゅう　みどりいろなのでふゆは　にせものだと　すぐに　ばれてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Il se camoufle en arbre pour éviter d'être attaqué par ses ennemis. Mais étant donné que ses pattes sont vertes toute l'année, il est facile à repérer pendant l'hiver.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "MOGELBAUM tarnt sich als Baum, um Angrif- fen aus dem Weg zu gehen. Da seine Vorder- beine aber das ganze Jahr über grünen, fällt seine Tarnung im Winter leicht auf.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Se camufla adoptando la imagen de un árbol para que no le ataque ningún enemigo. El problema viene en invierno: las patas se le ven verdes y es fácil identificarle.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "SUDOWOODO evita gli attacchi nemici camuffandosi da albero. In inverno si capisce che non è una pianta dalle zampe anteriori sempreverdi.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -323,6 +675,61 @@
       }
     },
     {
+      "flavor_text": "おそわれないように　きのまねをする。みずがにがてで　あめが　ふりだすといつのまにか　すがたを　けす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Il se déguise en arbre pour éviter les problèmes. Il déteste l'eau et se cache par temps de pluie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es tarnt sich als Baum, um nicht angegriffen zu werden. Es hasst Wasser, darum läuft es bei Regen weg.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Se disfraza de árbol para no ser atacado. Odia el agua, por lo que desaparecerá si empieza a llover.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Si traveste da albero per evitare gli attacchi. Odiando l'acqua, scompare appena inizia a piovere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "It disguises itself as a tree to avoid\nattack. It hates water, so it will\ndisappear if it starts raining.",
       "language": {
         "name": "en",
@@ -331,6 +738,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "いつも　きのふりを　している。からだの　つくりは　しょくぶつよりいしや　いわなどに　ちかいようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Il fait semblant d'être un arbre. Sa composition est en fait plus proche de la pierre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es vorgibt, ein Baum zu sein, kommt seine Verfassung einem Stein näher als einer Pflanze.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Aunque pretende ser un árbol, en su composición se parece más a una roca que a una planta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Sebbene finga di essere un albero, la sua composizione sembra più simile a quella di una roccia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -345,6 +807,72 @@
       }
     },
     {
+      "flavor_text": "じゅもくの　ように　みえる　からだはじつは　いわや　いしに　ちかい。みずには　めっぽう　よわいのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "수목처럼 보이는 몸은 실제로는 바위나 돌에 가깝다. 물에는 대단히 약하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "On pourrait le prendre pour un arbre, mais il est plus proche d'une pierre. L'eau est son point faible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Auch wenn es wie ein Baum aussieht, ist es eher wie ein Stein o. Fels. Es ist schwach gegenüber Wasser.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca un árbol, su cuerpo se asemeja a las rocas y piedras. Es débil frente al agua.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Ha l'aspetto di un albero, ma il suo corpo è più simile alla roccia. È debole contro l'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "Despite appearing to be a tree,\nits body is closer to rocks and\nstones. It is very weak to water.",
       "language": {
         "name": "en",
@@ -353,6 +881,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "きの　ふりをして　みちばたにたっているが　あめが　ふってくるといつのまにか　すがたを　けす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "나무인 척해서 길가에 서 있지만 비가 내리면 어느 사이엔가 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Il borde les routes en se faisant passer pour un arbre. Il semble disparaître quand la pluie tombe.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Es steht an Pfaden und tut so, als sei es ein Baum. Im Regen scheint es zu verschwinden.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Simula ser un árbol en los caminos. Si comienza a llover, desaparece.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Si piazza lungo i sentieri fingendosi un albero. Scompare non appena comincia a piovere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -367,6 +961,72 @@
       }
     },
     {
+      "flavor_text": "じゅもくの　ように　みえる　からだはじつは　いわや　いしに　ちかい。みずには　めっぽう　よわいのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "수목처럼 보이는 몸은 실제로는 바위나 돌에 가깝다. 물에는 대단히 약하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "On pourrait le prendre pour un arbre, mais il est plus proche d'une pierre. L'eau est son point faible.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Auch wenn es wie ein Baum aussieht, ist es eher wie ein Stein o. Fels. Es ist schwach gegenüber Wasser.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca un árbol, su cuerpo se asemeja a las rocas y piedras. Es débil frente al agua.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Ha l'aspetto di un albero, ma il suo corpo è più simile alla roccia. È debole contro l'acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "To avoid being attacked, it does\nnothing but mimic a tree. It hates\nwater and flees from rain.",
       "language": {
         "name": "en",
@@ -375,6 +1035,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "いつも　きのふりを　している。からだの　つくりは　しょくぶつよりいしや　いわなどに　ちかいようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "항상 나무인 척하고 있다. 몸의 구조는 식물보다 돌이나 바위에 가까운 듯하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Il fait semblant d'être un arbre. Sa composition est en fait plus proche de la pierre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es vorgibt, ein Baum zu sein, kommt seine Zusammensetzung einem Stein näher als einer Pflanze.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Aunque pretende ser un árbol, en su composición se parece más a una roca que a una planta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Sebbene finga di essere un albero, la composizione sembra più simile a quella di una roccia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -389,6 +1115,72 @@
       }
     },
     {
+      "flavor_text": "おそわれないように　きのまねをする。みずがにがてで　あめが　ふりだすといつのまにか　すがたを　けす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "습격당하지 않도록 나무 흉내를 낸다. 물에 약하기 때문에 비가 내리면 어느 순간에 모습을 감춰버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Il se déguise en arbre pour éviter les problèmes. Il déteste l'eau et se cache par temps de pluie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es tarnt sich als Baum, um nicht an- gegriffen zu werden. Es hasst Was- ser, darum läuft es bei Regen weg.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Se disfraza de árbol para no ser atacado. Odia el agua, por lo que desaparecerá si empieza a llover.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Si traveste da albero per evitare gli attacchi. Odiando l'acqua, scompare appena inizia a piovere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It disguises itself as a tree to\navoid attack. It hates water, so it\nwill disappear if it starts raining.",
       "language": {
         "name": "en",
@@ -400,10 +1192,65 @@
       }
     },
     {
+      "flavor_text": "こうげき　されないように　ひたすらきのまねをしているが　みずはにがてであめになると　どこかに　にげだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "공격받지 않기 위해 필사적으로 나무 흉내를 내며, 물을 싫어하여 비가 올 때는 어딘가로 사라진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il prend l’apparence d’un arbre\npour éviter les attaques, mais il\ndéteste l’eau et fuit la pluie.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Um einen Angriff zu vermeiden, ahmt es einen Baum nach. Es hasst zudem Wasser und flieht vor Regen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que le ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Evita gli attacchi nemici rimanendo immobile e camuffandosi da albero. Odia l'acqua e rifugge la pioggia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -422,10 +1269,65 @@
       }
     },
     {
+      "flavor_text": "こうげき　されないように　ひたすらきのまねをしているが　みずはにがてであめになると　どこかに　にげだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "공격받지 않기 위해 필사적으로 나무 흉내를 내며, 물을 싫어하여 비가 올 때는 어딘가로 사라진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il prend l’apparence d’un arbre\npour éviter les attaques, mais il\ndéteste l’eau et fuit la pluie.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Um einen Angriff zu vermeiden, ahmt es einen Baum nach. Es hasst zudem Wasser und flieht vor Regen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que le ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Evita gli attacchi nemici rimanendo immobile e camuffandosi da albero. Odia l'acqua e rifugge la pioggia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -441,6 +1343,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "こうげき　されないように　ひたすらきのまねをしているが　みずはにがてであめになると　どこかに　にげだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "공격받지 않기 위해 필사적으로 나무 흉내를 내며, 물을 싫어하여 비가 올 때는 어딘가로 사라진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Um einen Angriff zu vermeiden, ahmt es einen Baum nach. Es hasst zudem Wasser und flieht vor Regen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que le ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Evita gli attacchi nemici rimanendo immobile e camuffandosi da albero. Odia l'acqua e rifugge la pioggia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -452,6 +1409,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "こうげき　されないように　ひたすらきのまねをしているが　みずはにがてであめになると　どこかに　にげだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "공격받지 않기 위해 필사적으로 나무 흉내를 내며, 물을 싫어하여 비가 올 때는 어딘가로 사라진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Um einen Angriff zu vermeiden, ahmt es einen Baum nach. Es hasst zudem Wasser und flieht vor Regen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que le ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Evita gli attacchi nemici rimanendo immobile e camuffandosi da albero. Odia l'acqua e rifugge la pioggia.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1588,7 +2600,326 @@
       }
     },
     {
-      "flavor_text": "Though it pretends to be a tree, it fails to fool even children.\nTo the touch, its body feels more like rock than tree bark.\nSudowoodo's extreme aversion to water merits special note.",
+      "flavor_text": "じゅもくの　ように　みえる　からだはじつは　いわや　いしに　ちかい。みずには　めっぽう　よわいのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "수목처럼 보이는 몸은 실제로는 바위나 돌에 가깝다. 물에는 대단히 약하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "看起來像是樹木的身體，實際上更接近石頭或岩石。對水完全沒有抵抗力。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Bien qu’il ressemble à un arbre, la composition de son corps est proche de celle de la pierre. Il est très sensible à l’eau.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Es mag aussehen wie ein Baum, doch sein Körper besitzt eher die Beschaffenheit von Felsgestein, weshalb es sehr schwach gegenüber Wasser ist.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca un árbol, su cuerpo se asemeja más a las rocas y piedras. Es débil frente al agua.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Ha l’aspetto di un albero, ma il suo corpo è più simile alla roccia o alla pietra. Non sopporta l’acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Though it looks like a tree, its body is actually more like rock or stone. The Pokémon is very weak to water.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "樹木の　ように　見える　体はじつは　岩や　石に　近い。水には　めっぽう　弱いのだ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "虽然身体看上去像树木，但其实更接近石头或岩石。对水完全没有抵抗力。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Aunque parezca un árbol, su cuerpo se asemeja más a las rocas y piedras. Es débil frente al agua.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "きの　ふりをして　みちばたにたっているが　あめが　ふってくるといつのまにか　すがたを　けす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "나무인 척하며 길가에 서 있지만 비가 내리면 어느 사이엔가 모습을 감춘다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "總是偽裝成樹的樣子站在路邊。只要一開始下雨，就會在不知不覺間消失無蹤。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Il borde les chemins en se faisant passer pour un arbre, mais il disparaît soudainement quand il se met à pleuvoir.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Es steht am Wegesrand und tut so, als sei es ein Baum. Doch kaum beginnt es zu regnen, nimmt es fluchtartig Reißaus.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se planta junto a los caminos fingiendo ser un árbol, pero desaparece en cuanto empieza a llover.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Si piazza lungo le strade fingendosi un albero, ma scompare non appena comincia a piovere.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "It stands along paths pretending to be a tree. If it starts raining, it seems to disappear.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "木の　ふりをして　道端に立っているが　雨が　降ってくるといつの間にか　姿を　消す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "会伪装成树的样子站在路边，如果天上开始下雨，就会在不知不觉间消失不见。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Se planta junto a los caminos fingiendo ser un árbol, pero desaparece en cuanto empieza a llover.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "樹木の素振りするも　幼子も　欺けず。その体は　樹皮ならず　岩の手触り。水を　ひどく嫌う習性　特記に値す。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "나무 행세를 하지만 어린아이도 못 속인다. 몸은 나무껍질보다는 바위 같은 느낌이다. 물을 매우 싫어하는 습성은 특기할 만하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "偽裝成樹木，卻連幼童也難以騙過。體表並非樹皮，觸感彷若岩石。值得一提的是，此寶可夢極其怕水。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Il tente de se faire passer pour un arbre, mais personne n’est dupe. La texture de son corps s’apparente davantage à celle de la pierre qu’à celle de l’écorce. Ce Pokémon exècre l’eau !",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Es gibt vor, ein Baum zu sein, doch damit führt es nicht einmal Kinder in die Irre. Sein Körper fühlt sich nicht wie Rinde, sondern wie Stein an. Erwähnenswert ist auch seine Abscheu vor Wasser.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Finge ser un árbol, mas no engaña ni a un niño. Al tacto, su textura no es similar a la de la corteza, sino a la de una roca. La gran aversión que siente por el agua es digna de mención.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Benché si finga un albero, non inganna neppure i fanciulli. Al tatto la cute non è corteccia, ma roccia. È degna di nota la sua avversione per l’acqua.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Though it pretends to be a tree, it fails to fool even children. To the touch, its body feels more like rock than tree bark. Sudowoodo’s extreme aversion to water merits special note.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1596,6 +2927,281 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "樹木の素振りするも　幼子も　欺けず。その体は　樹皮ならず　岩の手触り。水を　ひどく嫌う習性　特記に値す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "伪装成树木，却连幼童也难以骗过。体表并非树皮，触感仿若岩石。值得一提的是，此宝可梦极其怕水。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Finge ser un árbol, mas no engaña ni a un niño. Al tacto, su textura no es similar a la de la corteza, sino a la de una roca. La gran aversión que siente por el agua es digna de mención.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "いつも　きのふりを　している。からだの　つくりは　しょくぶつよりいしや　いわなどに　ちかいようだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "항상 나무인 척하고 있다. 몸의 구조는 식물보다 돌이나 바위에 가까운 듯하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Bien qu’il fasse semblant d’être un arbre, par sa composition, il semble plus proche d’un minéral que d’un végétal.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Obwohl es vorgibt, ein Baum zu sein, kommt seine Zusammensetzung einem Stein näher als einer Pflanze.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Aunque pretende ser un árbol, en su composición se parece más a una roca que a una planta.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Sebbene finga di essere un albero, il suo corpo ha una composizione più simile a quella di una roccia che a quella di un vegetale.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "いつも　木のふりを　している。体の　つくりは　植物より石や　岩などに　近いようだ。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Aunque pretende ser un árbol, en su composición se parece más a una roca que a una planta.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "こうげき　されないように　ひたすらきのマネをしているが　みずはにがてであめになると　どこかに　にげだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "공격받지 않기 위해 필사적으로 나무 흉내를 내며, 물을 싫어하여 비가 올 때는 어딘가로 사라진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "為了不讓自己受到攻擊，而不停模仿著樹的樣子，但因為很怕水，所以一下起雨就會逃得無影無蹤。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Il prend l’apparence d’un arbre pour éviter les attaques, mais il déteste l’eau et fuit la pluie.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Um nicht angegriffen zu werden, gibt es vor, ein Baum zu sein. Es hasst jedoch Wasser und flieht vor Regen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que lo ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Finge di essere un albero per evitare di venire attaccato, ma odia l’acqua e quando piove fugge altrove.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "攻撃　されないように　ひたすら木のマネをしているが　水は苦手で雨になると　どこかに　逃げ出す。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Para evitar que lo ataquen, se limita a imitar un árbol. Odia el agua y huye de la lluvia.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
       }
     }
   ],

@@ -261,6 +261,72 @@
   "form_descriptions": [],
   "flavor_text_entries": [
     {
+      "flavor_text": "じまんのツノをあいてのおなかのしたにねじこみ　いっきにもちあげぶんなげてしまう　ちからもち",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "자랑스런 뿔을 상대의 배 밑에 비틀어 박고 한번에 들어올려 집어던져 버리는 천하장사",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON puis- sant attaque avec ses cornes sous leventre de ses en- nemis pour les soulever ensuite.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Dieses kräftige POKéMON rammt sein prämiertesHorn unter den Rumpf des Gegners und wirft ihn um.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Este fuerte POKéMON clava su preciado cuernoen la tripa del enemigo, lo eleva y luego lo arroja.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "Questo potente POKéMON infilza con il corno lapancia del nemico, sollevandolo e tirandolo lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "gold",
+        "url": "/api/v2/version/4/"
+      }
+    },
+    {
       "flavor_text": "This powerful\nPOKéMON thrusts\nits prized horn\funder its enemies’\nbellies then lifts\nand throws them.",
       "language": {
         "name": "en",
@@ -269,6 +335,72 @@
       "version": {
         "name": "gold",
         "url": "/api/v2/version/4/"
+      }
+    },
+    {
+      "flavor_text": "ふだんはとても　おとなしいがミツをすうのをじゃまする　やつはツノをつかって　おいはらう",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "보동은 매우 얌전하지만 꿀을 먹을 때 방해하는 것은 뿔을 사용해 쫓아 버린다",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Le plus souvent docile, il chasse les intrus avecsa corne s'il est attaqué quand il mange du miel.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Es ist ruhig. Wird es aber beim Honignaschen ge-stört, verjagt es den Störenfried mit seinem Horn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser dócil, pero si se le molesta mientrassucciona miel, perseguirá con su cuerno al intruso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
+      }
+    },
+    {
+      "flavor_text": "È pacifico, ma se lo si disturba mentre gusta ilmiele scaccia l'intruso con il suo corno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "silver",
+        "url": "/api/v2/version/5/"
       }
     },
     {
@@ -283,6 +415,61 @@
       }
     },
     {
+      "flavor_text": "ものすごい　かいりきのもちぬし。じぶんのたいじゅうの１００ばいのおもさでも　らくにぶんなげる",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Sa force hercu- léenne lui permet de soulever et dejeter plus de 100 fois son poids.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Mit seiner herku- lischen Kraft kann es Objekte, die100-mal sein Kör- pergewicht haben, mühelos umwerfen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una fuerza descomunal. Puede, sin gran esfuerzo,arrojar objetos que superen su pe- so en cien veces.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "La forza erculea gli permette di lanciare oggetti100 volte più pesanti di lui.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "crystal",
+        "url": "/api/v2/version/6/"
+      }
+    },
+    {
       "flavor_text": "With its Herculean\npowers, it can\neasily throw arou­\fnd an object that\nis 100 times its\nown weight.",
       "language": {
         "name": "en",
@@ -291,6 +478,61 @@
       "version": {
         "name": "crystal",
         "url": "/api/v2/version/6/"
+      }
+    },
+    {
+      "flavor_text": "いっちょくせんに　てきの　ふところに　もぐりこみたくましい　ツノで　すくいあげ　なげとばす。たいぼくも　ねこそぎ　たおす　ほどの　パワーだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SCARHINO charge ses ennemis en ligne droite, se glisse dessous, les attrape et les projette violemment d'un coup de sa puissante corne. Ce POKéMON est tellement fort qu'il pourrait déraciner un arbre.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "SKARABORN geht direkt auf seinen Gegner los, rutscht auf ihn zu, um ihn auszuhebeln und mit seinem mächtigen Horn wegzuschleudern. Dieses POKéMON hat genug Kraft, um einen massigen Baum umzustoßen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "HERACROSS carga en línea recta contra el enemigo, se le queda encajado por debajo, lo agarra y lo lanza con ayuda del fuerte cuerno que tiene. Este POKéMON tiene fuerza hasta para echar abajo un árbol descomunal.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
+      }
+    },
+    {
+      "flavor_text": "HERACROSS si lancia all'attacco dritto contro il nemico, lo afferra con forza, lo solleva in aria e poi lo incorna violentemente scagliandolo lontano. Riesce ad abbattere un grosso albero.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "ruby",
+        "url": "/api/v2/version/7/"
       }
     },
     {
@@ -305,6 +547,61 @@
       }
     },
     {
+      "flavor_text": "てあしの　するどい　ツメが　じめんや　じゅもくにふかく　くいこむので　じまんの　ツノで　あいてをなげとばす　とき　おもいっきり　ふんばれるのだ。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SCARHINO est doté de griffes acérées sur ses pieds. Elles se plantent fermement dans le sol ou dans l'écorce d'un arbre, ce qui permet à ce POKéMON d'être bien stable lorsqu'il veut pro- jeter ses ennemis d'un coup de corne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "SKARABORN hat scharfe Krallen an den Füßen. Diese bohren sich fest in den Boden oder in die Rinde eines Baumes und geben diesem POKéMON einen siche- ren Halt. So kann es seine Gegner mit seinem imposanten Horn wegschleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "HERACROSS tiene unas afiladas garras en los pies, que se clavan con firmeza en la tierra o la corteza de los árboles, dando al POKéMON gran estabilidad y seguridad a la hora de embestir y herir a su rival con el cuerno que tiene.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "HERACROSS è dotato di artigli affilati sulle zampe inferiori, che conficca nel terreno o nella corteccia degli alberi per guadagnare stabilità mentre incorna violentemente i nemici e li scaglia lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "sapphire",
+        "url": "/api/v2/version/8/"
+      }
+    },
+    {
       "flavor_text": "HERACROSS has sharp claws on its feet.\nThese are planted firmly into the\nground or the bark of a tree, giving the\fPOKéMON a secure and solid footing\nto forcefully fling away foes with\nits proud horn.",
       "language": {
         "name": "en",
@@ -313,6 +610,61 @@
       "version": {
         "name": "sapphire",
         "url": "/api/v2/version/8/"
+      }
+    },
+    {
+      "flavor_text": "あまい　じゅえきを　もとめて　もりに　あつまる。てつの　ように　かたい　ひふに　おおわれている。じまんの　ツノで　あいてを　なげとばす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Ils se réunissent dans les forêts à la recherche de sève d'arbre. Il est extrêmement fier de sa corne qu'il utilise pour faire voler ses adversaires.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Es versammelt sich mit seinen Artgenossen im Wald, um nach Baumharz zu suchen. SKARABORN ist stolz auf sein Horn, mit dem es Gegner herumwirft.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "Va en grupo al bosque en busca de la dulce savia de los árboles. Cubierto con una coraza dura como el acero, luce su cuerno orgulloso y voltea con él a los rivales.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
+      }
+    },
+    {
+      "flavor_text": "HERACROSS è ghiotto della dolce linfa degli alberi, che trova nelle foreste. È rivestito da una corazza dura come l'acciaio e usa il corno per scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "emerald",
+        "url": "/api/v2/version/9/"
       }
     },
     {
@@ -327,6 +679,61 @@
       }
     },
     {
+      "flavor_text": "ふだんは　とても　おとなしいがミツをすうのを　じゃまする　やつはツノを　つかって　おいはらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Le plus souvent docile, il chasse les intrus avec sa corne s'il est attaqué quand il mange du miel.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Es ist ruhig. Wird es aber beim Honignaschen gestört, verjagt es den Störenfried mit seinem Horn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser dócil, pero si se le molesta mientras succiona miel, perseguirá con su cuerno al intruso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "È pacifico, ma se lo si disturba mentre gusta il miele scaccia l'intruso con il suo corno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "firered",
+        "url": "/api/v2/version/10/"
+      }
+    },
+    {
       "flavor_text": "Usually docile, but if disturbed while\nsipping honey, it chases off the intruder\nwith its horn.",
       "language": {
         "name": "en",
@@ -335,6 +742,61 @@
       "version": {
         "name": "firered",
         "url": "/api/v2/version/10/"
+      }
+    },
+    {
+      "flavor_text": "じまんのツノを　あいての　おなかのしたに　ねじこみ　いっきに　もちあげぶんなげてしまう　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Ce POKéMON puissant enfonce sa corne sous le ventre de ses ennemis pour ensuite les soulever.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Dieses kräftige POKéMON rammt sein prämiertes Horn unter den Rumpf des Gegners und wirft ihn um.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Este fuerte POKéMON clava su preciado cuerno en la tripa del enemigo, lo eleva y luego lo arroja.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
+      }
+    },
+    {
+      "flavor_text": "Questo potente POKéMON infilza con il corno la pancia del nemico, sollevandolo e lanciandolo lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "leafgreen",
+        "url": "/api/v2/version/11/"
       }
     },
     {
@@ -349,6 +811,72 @@
       }
     },
     {
+      "flavor_text": "こうぶつの　じゅえきを　もとめてもりに　あつまる。たくましい　ツノであいてを　ぶんなげる　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "좋아하는 수액을 구하러 숲에 모여든다. 강인한 뿔로 상대를 내던질 정도로 힘이 세다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Il arpente la forêt en quête de sève, son mets favori. Il est assez fort pour projeter l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Auf der Suche nach Baumsaft durch- streift es die Wälder. Es ist stark genug, um Gegner wegzuschleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Forman grupos en los bosques para buscar savia de árboles, su comida favorita. Puede voltear a su presa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "Si aggira nelle foreste in cerca di linfa, di cui è ghiotto. È tanto forte da scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "diamond",
+        "url": "/api/v2/version/12/"
+      }
+    },
+    {
       "flavor_text": "It gathers in forests to search\nfor tree sap, its favorite food.\nIt’s strong enough to hurl foes.",
       "language": {
         "name": "en",
@@ -357,6 +885,72 @@
       "version": {
         "name": "diamond",
         "url": "/api/v2/version/12/"
+      }
+    },
+    {
+      "flavor_text": "きょうじんな　あしこしと　するどいツメが　あいてを　かなたまでなげとばす　パワーを　うみだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "강인한 다리와 날카로운 발톱이 상대를 저편으로 세차게 내던질 파워를 만들어 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Ses jambes et ses griffes robustes lui donnent la force nécessaire pour projeter l'ennemi au loin.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Mit kräftigen Beinen und Krallen kann es seine Gegner über große Entfernungen schleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a sus poderosas patas y garras, puede lanzar a sus enemigos a gran distancia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
+      }
+    },
+    {
+      "flavor_text": "Grazie alle zampe poderose e agli artigli, riesce a scaraventare lontanissimo qualsiasi nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "pearl",
+        "url": "/api/v2/version/13/"
       }
     },
     {
@@ -371,6 +965,72 @@
       }
     },
     {
+      "flavor_text": "こうぶつの　じゅえきを　もとめてもりに　あつまる。たくましい　ツノであいてを　ぶんなげる　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "좋아하는 수액을 구하러 숲에 모여든다. 강인한 뿔로 상대를 내던질 정도로 힘이 세다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Il arpente la forêt en quête de sève, son mets favori. Il est assez fort pour projeter l'ennemi.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Auf der Suche nach Baumsaft durch- streift es die Wälder. Es ist stark genug, um Gegner wegzuschleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Forman grupos en los bosques para buscar savia de árboles, su comida favorita. Puede voltear a su presa.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "Si aggira nelle foreste in cerca di linfa, di cui è ghiotto. È tanto forte da scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "platinum",
+        "url": "/api/v2/version/14/"
+      }
+    },
+    {
       "flavor_text": "It loves sweet honey. To keep all\nthe honey to itself, it hurls rivals\naway with its prized horn.",
       "language": {
         "name": "en",
@@ -379,6 +1039,72 @@
       "version": {
         "name": "platinum",
         "url": "/api/v2/version/14/"
+      }
+    },
+    {
+      "flavor_text": "じまんのツノを　あいての　おなかのしたに　ねじこみ　いっきに　もちあげぶんなげてしまう　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "자랑스러운 뿔을 상대의 배 밑에 틀어박고 단번에 들어 올려 집어던지는 천하장사다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon est si puissant qu'il peut projeter ses ennemis en l'air grâce à ses cornes.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Dieses kräftige Pokémon rammt sein stolzes Horn unter den Rumpf des Gegners und wirft ihn um.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Este fuerte Pokémon clava su preciado cuerno en la tripa del enemigo, lo eleva y luego lo arroja.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
+      }
+    },
+    {
+      "flavor_text": "Questo potente Pokémon infilza con il corno la pancia del nemico, sollevandolo e lanciandolo lontano.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "heartgold",
+        "url": "/api/v2/version/15/"
       }
     },
     {
@@ -393,6 +1119,72 @@
       }
     },
     {
+      "flavor_text": "ふだんは　とても　おとなしいがミツをすうのを　じゃまする　やつはツノを　つかって　おいはらう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "보통은 매우 얌전하지만 꿀을 먹을 때 방해하는 자는 뿔을 사용해 쫓아 버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Le plus souvent docile, il chasse les intrus avec sa corne s'il est attaqué quand il mange du miel.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Es ist ruhig. Wird es aber beim Honignaschen gestört, verjagt es den Störenfried mit seinem Horn.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Suele ser dócil, pero si se le molesta mientras succiona miel, perseguirá con su cuerno al intruso.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
+      "flavor_text": "Pacifico, ma se lo si disturba mentre gusta il miele scaccia l'intruso con il suo corno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "soulsilver",
+        "url": "/api/v2/version/16/"
+      }
+    },
+    {
       "flavor_text": "It is usually docile, but if it is\ndisturbed while sipping honey,\nit chases off the intruder with its horn.",
       "language": {
         "name": "en",
@@ -404,10 +1196,65 @@
       }
     },
     {
+      "flavor_text": "あまいミツが　だいすきでひとりじめ　するため　じまんのツノをつかって　あいてを　ぶんなげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "달콤한꿀을 아주 좋아해서 혼자 독차지하기 위하여 자랑스런 뿔을 써서 상대를 내동댕이친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
       "flavor_text": "Il défend vaillamment sa réserve de\nmiel personnelle à grand renfort\nde coups de corne.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Es liebt süßen Honig. Um den ganzen Honig für sich zu haben, schleudert es Rivalen mit seinem Horn davon.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta la miel y usa su cuerno para voltear a cualquiera que se acerque a ella.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black",
+        "url": "/api/v2/version/17/"
+      }
+    },
+    {
+      "flavor_text": "È ghiotto di miele e per non farselo rubare usa il suo possente corno per scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "black",
@@ -426,10 +1273,65 @@
       }
     },
     {
+      "flavor_text": "あまいミツが　だいすきでひとりじめ　するため　じまんのツノをつかって　あいてを　ぶんなげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "달콤한꿀을 아주 좋아해서 혼자 독차지하기 위하여 자랑스런 뿔을 써서 상대를 내동댕이친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
       "flavor_text": "Il défend vaillamment sa réserve de\nmiel personnelle à grand renfort\nde coups de corne.",
       "language": {
         "name": "fr",
         "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Es liebt süßen Honig. Um den ganzen Honig für sich zu haben, schleudert es Rivalen mit seinem Horn davon.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta la miel y usa su cuerno para voltear a cualquiera que se acerque a ella.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white",
+        "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "È ghiotto di miele e per non farselo rubare usa il suo possente corno per scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
       },
       "version": {
         "name": "white",
@@ -445,6 +1347,61 @@
       "version": {
         "name": "white",
         "url": "/api/v2/version/18/"
+      }
+    },
+    {
+      "flavor_text": "どんなに　おもい　あいてでもじまんの　ツノを　つかい　じめんごととおくまで　ほうりなげてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "아무리 무거운 상대라도 자랑스러운 뿔을 사용해 땅째로 멀리까지 내던져버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinem prämierten Horn schleudert es jeden noch so schweren Gegner bis in weite Ferne.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Con su preciado cuerno, es capaz de lanzar por los aires a cualquier enemigo por fuerte que este sea.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "Vanta un corno possente con il quale scaglia l'avversario a grande distanza, qualunque sia il suo peso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "black-2",
+        "url": "/api/v2/version/21/"
       }
     },
     {
@@ -456,6 +1413,61 @@
       "version": {
         "name": "black-2",
         "url": "/api/v2/version/21/"
+      }
+    },
+    {
+      "flavor_text": "どんなに　おもい　あいてでもじまんの　ツノを　つかい　じめんごととおくまで　ほうりなげてしまう。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "아무리 무거운 상대라도 자랑스러운 뿔을 사용해 땅째로 멀리까지 내던져버린다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinem prämierten Horn schleudert es jeden noch so schweren Gegner bis in weite Ferne.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Con su preciado cuerno, es capaz de lanzar por los aires a cualquier enemigo por fuerte que este sea.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
+      }
+    },
+    {
+      "flavor_text": "Vanta un corno possente con il quale scaglia l'avversario a grande distanza, qualunque sia il suo peso.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "white-2",
+        "url": "/api/v2/version/22/"
       }
     },
     {
@@ -1350,7 +2362,326 @@
       }
     },
     {
-      "flavor_text": "This Pokémon has an unparalleled horn. Heracross itself\ndemonstrates tremendous power—it's capable of throwing\nseveral people trained in the traditional arts of war at once.",
+      "flavor_text": "こうぶつの　じゅえきを　もとめてもりに　あつまる。たくましい　ツノであいてを　ぶんなげる　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "좋아하는 수액을 구하러 숲에 모여든다. 강인한 뿔로 상대를 내던질 정도로 힘이 세다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "為了尋找愛吃的樹液而聚集在森林裡。會用強壯的角把對手扔飛的大力士。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Il arpente les forêts en quête de sève, son mets favori. Il possède assez de force pour projeter ses ennemis dans les airs à l’aide de sa corne.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Mit Artgenossen sucht es im Wald nach Baumsaft, seiner Leibspeise. Mit dem imposanten Horn kann dieser Kraftprotz Gegner hinfortschleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Forma grupos en los bosques para buscar savia, su comida favorita. Su fuerza le permite lanzar a los rivales por los aires con su robusto cuerno.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Si aggira nelle foreste in cerca di linfa, di cui è ghiotto. È molto forte e con il suo corno robusto può scagliare lontano i nemici.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "It gathers in forests to search for tree sap, its favorite food. It’s strong enough to hurl foes.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "好物の　樹液を　求めて森に　集まる。たくましい　ツノで相手を　ぶん投げる　力持ち。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "为了吃喜欢的树液而聚集到森林里。力大无比，强壮的角能将对手扔飞。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "Forma grupos en los bosques para buscar savia, su comida favorita. Su fuerza le permite lanzar a los rivales por los aires con su robusto cuerno.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "brilliant-diamond",
+        "url": "/api/v2/version/37/"
+      }
+    },
+    {
+      "flavor_text": "きょうじんな　あしこしと　するどいツメが　あいてを　かなたまでなげとばす　パワーを　うみだす。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "강인한 다리와 날카로운 발톱이 상대를 저편으로 세차게 내던질 파워를 만들어 낸다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "強韌的下盤和銳利的爪子，帶給牠足以把對手拋向遠方的力量。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Ses pattes robustes et ses griffes acérées lui donnent la force nécessaire pour projeter ses ennemis au loin.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Mit seinen kräftigen Beinen und Krallen bringt es genügend Kraft auf, um seine Gegner weit weg zu schleudern.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a sus poderosas patas y afiladas garras, puede lanzar a sus enemigos a gran distancia.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Grazie alle zampe poderose e agli artigli affilati, può scaraventare lontanissimo qualsiasi nemico.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Its powerful legs and claws give it enough power to hurl foes over great distances.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "強靭な　足腰と　鋭いツメが　相手を　彼方まで投げ飛ばす　パワーを　生みだす。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "强健的下盘与锐利的爪子使它拥有能将对手扔至天边的力量。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "Gracias a sus poderosas patas y afiladas garras, puede lanzar a sus enemigos a gran distancia.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "shining-pearl",
+        "url": "/api/v2/version/38/"
+      }
+    },
+    {
+      "flavor_text": "比類なき　角を　頂く。　力比べにては伝統武芸に　興じる　力自慢　数名をまとめて　投げ飛ばす　剛力なり。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "비할 데 없는 뿔을 갖고 있다. 힘겨루기로 전통 무술에 조예가 있는 장사들 여럿을 한 번에 날려 버릴 정도로 강력하다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "頭頂的巨角強健無匹。論起力氣，牠剛猛的勁力足以將數名熟習傳統武藝的大力士一併摔出老遠。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Scarhino possède une corne unique en son genre et une force telle qu’il peut projeter en un coup plusieurs individus qui excellent en arts martiaux.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Dieses Pokémon demonstriert gern seine enorme Stärke, mit der es mehrere geschulte Kämpfer auf einen Schlag wegschleudern kann. Sein imposantes Horn sucht seinesgleichen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerno no tiene rival. Su hercúlea fuerza es tal que podría lanzar a varios maestros fornidos de artes marciales a la vez.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Vanta un incomparabile corno e una forza tale da scaraventare nell’aere in un sol colpo numerosi lottatori esperti di arti marziali.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "This Pokémon has an unparalleled horn. Heracross itself demonstrates tremendous power—it’s capable of throwing several people trained in the traditional arts of war at once.",
       "language": {
         "name": "en",
         "url": "/api/v2/language/9/"
@@ -1358,6 +2689,402 @@
       "version": {
         "name": "legends-arceus",
         "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "比類なき　角を　頂く。　力比べにては伝統武芸に　興じる　力自慢　数名をまとめて　投げ飛ばす　剛力なり。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "头顶的巨角强健无比。论起力气，它刚猛的劲力足以将数名熟习传统武艺的大力士一并摔出老远。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "Su cuerno no tiene rival. Su hercúlea fuerza es tal que podría lanzar a varios maestros fornidos de artes marciales a la vez.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-arceus",
+        "url": "/api/v2/version/39/"
+      }
+    },
+    {
+      "flavor_text": "あまいミツが　だいすきでひとりじめ　するため　じまんのツノをつかって　あいてを　ぶんなげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "달콤한 꿀을 아주 좋아해서 혼자 독차지하기 위해 자랑스런 뿔을 써서 상대를 내동댕이친다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "對甜甜蜜愛不釋手，為了全都佔為己有，會用引以為傲的角扔飛對手。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Il aime tellement la sève qu’il la défend jalousement : à l’aide de son imposante corne, il projette quiconque s’en approche dans les airs.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Es liebt süßen Baumsaft. Mit seinem Horn, auf das es sehr stolz ist, schleudert es Rivalen hinfort, um allen Baumsaft für sich zu beanspruchen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta la savia dulce y usa su cuerno para lanzar por los aires a cualquiera que se acerque a ella.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "È ghiotto della dolce linfa degli alberi e per non farsela rubare scaglia lontano i nemici con il suo possente corno.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "It loves sweet nectar. To keep all the nectar to itself, it hurls rivals away with its prized horn.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "甘いミツが　大好きで独り占め　するため　自慢のツノを使って　相手を　ぶん投げる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "非常喜爱甜甜蜜，为了全部占为己有，会用引以为豪的角扔飞对手。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "Le encanta la savia dulce y usa su cuerno para lanzar por los aires a cualquiera que se acerque a ella.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "scarlet",
+        "url": "/api/v2/version/40/"
+      }
+    },
+    {
+      "flavor_text": "ものすごい　かいりきの　もちぬし。じぶんの　たいじゅうの　１００ばいのおもさでも　らくに　ぶんなげる。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "엄청난 괴력의 소유자. 자신 체중의 100배나 되는 무게도 가뿐히 내던진다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "擁有十分驚人的怪力。就連重量是自己體重１００倍的物體也能輕鬆扔飛。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Sa force colossale lui permet de soulever et de jeter facilement plus de cent fois son poids.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Mit seiner gewaltigen Kraft kann es Objekte, die hundertmal sein Körpergewicht haben, mühelos werfen.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una fuerza descomunal. Puede arrojar objetos que superen su peso cien veces sin gran esfuerzo.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "La forza erculea gli permette di lanciare oggetti 100 volte più pesanti di lui con facilità.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "With its herculean powers, it can easily throw around an object that is 100 times its own weight.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "ものすごい　怪力の　持ち主。自分の　体重の　１００倍の重さでも　楽に　ぶん投げる。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "有着十分惊人的怪力。即使是自己体重１００倍的重量也能轻松扔飞。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "Tiene una fuerza descomunal. Puede arrojar objetos que superen su peso cien veces sin gran esfuerzo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "violet",
+        "url": "/api/v2/version/41/"
+      }
+    },
+    {
+      "flavor_text": "じまんのツノを　あいての　おなかのしたに　ねじこみ　いっきに　もちあげぶんなげてしまう　ちからもち。",
+      "language": {
+        "name": "ja-hrkt",
+        "url": "/api/v2/language/1/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "자랑스러운 뿔을 상대의 배 밑에 틀어박고 단번에 들어 올려 내던지는 천하장사다.",
+      "language": {
+        "name": "ko",
+        "url": "/api/v2/language/3/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+      "language": {
+        "name": "zh-hant",
+        "url": "/api/v2/language/4/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Ce Pokémon robuste est très fier de sa corne, dont il se sert pour projeter ses ennemis en l’air d’un coup sec.",
+      "language": {
+        "name": "fr",
+        "url": "/api/v2/language/5/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Dieser Kraftprotz rammt sein Horn, auf das er sehr stolz ist, unter den Rumpf seines Gegners und schleudert ihn in einem Ruck hinfort.",
+      "language": {
+        "name": "de",
+        "url": "/api/v2/language/6/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Este fuerte Pokémon encaja su preciado cuerno bajo la tripa del enemigo, lo eleva y luego lo arroja.",
+      "language": {
+        "name": "es",
+        "url": "/api/v2/language/7/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Molto forzuto, questo Pokémon infila il suo amato corno sotto il ventre del nemico per poi sollevarlo di colpo e lanciarlo via.",
+      "language": {
+        "name": "it",
+        "url": "/api/v2/language/8/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "This powerful Pokémon thrusts its prized horn under its enemies’ bellies, then lifts and throws them.",
+      "language": {
+        "name": "en",
+        "url": "/api/v2/language/9/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "自慢のツノを　相手の　お腹の下に　ねじこみ　一気に　持ち上げぶん投げてしまう　力持ち。",
+      "language": {
+        "name": "ja",
+        "url": "/api/v2/language/11/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+      "language": {
+        "name": "zh-hans",
+        "url": "/api/v2/language/12/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
+      }
+    },
+    {
+      "flavor_text": "Este fuerte Pokémon clava su preciado cuerno bajo el estómago del enemigo para luego levantarlo y arrojarlo.",
+      "language": {
+        "name": "es-419",
+        "url": "/api/v2/language/14/"
+      },
+      "version": {
+        "name": "legends-za",
+        "url": "/api/v2/version/47/"
       }
     }
   ],
