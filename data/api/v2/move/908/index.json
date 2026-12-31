@@ -1,7 +1,7 @@
 {
   "id": 908,
   "name": "burning-bulwark",
-  "accuracy": 0,
+  "accuracy": null,
   "effect_chance": null,
   "pp": 10,
   "priority": 4,

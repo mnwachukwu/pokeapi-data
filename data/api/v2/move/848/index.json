@@ -21,12 +21,12 @@
   },
   "meta": {
     "ailment": {
-      "name": "none",
-      "url": "/api/v2/move-ailment/0/"
+      "name": "burn",
+      "url": "/api/v2/move-ailment/4/"
     },
     "category": {
-      "name": "damage",
-      "url": "/api/v2/move-category/0/"
+      "name": "damage-ailment",
+      "url": "/api/v2/move-category/4/"
     },
     "min_hits": null,
     "max_hits": null,
@@ -35,7 +35,7 @@
     "drain": 0,
     "healing": 0,
     "crit_rate": 0,
-    "ailment_chance": 0,
+    "ailment_chance": 20,
     "flinch_chance": 0,
     "stat_chance": 0
   },

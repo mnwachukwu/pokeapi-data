@@ -25,8 +25,8 @@
       "url": "/api/v2/move-ailment/0/"
     },
     "category": {
-      "name": "damage-raise",
-      "url": "/api/v2/move-category/7/"
+      "name": "damage",
+      "url": "/api/v2/move-category/0/"
     },
     "min_hits": null,
     "max_hits": null,
@@ -37,7 +37,7 @@
     "crit_rate": 0,
     "ailment_chance": 0,
     "flinch_chance": 0,
-    "stat_chance": 100
+    "stat_chance": 0
   },
   "names": [
     {
@@ -119,22 +119,7 @@
     }
   ],
   "past_values": [],
-  "stat_changes": [
-    {
-      "change": -1,
-      "stat": {
-        "name": "attack",
-        "url": "/api/v2/stat/2/"
-      }
-    },
-    {
-      "change": -1,
-      "stat": {
-        "name": "special-attack",
-        "url": "/api/v2/stat/4/"
-      }
-    }
-  ],
+  "stat_changes": [],
   "super_contest_effect": null,
   "target": {
     "name": "selected-pokemon",

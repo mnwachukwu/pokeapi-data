@@ -122,8 +122,8 @@
   "stat_changes": [],
   "super_contest_effect": null,
   "target": {
-    "name": "selected-pokemon",
-    "url": "/api/v2/move-target/10/"
+    "name": "all-opponents",
+    "url": "/api/v2/move-target/11/"
   },
   "type": {
     "name": "grass",

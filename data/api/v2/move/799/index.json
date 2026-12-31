@@ -50,8 +50,8 @@
       "url": "/api/v2/move-ailment/0/"
     },
     "category": {
-      "name": "damage",
-      "url": "/api/v2/move-category/0/"
+      "name": "damage-raise",
+      "url": "/api/v2/move-category/7/"
     },
     "min_hits": 2,
     "max_hits": 5,
@@ -144,7 +144,22 @@
     }
   ],
   "past_values": [],
-  "stat_changes": [],
+  "stat_changes": [
+    {
+      "change": -1,
+      "stat": {
+        "name": "defense",
+        "url": "/api/v2/stat/3/"
+      }
+    },
+    {
+      "change": 1,
+      "stat": {
+        "name": "speed",
+        "url": "/api/v2/stat/6/"
+      }
+    }
+  ],
   "super_contest_effect": null,
   "target": {
     "name": "selected-pokemon",

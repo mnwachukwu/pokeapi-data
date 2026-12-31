@@ -1,7 +1,7 @@
 {
   "id": 913,
   "name": "dragon-cheer",
-  "accuracy": 0,
+  "accuracy": null,
   "effect_chance": null,
   "pp": 15,
   "priority": 0,
